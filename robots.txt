@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://restless-sky-653b.thallasridevi.workers.dev/sitemap.xml

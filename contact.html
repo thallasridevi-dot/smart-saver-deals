@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Brand Partnerships — Srinest</title>
+  <meta name="description" content="Contact Srinest for deal corrections, brand partnerships, or affiliate inquiries." />
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/img/favicon.svg" alt="" class="brand-mark" />
+        <span>Srinest</span>
+        <span class="brand-tag">Deals</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html">Top Deals</a>
+        <a href="guides.html">Buying Guides</a>
+        <a href="submit-deal.html">Submit a Deal</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" data-theme-toggle>🌙 Dark</button>
+        <button type="button" class="icon-btn mobile-menu-btn" data-mobile-menu aria-expanded="false" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Contact Srinest</h1>
+        <p>Questions, expired deal reports, or affiliate brand partnerships—reach out below.</p>
+      </div>
+    </section>
+
+    <div class="container prose-wrap">
+      <div class="prose-card">
+        <form id="contactForm" class="form-grid">
+          <div class="form-field">
+            <label for="contactName">Your Name</label>
+            <input id="contactName" type="text" required placeholder="Your full name" />
+          </div>
+          <div class="form-field">
+            <label for="contactEmail">Email Address</label>
+            <input id="contactEmail" type="email" required placeholder="you@example.com" />
+          </div>
+          <div class="form-field">
+            <label for="contactTopic">Topic</label>
+            <select id="contactTopic">
+              <option>Brand / Affiliate Partnership</option>
+              <option>Report an Expired Deal</option>
+              <option>General Feedback</option>
+              <option>Privacy / Press Inquiry</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="contactMessage">Message</label>
+            <textarea id="contactMessage" rows="5" required placeholder="How can we help?"></textarea>
+          </div>
+          <div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </div>
+          <div class="status-msg" id="contactStatus" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0;">
+        <span>© 2026 Srinest. All rights reserved.</span>
+        <span><a href="affiliate-disclosure.html">Affiliate Disclosure</a> · <a href="privacy-policy.html">Privacy Policy</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site-config.js"></script>
+  <script src="assets/js/deals-data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

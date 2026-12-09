@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Submit a Deal — Srinest</title>
+  <meta name="description" content="Spotted a genuine price drop or verified promo code? Share it with Srinest editors for review." />
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div class="disclosure-bar">
+    <div class="container">
+      Srinest is reader-supported. When you buy through links on our site, we may earn an affiliate commission at no extra cost to you.
+      <a href="affiliate-disclosure.html">Learn more</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/img/favicon.svg" alt="" class="brand-mark" />
+        <span>Srinest</span>
+        <span class="brand-tag">Deals</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html">Top Deals</a>
+        <a href="guides.html">Buying Guides</a>
+        <a href="submit-deal.html" class="active">Submit a Deal</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" data-theme-toggle>🌙 Dark</button>
+        <button type="button" class="icon-btn mobile-menu-btn" data-mobile-menu aria-expanded="false" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Submit a Deal to Srinest</h1>
+        <p>Community members and brands can suggest verified price drops. Every submission is reviewed before publication.</p>
+      </div>
+    </section>
+
+    <div class="container prose-wrap">
+      <div class="prose-card">
+        <form id="submitDealForm" class="form-grid">
+          <div class="form-field">
+            <label for="dealTitle">Product or Offer Title</label>
+            <input id="dealTitle" type="text" required placeholder="e.g., Sony WH-1000XM5 Wireless Headphones" />
+          </div>
+          <div class="form-field">
+            <label for="dealStore">Retailer / Store Name</label>
+            <input id="dealStore" type="text" required placeholder="e.g., Best Buy, Walmart, Target, Hostinger" />
+          </div>
+          <div class="form-field">
+            <label for="dealUrl">Direct Merchant URL</label>
+            <input id="dealUrl" type="url" required placeholder="https://..." />
+          </div>
+          <div class="form-field">
+            <label for="dealCategory">Category</label>
+            <select id="dealCategory">
+              <option>Tech &amp; Electronics</option>
+              <option>Software &amp; SaaS</option>
+              <option>Home &amp; Kitchen</option>
+              <option>Fashion &amp; Beauty</option>
+              <option>Travel</option>
+              <option>Gaming</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="dealPrice">Sale Price &amp; Promo Code (if any)</label>
+            <input id="dealPrice" type="text" required placeholder="e.g., $199 (down from $349), code SAVE20" />
+          </div>
+          <div class="form-field">
+            <label for="dealNotes">Why is this a strong deal?</label>
+            <textarea id="dealNotes" rows="4" placeholder="Add brief notes about price history, specs, or expiration date..."></textarea>
+          </div>
+          <div>
+            <button type="submit" class="btn btn-primary">Submit for Review</button>
+          </div>
+          <div class="status-msg" id="submitDealStatus" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0;">
+        <span>© 2026 Srinest. All rights reserved.</span>
+        <span><a href="affiliate-disclosure.html">Affiliate Disclosure</a> · <a href="privacy-policy.html">Privacy Policy</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site-config.js"></script>
+  <script src="assets/js/deals-data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

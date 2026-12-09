@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Srinest — Curated Daily Deals, Verified Promo Codes &amp; Buying Guides</title>
+  <meta name="description" content="Discover hand-picked daily deals, verified promo codes, and smart buying guides across tech, software, home goods, fashion, travel, and gaming on Srinest." />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+  <link rel="canonical" href="https://restless-sky-653b.thallasridevi.workers.dev/" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Srinest — Curated Daily Deals &amp; Verified Discounts" />
+  <meta property="og:description" content="Hand-verified daily price drops across Best Buy, Walmart, Target, eBay, SaaS tools, travel, and gaming." />
+  <meta property="og:site_name" content="Srinest" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+
+  <!-- Structured Data for Search Engines -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Srinest",
+    "url": "https://restless-sky-653b.thallasridevi.workers.dev/",
+    "description": "Curated daily deals, verified discounts, and smart buying guides across tech, software, home, fashion, travel, and gaming.",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://restless-sky-653b.thallasridevi.workers.dev/?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+</head>
+<body>
+  <!-- FTC Affiliate Disclosure Top Bar -->
+  <div class="disclosure-bar">
+    <div class="container">
+      Srinest is reader-supported. When you buy through links on our site, we may earn an affiliate commission at no extra cost to you.
+      <a href="affiliate-disclosure.html">Learn more</a>
+    </div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Srinest Home">
+        <img src="assets/img/favicon.svg" alt="" class="brand-mark" />
+        <span>Srinest</span>
+        <span class="brand-tag">Deals</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html" class="active">Top Deals</a>
+        <a href="guides.html">Buying Guides</a>
+        <a href="submit-deal.html">Submit a Deal</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="savedToggleBtn" aria-pressed="false" title="Show only saved deals">
+          ♥ Saved <span class="badge-count" data-saved-count>0</span>
+        </button>
+        <button type="button" class="icon-btn" data-theme-toggle>🌙 Dark</button>
+        <button type="button" class="icon-btn mobile-menu-btn" data-mobile-menu aria-expanded="false" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero & Spotlight Deal -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-pill">✓ Hand-Checked Deals · Multi-Store Coverage</span>
+          <h1>Stop overpaying. Find verified deals worth buying today.</h1>
+          <p class="hero-sub">
+            Srinest tracks genuine price drops, promo codes, and high-value software &amp; retail offers across major brands—filtered for real savings, not inflated list prices.
+          </p>
+
+          <form class="search-box" id="heroSearchForm" role="search">
+            <span aria-hidden="true">🔍</span>
+            <input
+              type="search"
+              id="dealSearchInput"
+              placeholder="Search laptops, VPNs, Walmart, Dyson, travel..."
+              aria-label="Search deals"
+            />
+            <button type="button" class="search-clear" id="searchClearBtn" aria-label="Clear search">✕</button>
+            <button type="submit" class="btn btn-primary btn-sm">Find Deals</button>
+          </form>
+
+          <div class="hero-stats">
+            <span><strong>18+</strong> Active Curated Offers</span>
+            <span><strong>6</strong> High-Value Categories</span>
+            <span><strong>100%</strong> Transparent Disclosures</span>
+          </div>
+        </div>
+
+        <aside class="spotlight-card" id="spotlightCard" aria-label="Deal of the Day">
+          <!-- Populated by app.js -->
+        </aside>
+      </div>
+    </section>
+
+    <!-- Category Filters & Deals Grid -->
+    <section class="toolbar-section" id="dealsSection">
+      <div class="container">
+        <div class="category-pills" id="categoryPills" role="tablist" aria-label="Deal categories">
+          <!-- Populated by app.js -->
+        </div>
+
+        <div class="filter-controls">
+          <div class="results-meta" id="resultsMeta">Loading deals...</div>
+          <div class="select-group">
+            <label for="storeSelect" class="sr-only" style="position:absolute;left:-9999px;">Filter by store</label>
+            <select id="storeSelect" class="select-input" aria-label="Filter by store"></select>
+
+            <label for="sortSelect" class="sr-only" style="position:absolute;left:-9999px;">Sort deals</label>
+            <select id="sortSelect" class="select-input" aria-label="Sort deals">
+              <option value="trending">Sort: Featured</option>
+              <option value="discount">Sort: Biggest % Off</option>
+              <option value="price-asc">Sort: Price Low to High</option>
+              <option value="price-desc">Sort: Price High to Low</option>
+              <option value="newest">Sort: Newest Verified</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="deals-grid" id="dealsGrid" aria-live="polite">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Stores Strip -->
+    <section class="section-block">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Browse Deals by Popular Store</h2>
+            <p>Click any retailer below to filter live offers on Srinest.</p>
+          </div>
+        </div>
+        <div class="stores-strip">
+          <button type="button" class="store-tile" data-filter-store="Best Buy">
+            <strong>Best Buy</strong>
+            <span>Tech &amp; TVs</span>
+          </button>
+          <button type="button" class="store-tile" data-filter-store="Walmart">
+            <strong>Walmart</strong>
+            <span>Home &amp; Everyday</span>
+          </button>
+          <button type="button" class="store-tile" data-filter-store="Target">
+            <strong>Target</strong>
+            <span>Bedding &amp; Lifestyle</span>
+          </button>
+          <button type="button" class="store-tile" data-filter-store="eBay">
+            <strong>eBay</strong>
+            <span>Certified Refurbished</span>
+          </button>
+          <button type="button" class="store-tile" data-filter-store="Proton">
+            <strong>Proton</strong>
+            <span>Privacy &amp; VPN</span>
+          </button>
+          <button type="button" class="store-tile" data-filter-store="Hostinger">
+            <strong>Hostinger</strong>
+            <span>Web Hosting</span>
+          </button>
+          <button type="button" class="store-tile" data-filter-store="Expedia">
+            <strong>Expedia</strong>
+            <span>Travel &amp; Stays</span>
+          </button>
+          <button type="button" class="store-tile" data-filter-store="All">
+            <strong>All Stores</strong>
+            <span>Reset Filter</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Evergreen Buying Guides Preview (Drives Organic SEO Traffic) -->
+    <section class="section-block">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Smart Shopping &amp; Buying Guides</h2>
+            <p>Evergreen tips to help you spot real discounts and stack savings legally.</p>
+          </div>
+          <a href="guides.html" class="btn btn-secondary btn-sm">Read All Guides →</a>
+        </div>
+
+        <div class="guides-grid">
+          <article class="guide-card">
+            <span class="guide-kicker">Deal Strategy</span>
+            <h3>How to Spot Fake "50% Off" Markdowns Before Buying</h3>
+            <p>Learn how to evaluate historical street prices, refurbished outlet tiers, and seasonal sale cycles so you only buy genuine drops.</p>
+            <a href="guides.html#fake-markdowns" class="btn btn-secondary btn-sm">Read Guide</a>
+          </article>
+
+          <article class="guide-card">
+            <span class="guide-kicker">Software &amp; Creators</span>
+            <h3>Best Annual SaaS, VPN &amp; Hosting Bundles Worth Locking In</h3>
+            <p>Why multi-year software and creator infrastructure promos often beat month-to-month billing by 50%–75%.</p>
+            <a href="guides.html#saas-bundles" class="btn btn-secondary btn-sm">Read Guide</a>
+          </article>
+
+          <article class="guide-card">
+            <span class="guide-kicker">Tech &amp; Refurbished</span>
+            <h3>Manufacturer-Refurbished vs. Brand New: Where Warranties Match</h3>
+            <p>How official outlet stores on eBay and Best Buy save 40%–60% on Dyson, laptops, and audio gear without sacrificing coverage.</p>
+            <a href="guides.html#refurbished-guide" class="btn btn-secondary btn-sm">Read Guide</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="section-block">
+      <div class="container">
+        <div class="newsletter-box">
+          <div>
+            <h2 style="margin:0 0 8px;">Get the Top 5 Weekly Deals in Your Inbox</h2>
+            <p style="margin:0;color:var(--text-muted);">
+              No daily spam. Just verified price drops, software bundles, and seasonal buying alerts curated by Srinest editors.
+            </p>
+          </div>
+          <div>
+            <form class="newsletter-form" id="newsletterForm">
+              <input type="email" required placeholder="you@example.com" aria-label="Email address for deal alerts" />
+              <button type="submit" class="btn btn-primary">Subscribe Free</button>
+            </form>
+            <div class="form-note">Unsubscribe anytime. See our <a href="privacy-policy.html" style="text-decoration:underline;">Privacy Policy</a>.</div>
+            <div class="status-msg" id="newsletterStatus" role="status" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="brand" style="margin-bottom:10px;">
+            <img src="assets/img/favicon.svg" alt="" class="brand-mark" />
+            <span>Srinest</span>
+          </a>
+          <p style="margin:0;font-size:0.88rem;color:var(--text-muted);max-width:300px;">
+            Independent deals, verified promo codes, and practical buying guides across retail, software, travel, and everyday essentials.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Browse Deals</h4>
+          <ul>
+            <li><a href="index.html?category=Tech%20%26%20Electronics">Tech &amp; Electronics</a></li>
+            <li><a href="index.html?category=Software%20%26%20SaaS">Software &amp; SaaS</a></li>
+            <li><a href="index.html?category=Home%20%26%20Kitchen">Home &amp; Kitchen</a></li>
+            <li><a href="index.html?category=Travel">Travel Deals</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="guides.html">Buying Guides</a></li>
+            <li><a href="submit-deal.html">Submit a Deal</a></li>
+            <li><a href="about.html">About Srinest</a></li>
+            <li><a href="contact.html">Contact &amp; Partnerships</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Compliance</h4>
+          <ul>
+            <li><a href="affiliate-disclosure.html">Affiliate Disclosure</a></li>
+            <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="sitemap.xml">Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Srinest. All rights reserved. Prices and availability are subject to change by merchants.</span>
+        <span>Reader-supported via <a href="affiliate-disclosure.html" style="text-decoration:underline;">affiliate partnerships</a>.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site-config.js"></script>
+  <script src="assets/js/deals-data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
