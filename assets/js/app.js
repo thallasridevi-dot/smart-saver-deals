@@ -199,12 +199,18 @@
     if (!root || !DEALS.length) return;
     const deal = DEALS.find((d) => d.isSpotlight) || DEALS[0];
     const detailHref = `deal.html?id=${encodeURIComponent(deal.id)}`;
+    const mediaHtml = deal.image
+      ? `<a href="${detailHref}" class="spotlight-media" style="display:block;">
+          <img src="${escapeHtml(deal.image)}" alt="${escapeHtml(deal.title)}" loading="eager" onerror="this.parentElement.style.display='none'" />
+        </a>`
+      : "";
 
     root.innerHTML = `
       <div class="spotlight-header">
         <span class="spotlight-badge">🔥 ${escapeHtml(deal.badge || "Featured Deal")}</span>
         <span class="spotlight-store">${escapeHtml(deal.store)} · ${escapeHtml(deal.verifiedDate)}</span>
       </div>
+      ${mediaHtml}
       <h2 class="spotlight-title"><a href="${detailHref}">${escapeHtml(deal.title)}</a></h2>
       <p class="spotlight-desc">${escapeHtml(deal.summary)}</p>
       <div class="price-row">
@@ -414,9 +420,15 @@
         </div>`
       : "";
 
+    const hasImage = Boolean(d.image);
+    const imgHtml = hasImage
+      ? `<img class="deal-visual-img" src="${escapeHtml(d.image)}" alt="${escapeHtml(d.title)}" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.remove('has-image');" />`
+      : "";
+
     return `
       <article class="deal-card">
-        <div class="deal-visual" data-cat="${escapeHtml(d.category)}">
+        <div class="deal-visual ${hasImage ? "has-image" : ""}" data-cat="${escapeHtml(d.category)}">
+          ${imgHtml}
           <div class="deal-visual-top">
             <span class="store-chip">${escapeHtml(d.store)}</span>
             <span class="${badgeClass}">${escapeHtml(d.badge || "Deal")}</span>
@@ -505,6 +517,12 @@
       .map((item) => `<li>${escapeHtml(item)}</li>`)
       .join("");
 
+    const detailImgHtml = deal.image
+      ? `<div class="detail-hero-media">
+          <img src="${escapeHtml(deal.image)}" alt="${escapeHtml(deal.title)}" onerror="this.parentElement.style.display='none'" />
+        </div>`
+      : "";
+
     const related = DEALS.filter((d) => d.id !== deal.id && d.category === deal.category).slice(0, 3);
 
     root.innerHTML = `
@@ -522,6 +540,7 @@
               <span class="spotlight-store">${escapeHtml(deal.store)} · Checked ${escapeHtml(deal.verifiedDate)}</span>
             </div>
             <h1 style="margin:0 0 12px;font-size:clamp(1.45rem,2.6vw,2rem);line-height:1.25;">${escapeHtml(deal.title)}</h1>
+            ${detailImgHtml}
             <p style="color:var(--text-muted);font-size:1.02rem;">${escapeHtml(deal.summary)}</p>
 
             <h2>Why Srinest Recommends This Deal</h2>

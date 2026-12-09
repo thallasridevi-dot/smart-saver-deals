@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="nbg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="shoe" x1="180" y1="130" x2="620" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#nbg)"/>
+  <ellipse cx="400" cy="336" rx="230" ry="26" fill="#cbd5e1"/>
+  <path d="M175 275 C170 235 215 190 275 170 L335 130 C355 120 375 135 395 155 C445 195 520 205 605 225 C632 232 642 260 630 282 C615 304 540 315 410 315 L220 315 C185 315 177 296 175 275 Z" fill="url(#shoe)" stroke="#cbd5e1" stroke-width="3"/>
+  <path d="M178 282 L630 276 C626 300 580 318 420 318 L215 318 C186 318 178 300 178 282 Z" fill="#ea580c"/>
+  <path d="M295 235 C365 250 470 232 545 208 C485 246 390 272 285 256 Z" fill="#f97316"/>
+  <path d="M342 156 L385 148 M358 172 L402 164 M375 188 L420 180" stroke="#0f172a" stroke-width="6" stroke-linecap="round"/>
+</svg>
