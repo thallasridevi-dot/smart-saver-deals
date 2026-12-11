@@ -1,0 +1,43 @@
+name: Daily Deal Auto-Updater
+
+on:
+  schedule:
+    # Runs daily at 11:00 UTC (6:00 AM EST)
+    - cron: "0 11 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-deals:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Fetch and merge daily deals
+        env:
+          DEALS_SHEET_CSV_URL: ${{ secrets.DEALS_SHEET_CSV_URL }}
+          IMPACT_ACCOUNT_SID: ${{ secrets.IMPACT_ACCOUNT_SID }}
+          IMPACT_AUTH_TOKEN: ${{ secrets.IMPACT_AUTH_TOKEN }}
+          AWIN_PUBLISHER_ID: ${{ secrets.AWIN_PUBLISHER_ID }}
+          AWIN_API_TOKEN: ${{ secrets.AWIN_API_TOKEN }}
+        run: node scripts/update-deals.mjs
+
+      - name: Commit updated deals if changed
+        run: |
+          if git diff --quiet assets/js/deals-data.js; then
+            echo "No deal changes to commit."
+            exit 0
+          fi
+          git config user.name "dealsnest-deals-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add assets/js/deals-data.js
+          git commit -m "chore: daily automated deal refresh"
+          git push
