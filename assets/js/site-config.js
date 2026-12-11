@@ -1,14 +1,14 @@
 /**
- * Srinest Site & Affiliate Configuration
+ * DealsNest Site & Affiliate Configuration
  * ---------------------------------------------------------------------------
- * Update these values before deploying or applying to affiliate networks.
+ * Update these values before applying to affiliate networks or AdSense.
  */
-window.SRINEST_CONFIG = {
-  brandName: "Srinest",
+window.DEALSNEST_CONFIG = {
+  brandName: "DealsNest",
   tagline: "Curated Daily Deals, Verified Discounts & Smart Buying Guides",
-  // Automatically uses your current GitHub Pages or custom domain URL; override once you connect your custom domain (e.g., "https://srinest.com")
-  siteUrl: (typeof window !== "undefined" && window.location && window.location.origin && window.location.origin !== "null") ? window.location.origin : "https://srinest.com",
-  contactEmail: "deals@srinest.com",
+  // Automatically uses your live domain (https://dealbasket.cv) or GitHub Pages origin
+  siteUrl: (typeof window !== "undefined" && window.location && window.location.origin && window.location.origin !== "null") ? window.location.origin : "https://dealbasket.cv",
+  contactEmail: "deals@dealbasket.cv",
   lastUpdated: "December 2026",
 
   /**

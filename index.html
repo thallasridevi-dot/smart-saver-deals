@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Srinest — Curated Daily Deals, Verified Promo Codes &amp; Buying Guides</title>
-  <meta name="description" content="Discover hand-picked daily deals, verified promo codes, and smart buying guides across tech, software, home goods, fashion, travel, and gaming on Srinest." />
+  <title>DealsNest — Curated Daily Deals, Verified Promo Codes &amp; Buying Guides</title>
+  <meta name="description" content="Discover hand-picked daily deals matched to your region, verified promo codes, and smart buying guides across tech, software, home goods, fashion, travel, and gaming on DealsNest." />
   <meta name="robots" content="index, follow" />
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
-  <link rel="canonical" href="https://thallasridevi-dot.github.io/smart-saver-deals/" />
+  <link rel="canonical" href="https://dealbasket.cv/" />
 
   <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Srinest — Curated Daily Deals &amp; Verified Discounts" />
-  <meta property="og:description" content="Hand-verified daily price drops across Best Buy, Walmart, Target, eBay, SaaS tools, travel, and gaming." />
-  <meta property="og:site_name" content="Srinest" />
+  <meta property="og:title" content="DealsNest — Curated Daily Deals &amp; Verified Discounts" />
+  <meta property="og:description" content="Hand-verified daily price drops tailored to your location across retail, SaaS tools, travel, and gaming." />
+  <meta property="og:site_name" content="DealsNest" />
   <meta name="twitter:card" content="summary_large_image" />
 
   <link rel="stylesheet" href="assets/css/styles.css" />
@@ -23,12 +23,12 @@
   {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "name": "Srinest",
-    "url": "https://thallasridevi-dot.github.io/smart-saver-deals/",
-    "description": "Curated daily deals, verified discounts, and smart buying guides across tech, software, home, fashion, travel, and gaming.",
+    "name": "DealsNest",
+    "url": "https://dealbasket.cv/",
+    "description": "Curated daily deals matched to visitor location, verified discounts, and smart buying guides across tech, software, home, fashion, travel, and gaming.",
     "potentialAction": {
       "@type": "SearchAction",
-      "target": "https://thallasridevi-dot.github.io/smart-saver-deals/?q={search_term_string}",
+      "target": "https://dealbasket.cv/?q={search_term_string}",
       "query-input": "required name=search_term_string"
     }
   }
@@ -38,7 +38,7 @@
   <!-- FTC Affiliate Disclosure Top Bar -->
   <div class="disclosure-bar">
     <div class="container">
-      Srinest is reader-supported. When you buy through links on our site, we may earn an affiliate commission at no extra cost to you.
+      DealsNest is reader-supported. When you buy through links on our site, we may earn an affiliate commission at no extra cost to you.
       <a href="affiliate-disclosure.html">Learn more</a>
     </div>
   </div>
@@ -46,9 +46,9 @@
   <!-- Navigation Header -->
   <header class="site-header">
     <div class="container nav-inner">
-      <a href="index.html" class="brand" aria-label="Srinest Home">
+      <a href="index.html" class="brand" aria-label="DealsNest Home">
         <img src="assets/img/favicon.svg" alt="" class="brand-mark" />
-        <span>Srinest</span>
+        <span>DealsNest</span>
         <span class="brand-tag">Deals</span>
       </a>
 
@@ -75,10 +75,10 @@
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="hero-pill">✓ Hand-Checked Deals · Multi-Store Coverage</span>
+          <span class="hero-pill" id="heroRegionPill">✓ Hand-Checked Deals · Matched to Your Location</span>
           <h1>Stop overpaying. Find verified deals worth buying today.</h1>
           <p class="hero-sub">
-            Srinest tracks genuine price drops, promo codes, and high-value software &amp; retail offers across major brands—filtered for real savings, not inflated list prices.
+            DealsNest automatically matches genuine price drops, promo codes, and high-value software &amp; retail offers to the country you open the site from—filtered for real savings.
           </p>
 
           <form class="search-box" id="heroSearchForm" role="search">
@@ -86,7 +86,7 @@
             <input
               type="search"
               id="dealSearchInput"
-              placeholder="Search laptops, VPNs, Walmart, Dyson, travel..."
+              placeholder="Search laptops, VPNs, Walmart, Flipkart, travel..."
               aria-label="Search deals"
             />
             <button type="button" class="search-clear" id="searchClearBtn" aria-label="Clear search">✕</button>
@@ -94,9 +94,9 @@
           </form>
 
           <div class="hero-stats">
-            <span><strong>18+</strong> Active Curated Offers</span>
-            <span><strong>6</strong> High-Value Categories</span>
-            <span><strong>100%</strong> Transparent Disclosures</span>
+            <span><strong>24+</strong> Active Curated Offers</span>
+            <span><strong>6</strong> Categories</span>
+            <span><strong>Auto</strong> Location Matching</span>
           </div>
         </div>
 
@@ -114,8 +114,23 @@
         </div>
 
         <div class="filter-controls">
-          <div class="results-meta" id="resultsMeta">Loading deals...</div>
+          <div style="display:flex;align-items:center;flex-wrap:wrap;gap:10px;">
+            <span class="region-pill-badge" id="regionBadge">📍 Detecting region...</span>
+            <div class="results-meta" id="resultsMeta">Loading deals...</div>
+          </div>
           <div class="select-group">
+            <label for="regionSelect" class="sr-only" style="position:absolute;left:-9999px;">Filter by location</label>
+            <select id="regionSelect" class="select-input" aria-label="Filter by location">
+              <option value="AUTO">📍 Auto-Detect Location</option>
+              <option value="US">🇺🇸 United States (US)</option>
+              <option value="IN">🇮🇳 India (IN)</option>
+              <option value="UK">🇬🇧 United Kingdom (UK)</option>
+              <option value="CA">🇨🇦 Canada (CA)</option>
+              <option value="EU">🇪🇺 Europe (EU)</option>
+              <option value="AU">🇦🇺 Australia (AU)</option>
+              <option value="ALL">🌍 All Regions</option>
+            </select>
+
             <label for="storeSelect" class="sr-only" style="position:absolute;left:-9999px;">Filter by store</label>
             <select id="storeSelect" class="select-input" aria-label="Filter by store"></select>
 
@@ -142,7 +157,7 @@
         <div class="section-head">
           <div>
             <h2>Browse Deals by Popular Store</h2>
-            <p>Click any retailer below to filter live offers on Srinest.</p>
+            <p>Click any retailer below to filter live offers on DealsNest.</p>
           </div>
         </div>
         <div class="stores-strip">
@@ -156,7 +171,7 @@
           </button>
           <button type="button" class="store-tile" data-filter-store="Target">
             <strong>Target</strong>
-            <span>Bedding &amp; Lifestyle</span>
+            <span>3D Printers &amp; Home</span>
           </button>
           <button type="button" class="store-tile" data-filter-store="eBay">
             <strong>eBay</strong>
@@ -211,7 +226,7 @@
           <article class="guide-card">
             <span class="guide-kicker">Tech &amp; Refurbished</span>
             <h3>Manufacturer-Refurbished vs. Brand New: Where Warranties Match</h3>
-            <p>How official outlet stores on eBay and Best Buy save 40%–60% on Dyson, laptops, and audio gear without sacrificing coverage.</p>
+            <p>How official outlet stores save 40%–60% on Dyson, laptops, and audio gear without sacrificing warranty coverage.</p>
             <a href="guides.html#refurbished-guide" class="btn btn-secondary btn-sm">Read Guide</a>
           </article>
         </div>
@@ -225,7 +240,7 @@
           <div>
             <h2 style="margin:0 0 8px;">Get the Top 5 Weekly Deals in Your Inbox</h2>
             <p style="margin:0;color:var(--text-muted);">
-              No daily spam. Just verified price drops, software bundles, and seasonal buying alerts curated by Srinest editors.
+              No daily spam. Just verified price drops, software bundles, and seasonal buying alerts curated by DealsNest editors.
             </p>
           </div>
           <div>
@@ -248,7 +263,7 @@
         <div class="footer-col">
           <a href="index.html" class="brand" style="margin-bottom:10px;">
             <img src="assets/img/favicon.svg" alt="" class="brand-mark" />
-            <span>Srinest</span>
+            <span>DealsNest</span>
           </a>
           <p style="margin:0;font-size:0.88rem;color:var(--text-muted);max-width:300px;">
             Independent deals, verified promo codes, and practical buying guides across retail, software, travel, and everyday essentials.
@@ -270,7 +285,7 @@
           <ul>
             <li><a href="guides.html">Buying Guides</a></li>
             <li><a href="submit-deal.html">Submit a Deal</a></li>
-            <li><a href="about.html">About Srinest</a></li>
+            <li><a href="about.html">About DealsNest</a></li>
             <li><a href="contact.html">Contact &amp; Partnerships</a></li>
           </ul>
         </div>
@@ -286,7 +301,7 @@
       </div>
 
       <div class="footer-bottom">
-        <span>© 2026 Srinest. All rights reserved. Prices and availability are subject to change by merchants.</span>
+        <span>© 2026 DealsNest. All rights reserved. Prices and availability are subject to change by merchants.</span>
         <span>Reader-supported via <a href="affiliate-disclosure.html" style="text-decoration:underline;">affiliate partnerships</a>.</span>
       </div>
     </div>

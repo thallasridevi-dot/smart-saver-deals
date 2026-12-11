@@ -1,15 +1,21 @@
 /**
- * Srinest Interactive Frontend Engine
- * Handles theme switching, search/filter/sort, saved deals, promo copy,
- * deal detail hydration, share links, forms, and optional Skimlinks injection.
+ * DealsNest Interactive Frontend Engine
+ * Handles location-based region detection, theme switching, search/filter/sort,
+ * saved deals, promo copy, deal detail hydration, share links, and Skimlinks.
  */
 (function () {
   "use strict";
 
-  const CONFIG = window.SRINEST_CONFIG || {};
-  const DEALS = Array.isArray(window.SRINEST_DEALS) ? window.SRINEST_DEALS : [];
-  const SAVED_KEY = "srinest_saved_deals_v1";
-  const THEME_KEY = "srinest_theme_v1";
+  const CONFIG = window.DEALSNEST_CONFIG || window.SRINEST_CONFIG || {};
+  const DEALS = Array.isArray(window.DEALSNEST_DEALS)
+    ? window.DEALSNEST_DEALS
+    : Array.isArray(window.SRINEST_DEALS)
+      ? window.SRINEST_DEALS
+      : [];
+
+  const SAVED_KEY = "dealsnest_saved_deals_v1";
+  const THEME_KEY = "dealsnest_theme_v1";
+  const REGION_KEY = "dealsnest_region_v1";
 
   const CATEGORIES = [
     "All",
@@ -21,19 +27,88 @@
     "Gaming"
   ];
 
-  // State
+  const REGION_LABELS = {
+    US: "🇺🇸 United States",
+    IN: "🇮🇳 India",
+    UK: "🇬🇧 United Kingdom",
+    CA: "🇨🇦 Canada",
+    EU: "🇪🇺 Europe",
+    AU: "🇦🇺 Australia",
+    ALL: "🌍 All Regions"
+  };
+
+  const EU_COUNTRIES = new Set([
+    "DE", "FR", "ES", "IT", "NL", "BE", "AT", "IE", "PT", "PL", "SE", "DK", "FI", "NO", "CH", "GR", "CZ"
+  ]);
+
+  function mapCountryCodeToRegion(code) {
+    const c = String(code || "").toUpperCase();
+    if (c === "GB" || c === "UK") return "UK";
+    if (c === "US" || c === "IN" || c === "CA" || c === "AU") return c;
+    if (EU_COUNTRIES.has(c)) return "EU";
+    return "US";
+  }
+
+  function guessRegionFromLocale() {
+    try {
+      const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
+      if (tz.includes("Kolkata") || tz.includes("Calcutta")) return "IN";
+      if (tz.includes("London")) return "UK";
+      if (tz.includes("Toronto") || tz.includes("Vancouver") || tz.includes("Montreal") || tz.includes("Edmonton")) return "CA";
+      if (tz.includes("Sydney") || tz.includes("Melbourne") || tz.includes("Brisbane") || tz.includes("Perth")) return "AU";
+      if (tz.startsWith("Europe/")) return "EU";
+
+      const lang = (navigator.language || "").toUpperCase();
+      if (lang.endsWith("-IN")) return "IN";
+      if (lang.endsWith("-GB")) return "UK";
+      if (lang.endsWith("-CA")) return "CA";
+      if (lang.endsWith("-AU")) return "AU";
+    } catch {
+      // fallback below
+    }
+    return "US";
+  }
+
+  function loadInitialRegionMode() {
+    const params = new URLSearchParams(window.location.search);
+    const paramReg = (params.get("region") || "").toUpperCase();
+    if (paramReg && (REGION_LABELS[paramReg] || paramReg === "AUTO")) {
+      return paramReg;
+    }
+    try {
+      const saved = localStorage.getItem(REGION_KEY);
+      if (saved && (REGION_LABELS[saved] || saved === "AUTO")) return saved;
+    } catch {
+      // ignore
+    }
+    return "AUTO";
+  }
+
+  const initialRegionMode = loadInitialRegionMode();
   const state = {
     query: "",
     category: "All",
     store: "All",
     sort: "trending",
     savedOnly: false,
+    regionMode: initialRegionMode,
+    detectedRegion: guessRegionFromLocale(),
     savedIds: loadSavedIds()
   };
 
+  function getActiveRegion() {
+    return state.regionMode === "AUTO" ? state.detectedRegion : state.regionMode;
+  }
+
+  function dealMatchesRegion(deal, region) {
+    if (region === "ALL") return true;
+    const regs = Array.isArray(deal.regions) && deal.regions.length ? deal.regions : ["GLOBAL"];
+    return regs.includes(region) || regs.includes("GLOBAL");
+  }
+
   function loadSavedIds() {
     try {
-      const raw = localStorage.getItem(SAVED_KEY);
+      const raw = localStorage.getItem(SAVED_KEY) || localStorage.getItem("srinest_saved_deals_v1");
       const parsed = raw ? JSON.parse(raw) : [];
       return Array.isArray(parsed) ? parsed : [];
     } catch {
@@ -60,12 +135,8 @@
       showToast("Removed deal from saved list");
     }
     persistSavedIds();
-    if (document.getElementById("dealsGrid")) {
-      renderDeals();
-    }
-    if (document.getElementById("dealDetailRoot")) {
-      renderDealDetail();
-    }
+    if (document.getElementById("dealsGrid")) renderDeals();
+    if (document.getElementById("dealDetailRoot")) renderDealDetail();
   }
 
   function updateSavedBadges() {
@@ -77,10 +148,10 @@
   // Toast
   let toastTimer = null;
   function showToast(message) {
-    let toast = document.getElementById("srinestToast");
+    let toast = document.getElementById("dealsnestToast");
     if (!toast) {
       toast = document.createElement("div");
-      toast.id = "srinestToast";
+      toast.id = "dealsnestToast";
       toast.className = "toast";
       toast.setAttribute("role", "status");
       toast.setAttribute("aria-live", "polite");
@@ -121,11 +192,24 @@
   }
 
   // Formatting helpers
-  function formatMoney(num) {
-    return "$" + Number(num).toLocaleString("en-US", {
+  function formatMoney(num, currency) {
+    const sym = currency || "$";
+    return sym + Number(num).toLocaleString("en-US", {
       minimumFractionDigits: num % 1 === 0 ? 0 : 2,
       maximumFractionDigits: 2
     });
+  }
+
+  function renderPriceRow(deal, large) {
+    const currency = deal.currency || "$";
+    const hasPrice = typeof deal.priceNow === "number" && deal.priceNow > 0;
+    const hasOld = typeof deal.priceOld === "number" && deal.priceOld > (deal.priceNow || 0);
+    const hasPct = typeof deal.discountPct === "number" && deal.discountPct > 0;
+    const nowStyle = large ? ' style="font-size:1.9rem;"' : "";
+    const nowLabel = hasPrice ? formatMoney(deal.priceNow, currency) : (hasPct ? `${deal.discountPct}% Off` : "Special Offer");
+    const oldHtml = hasOld ? `<span class="price-old">${formatMoney(deal.priceOld, currency)}</span>` : "";
+    const pctHtml = hasPct ? `<span class="discount-pill">${large ? "Save " + deal.discountPct + "%" : deal.discountPct + "% OFF"}</span>` : "";
+    return `<div class="price-row"><span class="price-now"${nowStyle}>${nowLabel}</span>${oldHtml}${pctHtml}</div>`;
   }
 
   function escapeHtml(str) {
@@ -141,7 +225,7 @@
   function initTheme() {
     let saved = null;
     try {
-      saved = localStorage.getItem(THEME_KEY);
+      saved = localStorage.getItem(THEME_KEY) || localStorage.getItem("srinest_theme_v1");
     } catch {
       saved = null;
     }
@@ -193,11 +277,69 @@
     document.body.appendChild(s);
   }
 
-  // Spotlight Deal
+  // Region Detection (Instant timezone/locale + lightweight non-blocking IP country check)
+  async function detectVisitorRegion() {
+    updateRegionIndicators();
+    if (state.regionMode !== "AUTO") return;
+
+    try {
+      const res = await fetch("https://api.country.is/", {
+        signal: AbortSignal.timeout(1800)
+      });
+      if (!res.ok) return;
+      const data = await res.json();
+      if (data && data.country) {
+        const mapped = mapCountryCodeToRegion(data.country);
+        if (mapped !== state.detectedRegion) {
+          state.detectedRegion = mapped;
+          updateRegionIndicators();
+          refreshStoreOptions();
+          renderSpotlight();
+          renderDeals();
+        }
+      }
+    } catch {
+      // Keep timezone/locale region seamlessly on timeout or offline
+    }
+  }
+
+  function updateRegionIndicators() {
+    const active = getActiveRegion();
+    const label = REGION_LABELS[active] || "🌍 Global";
+    const modeSuffix = state.regionMode === "AUTO" ? " (Auto)" : "";
+
+    const badge = document.getElementById("regionBadge");
+    if (badge) {
+      badge.textContent = `📍 ${label}${modeSuffix}`;
+    }
+
+    const heroPill = document.getElementById("heroRegionPill");
+    if (heroPill) {
+      heroPill.textContent = `✓ Hand-Checked Deals · ${label}${modeSuffix}`;
+    }
+
+    const regionSelect = document.getElementById("regionSelect");
+    if (regionSelect && regionSelect.value !== state.regionMode) {
+      regionSelect.value = state.regionMode;
+    }
+  }
+
+  // Spotlight Deal (prioritizes local region spotlight, falls back to regional or global spotlight)
   function renderSpotlight() {
     const root = document.getElementById("spotlightCard");
     if (!root || !DEALS.length) return;
-    const deal = DEALS.find((d) => d.isSpotlight) || DEALS[0];
+
+    const region = getActiveRegion();
+    const regionalDeals = DEALS.filter((d) => dealMatchesRegion(d, region));
+    const exactRegionSpotlight = regionalDeals.find(
+      (d) => d.isSpotlight && Array.isArray(d.regions) && d.regions.includes(region)
+    );
+    const deal =
+      exactRegionSpotlight ||
+      regionalDeals.find((d) => d.isSpotlight) ||
+      regionalDeals[0] ||
+      DEALS[0];
+
     const detailHref = `deal.html?id=${encodeURIComponent(deal.id)}`;
     const mediaHtml = deal.image
       ? `<a href="${detailHref}" class="spotlight-media" style="display:block;">
@@ -213,11 +355,7 @@
       ${mediaHtml}
       <h2 class="spotlight-title"><a href="${detailHref}">${escapeHtml(deal.title)}</a></h2>
       <p class="spotlight-desc">${escapeHtml(deal.summary)}</p>
-      <div class="price-row">
-        <span class="price-now">${formatMoney(deal.priceNow)}</span>
-        <span class="price-old">${formatMoney(deal.priceOld)}</span>
-        <span class="discount-pill">Save ${deal.discountPct}%</span>
-      </div>
+      ${renderPriceRow(deal, false)}
       <div class="deal-actions">
         <a class="btn btn-primary" href="${escapeHtml(deal.affiliateUrl)}" target="_blank" rel="sponsored nofollow noopener noreferrer">
           Claim Deal at ${escapeHtml(deal.store)} ↗
@@ -227,10 +365,26 @@
     `;
   }
 
-  // Category Pills & Store Dropdown
+  function refreshStoreOptions() {
+    const storeSelect = document.getElementById("storeSelect");
+    if (!storeSelect) return;
+    const region = getActiveRegion();
+    const visibleDeals = DEALS.filter((d) => dealMatchesRegion(d, region));
+    const stores = ["All", ...Array.from(new Set(visibleDeals.map((d) => d.store))).sort()];
+    if (!stores.includes(state.store)) {
+      state.store = "All";
+    }
+    storeSelect.innerHTML = stores
+      .map((s) => `<option value="${escapeHtml(s)}">${s === "All" ? "All Stores" : escapeHtml(s)}</option>`)
+      .join("");
+    storeSelect.value = state.store;
+  }
+
+  // Category Pills & Store/Region Dropdowns
   function initFilters() {
     const pillsWrap = document.getElementById("categoryPills");
     const storeSelect = document.getElementById("storeSelect");
+    const regionSelect = document.getElementById("regionSelect");
     const sortSelect = document.getElementById("sortSelect");
     const searchInput = document.getElementById("dealSearchInput");
     const clearBtn = document.getElementById("searchClearBtn");
@@ -238,7 +392,6 @@
 
     if (!pillsWrap) return;
 
-    // URL query param support (?category=... or ?q=...)
     const params = new URLSearchParams(window.location.search);
     if (params.get("category") && CATEGORIES.includes(params.get("category"))) {
       state.category = params.get("category");
@@ -263,11 +416,27 @@
       renderDeals();
     });
 
+    if (regionSelect) {
+      regionSelect.value = state.regionMode;
+      regionSelect.addEventListener("change", () => {
+        state.regionMode = regionSelect.value;
+        try {
+          localStorage.setItem(REGION_KEY, state.regionMode);
+        } catch {
+          // ignore
+        }
+        updateRegionIndicators();
+        refreshStoreOptions();
+        renderSpotlight();
+        renderDeals();
+        if (state.regionMode === "AUTO") {
+          detectVisitorRegion();
+        }
+      });
+    }
+
+    refreshStoreOptions();
     if (storeSelect) {
-      const stores = ["All", ...Array.from(new Set(DEALS.map((d) => d.store))).sort()];
-      storeSelect.innerHTML = stores
-        .map((s) => `<option value="${escapeHtml(s)}">${s === "All" ? "All Stores" : escapeHtml(s)}</option>`)
-        .join("");
       storeSelect.addEventListener("change", () => {
         state.store = storeSelect.value;
         renderDeals();
@@ -322,10 +491,19 @@
       });
     }
 
-    // Store Strip quick filter
+    // Store Strip quick filter (switches to All Regions if store isn't in active region)
     document.querySelectorAll("[data-filter-store]").forEach((tile) => {
       tile.addEventListener("click", () => {
         const targetStore = tile.getAttribute("data-filter-store");
+        if (targetStore !== "All") {
+          const activeReg = getActiveRegion();
+          const hasInReg = DEALS.some((d) => d.store === targetStore && dealMatchesRegion(d, activeReg));
+          if (!hasInReg) {
+            state.regionMode = "ALL";
+            updateRegionIndicators();
+            refreshStoreOptions();
+          }
+        }
         state.store = targetStore;
         if (storeSelect) storeSelect.value = targetStore;
         renderDeals();
@@ -337,7 +515,10 @@
 
   function getFilteredDeals() {
     const q = state.query.toLowerCase();
+    const activeRegion = getActiveRegion();
+
     let list = DEALS.filter((d) => {
+      if (!dealMatchesRegion(d, activeRegion)) return false;
       if (state.category !== "All" && d.category !== state.category) return false;
       if (state.store !== "All" && d.store !== state.store) return false;
       if (state.savedOnly && !state.savedIds.includes(d.id)) return false;
@@ -356,6 +537,13 @@
       list = list.slice().sort((a, b) => b.priceNow - a.priceNow);
     } else if (state.sort === "newest") {
       list = list.slice().sort((a, b) => (a.verifiedDate === "Today" ? -1 : 1));
+    } else if (activeRegion !== "ALL") {
+      // Featured sort puts exact local-region deals ahead of GLOBAL deals
+      list = list.slice().sort((a, b) => {
+        const aLocal = Array.isArray(a.regions) && a.regions.includes(activeRegion) ? 0 : 1;
+        const bLocal = Array.isArray(b.regions) && b.regions.includes(activeRegion) ? 0 : 1;
+        return aLocal - bLocal;
+      });
     }
 
     return list;
@@ -366,18 +554,20 @@
     const meta = document.getElementById("resultsMeta");
     if (!grid) return;
 
+    const activeRegion = getActiveRegion();
+    const regionPoolCount = DEALS.filter((d) => dealMatchesRegion(d, activeRegion)).length;
     const deals = getFilteredDeals();
 
     if (meta) {
       const label = state.savedOnly ? "saved deals" : "verified deals";
-      meta.textContent = `Showing ${deals.length} of ${DEALS.length} ${label}`;
+      meta.textContent = `Showing ${deals.length} of ${regionPoolCount} ${label}`;
     }
 
     if (!deals.length) {
       grid.innerHTML = `
         <div class="empty-state">
           <h3>No matching deals found</h3>
-          <p>Try clearing your search query, switching categories, or viewing all stores.</p>
+          <p>Try clearing your search query, switching categories, or choosing "All Regions".</p>
           <button type="button" class="btn btn-primary btn-sm" id="resetFiltersBtn">Reset All Filters</button>
         </div>
       `;
@@ -425,12 +615,18 @@
       ? `<img class="deal-visual-img" src="${escapeHtml(d.image)}" alt="${escapeHtml(d.title)}" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.remove('has-image');" />`
       : "";
 
+    const regionTag = Array.isArray(d.regions) && d.regions.includes("GLOBAL")
+      ? "Global"
+      : Array.isArray(d.regions) && d.regions.length
+        ? d.regions.join("/")
+        : "Global";
+
     return `
       <article class="deal-card">
         <div class="deal-visual ${hasImage ? "has-image" : ""}" data-cat="${escapeHtml(d.category)}">
           ${imgHtml}
           <div class="deal-visual-top">
-            <span class="store-chip">${escapeHtml(d.store)}</span>
+            <span class="store-chip">${escapeHtml(d.store)} · ${escapeHtml(regionTag)}</span>
             <span class="${badgeClass}">${escapeHtml(d.badge || "Deal")}</span>
           </div>
           <div class="deal-visual-bottom">
@@ -443,11 +639,7 @@
             <a href="${detailHref}">${escapeHtml(d.title)}</a>
           </h3>
           <p class="deal-note">${escapeHtml(d.summary)}</p>
-          <div class="price-row">
-            <span class="price-now">${formatMoney(d.priceNow)}</span>
-            <span class="price-old">${formatMoney(d.priceOld)}</span>
-            <span class="discount-pill">${d.discountPct}% OFF</span>
-          </div>
+          ${renderPriceRow(d, false)}
           ${promoHtml}
           <div class="deal-actions">
             <a class="btn btn-primary btn-sm" href="${escapeHtml(d.affiliateUrl)}" target="_blank" rel="sponsored nofollow noopener noreferrer">
@@ -502,7 +694,7 @@
       return;
     }
 
-    document.title = `${deal.title} — ${CONFIG.brandName || "Srinest"}`;
+    document.title = `${deal.title} — ${CONFIG.brandName || "DealsNest"}`;
     const isSaved = state.savedIds.includes(deal.id);
     const shareUrl = window.location.href;
 
@@ -524,6 +716,7 @@
       : "";
 
     const related = DEALS.filter((d) => d.id !== deal.id && d.category === deal.category).slice(0, 3);
+    const regionLabel = Array.isArray(deal.regions) ? deal.regions.join(", ") : "Global";
 
     root.innerHTML = `
       <div class="breadcrumb">
@@ -537,33 +730,29 @@
           <div class="prose-card">
             <div class="spotlight-header">
               <span class="spotlight-badge">${escapeHtml(deal.badge || "Verified Deal")}</span>
-              <span class="spotlight-store">${escapeHtml(deal.store)} · Checked ${escapeHtml(deal.verifiedDate)}</span>
+              <span class="spotlight-store">${escapeHtml(deal.store)} (${escapeHtml(regionLabel)}) · Checked ${escapeHtml(deal.verifiedDate)}</span>
             </div>
             <h1 style="margin:0 0 12px;font-size:clamp(1.45rem,2.6vw,2rem);line-height:1.25;">${escapeHtml(deal.title)}</h1>
             ${detailImgHtml}
             <p style="color:var(--text-muted);font-size:1.02rem;">${escapeHtml(deal.summary)}</p>
 
-            <h2>Why Srinest Recommends This Deal</h2>
+            <h2>Why DealsNest Recommends This Deal</h2>
             <p style="color:var(--text-muted);">${escapeHtml(deal.editorialNote)}</p>
 
             <h2>Key Highlights &amp; Specs</h2>
             <ul>${highlightsHtml}</ul>
 
             <p style="font-size:0.84rem;color:var(--text-subtle);margin-top:18px;">
-              <strong>Affiliate Transparency:</strong> Clicking the merchant button below may earn Srinest a small commission at no added cost to you. Prices and stock can change quickly—always confirm final checkout totals on ${escapeHtml(deal.store)}.
+              <strong>Affiliate Transparency:</strong> Clicking the merchant button below may earn DealsNest a small commission at no added cost to you. Prices and stock can change quickly—always confirm final checkout totals on ${escapeHtml(deal.store)}.
             </p>
           </div>
         </div>
 
         <aside>
           <div class="prose-card" style="position:sticky;top:88px;">
-            <div class="price-row">
-              <span class="price-now" style="font-size:1.9rem;">${formatMoney(deal.priceNow)}</span>
-              <span class="price-old">${formatMoney(deal.priceOld)}</span>
-              <span class="discount-pill">Save ${deal.discountPct}%</span>
-            </div>
+            ${renderPriceRow(deal, true)}
             <p style="margin:0 0 12px;font-size:0.86rem;color:var(--text-muted);">
-              Merchant: <strong>${escapeHtml(deal.store)}</strong> · Status: <strong>${escapeHtml(deal.expiresText)}</strong>
+              Merchant: <strong>${escapeHtml(deal.store)}</strong> · Region: <strong>${escapeHtml(regionLabel)}</strong> · <strong>${escapeHtml(deal.expiresText)}</strong>
             </p>
             ${promoBlock}
             <div class="deal-actions" style="margin-top:14px;">
@@ -583,11 +772,11 @@
             <div class="share-row">
               <button type="button" class="btn btn-secondary btn-sm" id="copyShareUrlBtn">Copy Link</button>
               <a class="btn btn-secondary btn-sm" target="_blank" rel="noopener noreferrer"
-                href="https://twitter.com/intent/tweet?text=${encodeURIComponent(deal.title + ' - ' + formatMoney(deal.priceNow))}&url=${encodeURIComponent(shareUrl)}">
+                href="https://twitter.com/intent/tweet?text=${encodeURIComponent(deal.title)}&url=${encodeURIComponent(shareUrl)}">
                 Share on X
               </a>
               <a class="btn btn-secondary btn-sm" target="_blank" rel="noopener noreferrer"
-                href="https://api.whatsapp.com/send?text=${encodeURIComponent(deal.title + ' (' + formatMoney(deal.priceNow) + ') ' + shareUrl)}">
+                href="https://api.whatsapp.com/send?text=${encodeURIComponent(deal.title + ' ' + shareUrl)}">
                 WhatsApp
               </a>
             </div>
@@ -601,7 +790,7 @@
               <div class="section-head">
                 <div>
                   <h2>More ${escapeHtml(deal.category)} Deals</h2>
-                  <p>Similar curated offers currently live on Srinest.</p>
+                  <p>Similar curated offers currently live on DealsNest.</p>
                 </div>
               </div>
               <div class="deals-grid">${related.map(renderDealCard).join("")}</div>
@@ -615,7 +804,7 @@
       copyLinkBtn.addEventListener("click", () => copyText(shareUrl, "Deal link copied! Share it anywhere."));
     }
 
-    // Inject Product/Offer JSON-LD schema dynamically for SEO
+    const currencyCodeMap = { "$": "USD", "₹": "INR", "£": "GBP", "CA$": "CAD", "A$": "AUD", "€": "EUR" };
     const ld = {
       "@context": "https://schema.org",
       "@type": "Product",
@@ -624,7 +813,7 @@
       brand: { "@type": "Brand", name: deal.store },
       offers: {
         "@type": "Offer",
-        priceCurrency: "USD",
+        priceCurrency: currencyCodeMap[deal.currency] || "USD",
         price: deal.priceNow,
         availability: "https://schema.org/InStock",
         url: shareUrl
@@ -653,7 +842,7 @@
             await fetch(endpoint, {
               method: "POST",
               headers: { "Content-Type": "application/json", Accept: "application/json" },
-              body: JSON.stringify({ email, source: "srinest-newsletter" })
+              body: JSON.stringify({ email, region: getActiveRegion(), source: "dealsnest-newsletter" })
             });
           } catch {
             // Fall through to friendly confirmation message
@@ -663,7 +852,7 @@
           statusEl.textContent = `Thanks! ${email} is queued for weekly top deal alerts.`;
         }
         if (emailInput) emailInput.value = "";
-        showToast("Subscribed to Srinest deal alerts!");
+        showToast("Subscribed to DealsNest deal alerts!");
       });
     }
 
@@ -686,7 +875,7 @@
         e.preventDefault();
         const status = document.getElementById("contactStatus");
         if (status) {
-          status.textContent = `Message received! Our team typically responds within 1–2 business days (${CONFIG.contactEmail || "deals@srinest.com"}).`;
+          status.textContent = `Message received! Our team typically responds within 1–2 business days (${CONFIG.contactEmail || "deals@dealbasket.cv"}).`;
         }
         contactForm.reset();
         showToast("Message sent!");
@@ -700,11 +889,12 @@
     initMobileNav();
     updateSavedBadges();
     initGridDelegation();
-    renderSpotlight();
     initFilters();
+    renderSpotlight();
     renderDeals();
     renderDealDetail();
     initForms();
     initAutoMonetizer();
+    detectVisitorRegion();
   });
 })();

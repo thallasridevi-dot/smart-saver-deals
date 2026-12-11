@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://thallasridevi-dot.github.io/smart-saver-deals/sitemap.xml
+Sitemap: https://dealbasket.cv/sitemap.xml
