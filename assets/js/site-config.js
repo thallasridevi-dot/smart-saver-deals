@@ -18,7 +18,17 @@ window.DEALSNEST_CONFIG = {
    */
   monetization: {
     skimlinksScriptUrl: "", // e.g., "https://s.skimresources.com/js/YOUR_SITE_ID.skimlinks.js"
-    sovrnApiKey: "",        // e.g., "YOUR_SOVRN_API_KEY"
+    sovrnApiKey: "",        // e.g., "YOUR_SOVRN_COMMERCE_API_KEY"
+  },
+
+  /**
+   * Optional Google AdSense (Auto Ads + Responsive Display Units)
+   * Once approved by AdSense, paste your Publisher ID ("ca-pub-...") below.
+   * Leave empty to keep ad slots hidden until approved.
+   */
+  ads: {
+    adsenseClientId: "",    // e.g., "ca-pub-XXXXXXXXXXXXXXXX"
+    adsenseSlotId: "",      // Optional specific responsive unit slot ID, e.g., "1234567890"
   },
 
   /**

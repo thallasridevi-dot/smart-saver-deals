@@ -354,15 +354,56 @@
     });
   }
 
-  // Optional One-Line Auto-Monetizer Loader (Skimlinks)
+  // Optional One-Line Auto-Monetizer & AdSense Loader (Skimlinks, Sovrn Commerce, Google AdSense)
   function initAutoMonetizer() {
-    const url = CONFIG.monetization && CONFIG.monetization.skimlinksScriptUrl;
-    if (!url || !url.startsWith("https://")) return;
-    const s = document.createElement("script");
-    s.type = "text/javascript";
-    s.async = true;
-    s.src = url;
-    document.body.appendChild(s);
+    const mon = CONFIG.monetization || {};
+    if (mon.skimlinksScriptUrl && mon.skimlinksScriptUrl.startsWith("https://")) {
+      const s = document.createElement("script");
+      s.type = "text/javascript";
+      s.async = true;
+      s.src = mon.skimlinksScriptUrl;
+      document.body.appendChild(s);
+    }
+
+    if (mon.sovrnApiKey && mon.sovrnApiKey.trim()) {
+      window.vglnk = { key: mon.sovrnApiKey.trim() };
+      const v = document.createElement("script");
+      v.type = "text/javascript";
+      v.async = true;
+      v.src = "https://cdn.viglink.com/api/vglnk.js";
+      document.body.appendChild(v);
+    }
+
+    const ads = CONFIG.ads || {};
+    if (ads.adsenseClientId && /^ca-pub-\d+$/.test(ads.adsenseClientId.trim())) {
+      const client = ads.adsenseClientId.trim();
+      const adScript = document.createElement("script");
+      adScript.async = true;
+      adScript.crossOrigin = "anonymous";
+      adScript.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${encodeURIComponent(client)}`;
+      document.head.appendChild(adScript);
+
+      const slotId = ads.adsenseSlotId && ads.adsenseSlotId.trim();
+      if (slotId) {
+        document.querySelectorAll("[data-ad-slot-container]").forEach((wrap) => {
+          wrap.style.display = "block";
+          wrap.innerHTML = `
+            <span class="ad-label">Sponsored</span>
+            <ins class="adsbygoogle"
+              style="display:block"
+              data-ad-client="${escapeHtml(client)}"
+              data-ad-slot="${escapeHtml(slotId)}"
+              data-ad-format="auto"
+              data-full-width-responsive="true"></ins>
+          `;
+          try {
+            (window.adsbygoogle = window.adsbygoogle || []).push({});
+          } catch {
+            // AdSense script will initialize queued slots on load
+          }
+        });
+      }
+    }
   }
 
   // Region Detection (Instant timezone/locale + lightweight non-blocking IP country check)
