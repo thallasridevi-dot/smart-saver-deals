@@ -1,0 +1,17 @@
+{
+  "name": "DealsNest — Daily Deals & Verified Discounts",
+  "short_name": "DealsNest",
+  "description": "Curated daily deals, verified promo codes, and smart buying guides matched to your location.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#ea580c",
+  "icons": [
+    {
+      "src": "assets/img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

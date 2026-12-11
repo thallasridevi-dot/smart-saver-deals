@@ -15,6 +15,9 @@ import fs from "node:fs";
 import path from "node:path";
 
 const DEALS_FILE = path.resolve(process.cwd(), "assets/js/deals-data.js");
+const SITEMAP_FILE = path.resolve(process.cwd(), "sitemap.xml");
+const FEED_FILE = path.resolve(process.cwd(), "feed.xml");
+const SITE_ORIGIN = "https://dealbasket.cv";
 const MAX_TOTAL_DEALS = 32;
 const MAX_AUTO_RSS_DEALS = 10;
 const DEFAULT_RSS_FEEDS =
@@ -145,6 +148,32 @@ function parseRegions(rawRegions) {
   return ["US"];
 }
 
+function getActiveSeasonKey() {
+  const m = new Date().getUTCMonth() + 1;
+  if (m === 1 || m === 2) return "winter";
+  if (m >= 3 && m <= 5) return "spring";
+  if (m === 6 || m === 7) return "summer";
+  if (m === 8 || m === 9) return "school";
+  if (m === 10 || m === 11) return "blackfriday";
+  return "holiday";
+}
+
+function inferSeasons(text, rawSeasons) {
+  if (Array.isArray(rawSeasons) && rawSeasons.length) return rawSeasons;
+  if (typeof rawSeasons === "string" && rawSeasons.trim()) {
+    return rawSeasons.split(/[,;|]/).map((s) => s.trim().toLowerCase()).filter(Boolean);
+  }
+  const seasons = new Set([getActiveSeasonKey()]);
+  const t = String(text || "").toLowerCase();
+  if (/black friday|cyber/.test(t)) seasons.add("blackfriday");
+  if (/holiday|christmas|gift|year-end|winter/.test(t)) seasons.add("holiday");
+  if (/back to school|student|college|dorm/.test(t)) seasons.add("school");
+  if (/summer|prime/.test(t)) seasons.add("summer");
+  if (/spring|easter|memorial/.test(t)) seasons.add("spring");
+  if (/new year|winter/.test(t)) seasons.add("winter");
+  return Array.from(seasons);
+}
+
 function normalizeDeal(raw) {
   const title = stripHtml(raw.title || "");
   const affiliateUrl = String(raw.affiliateUrl || "").trim();
@@ -168,6 +197,7 @@ function normalizeDeal(raw) {
     network: stripHtml(raw.network || "Affiliate Feed"),
     category,
     regions: parseRegions(raw.regions),
+    seasons: inferSeasons(`${title} ${raw.summary || ""}`, raw.seasons),
     currency: String(raw.currency || "$").trim() || "$",
     image: String(raw.image || "").trim(),
     priceNow,
@@ -395,6 +425,75 @@ function mergeDeals(incoming, existing) {
   return merged;
 }
 
+function escapeXml(str) {
+  return String(str || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&apos;");
+}
+
+function buildSitemapXml(deals) {
+  const today = new Date().toISOString().slice(0, 10);
+  const staticUrls = [
+    { loc: `${SITE_ORIGIN}/`, freq: "daily", prio: "1.0" },
+    { loc: `${SITE_ORIGIN}/guides.html`, freq: "weekly", prio: "0.9" },
+    { loc: `${SITE_ORIGIN}/submit-deal.html`, freq: "monthly", prio: "0.6" },
+    { loc: `${SITE_ORIGIN}/about.html`, freq: "monthly", prio: "0.6" },
+    { loc: `${SITE_ORIGIN}/affiliate-disclosure.html`, freq: "monthly", prio: "0.5" },
+    { loc: `${SITE_ORIGIN}/privacy-policy.html`, freq: "monthly", prio: "0.5" },
+    { loc: `${SITE_ORIGIN}/contact.html`, freq: "monthly", prio: "0.5" }
+  ];
+  const dealUrls = deals.map((d) => ({
+    loc: `${SITE_ORIGIN}/deal.html?id=${encodeURIComponent(d.id)}`,
+    freq: "daily",
+    prio: "0.8"
+  }));
+  const entries = [...staticUrls, ...dealUrls]
+    .map(
+      (u) => `  <url>
+    <loc>${escapeXml(u.loc)}</loc>
+    <lastmod>${today}</lastmod>
+    <changefreq>${u.freq}</changefreq>
+    <priority>${u.prio}</priority>
+  </url>`
+    )
+    .join("\n");
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${entries}\n</urlset>\n`;
+}
+
+function buildRssFeedXml(deals) {
+  const pubDate = new Date().toUTCString();
+  const items = deals
+    .slice(0, 20)
+    .map((d) => {
+      const link = `${SITE_ORIGIN}/deal.html?id=${encodeURIComponent(d.id)}`;
+      const priceText = d.priceNow > 0 ? `${d.currency || "$"}${d.priceNow}` : `${d.discountPct || ""}% Off`;
+      return `    <item>
+      <title>${escapeXml(`${d.store}: ${d.title} (${priceText})`)}</title>
+      <link>${escapeXml(link)}</link>
+      <guid isPermaLink="true">${escapeXml(link)}</guid>
+      <category>${escapeXml(d.category)}</category>
+      <description>${escapeXml(d.summary)}</description>
+      <pubDate>${pubDate}</pubDate>
+    </item>`;
+    })
+    .join("\n");
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>DealsNest — Daily Curated Deals</title>
+    <link>${SITE_ORIGIN}/</link>
+    <description>Hand-verified daily price drops, software promos, and retail offers matched by region.</description>
+    <language>en-us</language>
+    <lastBuildDate>${pubDate}</lastBuildDate>
+${items}
+  </channel>
+</rss>
+`;
+}
+
 async function main() {
   const existing = loadExistingDeals();
   const incoming = [];
@@ -434,7 +533,9 @@ async function main() {
 window.DEALSNEST_DEALS = ${JSON.stringify(finalDeals, null, 2)};
 `;
   fs.writeFileSync(DEALS_FILE, header, "utf8");
-  console.log(`Updated deals-data.js with ${finalDeals.length} total deals (${incoming.length} newly fetched).`);
+  fs.writeFileSync(SITEMAP_FILE, buildSitemapXml(finalDeals), "utf8");
+  fs.writeFileSync(FEED_FILE, buildRssFeedXml(finalDeals), "utf8");
+  console.log(`Updated deals-data.js, sitemap.xml, and feed.xml (${finalDeals.length} total deals).`);
 }
 
 main().catch((err) => {

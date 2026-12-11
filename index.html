@@ -6,15 +6,23 @@
   <title>DealsNest — Curated Daily Deals, Verified Promo Codes &amp; Buying Guides</title>
   <meta name="description" content="Discover hand-picked daily deals matched to your region, verified promo codes, and smart buying guides across tech, software, home goods, fashion, travel, and gaming on DealsNest." />
   <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#ea580c" />
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="alternate" type="application/rss+xml" title="DealsNest Daily Deals RSS" href="feed.xml" />
   <link rel="canonical" href="https://dealbasket.cv/" />
 
   <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="DealsNest — Curated Daily Deals &amp; Verified Discounts" />
+  <meta property="og:url" content="https://dealbasket.cv/" />
+  <meta property="og:title" content="DealsNest — Today's Top Verified Deals &amp; Promo Codes" />
   <meta property="og:description" content="Hand-verified daily price drops tailored to your location across retail, SaaS tools, travel, and gaming." />
+  <meta property="og:image" content="https://dealbasket.cv/assets/img/deals/sony-wh1000xm5-anc.jpg" />
   <meta property="og:site_name" content="DealsNest" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="DealsNest — Today's Top Verified Deals &amp; Promo Codes" />
+  <meta name="twitter:description" content="Save up to 86% on verified electronics, VPNs, web hosting, home gear, and travel." />
+  <meta name="twitter:image" content="https://dealbasket.cv/assets/img/deals/sony-wh1000xm5-anc.jpg" />
 
   <link rel="stylesheet" href="assets/css/styles.css" />
 
@@ -22,15 +30,54 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "DealsNest",
-    "url": "https://dealbasket.cv/",
-    "description": "Curated daily deals matched to visitor location, verified discounts, and smart buying guides across tech, software, home, fashion, travel, and gaming.",
-    "potentialAction": {
-      "@type": "SearchAction",
-      "target": "https://dealbasket.cv/?q={search_term_string}",
-      "query-input": "required name=search_term_string"
-    }
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "DealsNest",
+        "url": "https://dealbasket.cv/",
+        "logo": "https://dealbasket.cv/assets/img/favicon.svg"
+      },
+      {
+        "@type": "WebSite",
+        "name": "DealsNest",
+        "url": "https://dealbasket.cv/",
+        "description": "Curated daily deals matched to visitor location, verified discounts, and smart buying guides across tech, software, home, fashion, travel, and gaming.",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://dealbasket.cv/?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does DealsNest verify daily deals and discounts?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "DealsNest compares sale prices against standard street pricing across major authorized retailers and software providers, prioritizing genuine drops over inflated list prices."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does DealsNest show deals for my country automatically?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. DealsNest automatically detects your region on load to display local retail offers alongside global software, hosting, travel, and gaming deals, and lets you switch regions anytime."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is DealsNest free to use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. DealsNest is 100% free for shoppers and reader-supported through transparent affiliate partnerships at no added cost to buyers."
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
 </head>
@@ -70,6 +117,16 @@
     </div>
   </header>
 
+  <!-- Live Trending Ticker -->
+  <div class="deals-ticker" aria-label="Trending deals">
+    <div class="container ticker-inner" id="dealsTicker">
+      <span class="ticker-label">🔥 Live Drops</span>
+      <a href="#dealsSection" class="ticker-chip">Up to 86% Off VPN &amp; Hosting</a>
+      <a href="#dealsSection" class="ticker-chip">Verified Electronics Clearance</a>
+      <a href="#dealsSection" class="ticker-chip">Auto-Matched to Your Region</a>
+    </div>
+  </div>
+
   <main>
     <!-- Hero & Spotlight Deal -->
     <section class="hero">
@@ -106,6 +163,15 @@
       </div>
     </section>
 
+    <!-- Year-Round Seasonal Deals Showcase (Auto-selects active season, switchable anytime) -->
+    <section class="seasonal-section" id="seasonalShowcase" aria-label="Seasonal Deals Showcase">
+      <div class="container">
+        <div class="seasonal-banner" id="seasonalBanner" data-season="holiday">
+          <!-- Populated dynamically by app.js based on current date & visitor location -->
+        </div>
+      </div>
+    </section>
+
     <!-- Category Filters & Deals Grid -->
     <section class="toolbar-section" id="dealsSection">
       <div class="container">
@@ -137,6 +203,7 @@
             <label for="sortSelect" class="sr-only" style="position:absolute;left:-9999px;">Sort deals</label>
             <select id="sortSelect" class="select-input" aria-label="Sort deals">
               <option value="trending">Sort: Featured</option>
+              <option value="seasonal">Sort: Current Season First</option>
               <option value="discount">Sort: Biggest % Off</option>
               <option value="price-asc">Sort: Price Low to High</option>
               <option value="price-desc">Sort: Price High to Low</option>
@@ -147,6 +214,21 @@
 
         <div class="deals-grid" id="dealsGrid" aria-live="polite">
           <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Category Discovery -->
+    <section class="section-block">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>What Are You Shopping For Today?</h2>
+            <p>Jump straight to top verified savings in your region by category.</p>
+          </div>
+        </div>
+        <div class="cat-tiles-grid" id="categoryTilesGrid">
+          <!-- Populated dynamically by app.js -->
         </div>
       </div>
     </section>
@@ -254,6 +336,32 @@
         </div>
       </div>
     </section>
+
+    <!-- FAQ Section (Matches FAQPage JSON-LD for Google Rich Snippets) -->
+    <section class="section-block">
+      <div class="container" style="max-width:900px;">
+        <div class="section-head">
+          <div>
+            <h2>Frequently Asked Questions</h2>
+            <p>Quick answers on how DealsNest verifies offers and keeps deal hunting free.</p>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>How does DealsNest verify daily deals and discounts?</summary>
+            <p>Every curated listing compares the live promo price against typical street prices across major authorized retailers and official software providers, filtering out inflated list-price tricks.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Does DealsNest show deals for my country automatically?</summary>
+            <p>Yes. DealsNest automatically detects your region on page load to surface relevant local stores alongside global software, hosting, travel, and gaming offers—and you can switch regions anytime in the filter bar.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Is DealsNest free to use?</summary>
+            <p>Yes, 100% free. DealsNest is reader-supported via transparent <a href="affiliate-disclosure.html" style="color:var(--primary);text-decoration:underline;">affiliate partnerships</a> at zero extra cost to you.</p>
+          </details>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- Footer -->
@@ -291,10 +399,11 @@
         </div>
 
         <div class="footer-col">
-          <h4>Compliance</h4>
+          <h4>Compliance &amp; Feeds</h4>
           <ul>
             <li><a href="affiliate-disclosure.html">Affiliate Disclosure</a></li>
             <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="feed.xml">RSS Deal Feed</a></li>
             <li><a href="sitemap.xml">Sitemap</a></li>
           </ul>
         </div>

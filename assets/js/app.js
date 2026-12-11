@@ -37,6 +37,91 @@
     ALL: "🌍 All Regions"
   };
 
+  // Year-round seasonal shopping calendar (automatically selects active season by month)
+  const SEASON_EVENTS = [
+    {
+      key: "winter",
+      months: [1, 2],
+      label: "Winter & New Year",
+      pill: "❄️ Jan–Feb · New Year & Winter Clearance",
+      title: "New Year Tech, Wellness & Winter Clearance Deals",
+      subtitle: "Fresh-start savings on privacy tools, home upgrades, monitors, and pre-spring travel getaways.",
+      regionalSub: {
+        IN: "Republic Day electronics & winter travel drops across India plus global software savings."
+      }
+    },
+    {
+      key: "spring",
+      months: [3, 4, 5],
+      label: "Spring Refresh",
+      pill: "🌱 Mar–May · Spring Refresh & Travel Season",
+      title: "Spring Home Refresh, Running Gear & Getaway Deals",
+      subtitle: "Seasonal markdowns on cordless vacuums, kitchen favorites, running shoes, and spring travel bundles.",
+      regionalSub: {
+        IN: "Summer-prep appliance drops, travel packages, and creator software deals across India."
+      }
+    },
+    {
+      key: "summer",
+      months: [6, 7],
+      label: "Mid-Year & Summer",
+      pill: "☀️ Jun–Jul · Mid-Year Prime & Summer Drops",
+      title: "Mid-Year Tech Blowout & Summer Sale Highlights",
+      subtitle: "Price-matched summer deals competing with Prime-week events on audio, kitchen gear, and vacation stays.",
+      regionalSub: {
+        IN: "Mid-year Monsoon & Prime-rivaling electronics and travel offers across India."
+      }
+    },
+    {
+      key: "school",
+      months: [8, 9],
+      label: "Back-to-School",
+      pill: "🎓 Aug–Sep · Back-to-School & Creator Tech",
+      title: "Back-to-School Laptops, Monitors, Software & Dorm Gear",
+      subtitle: "Student-verified Adobe discounts, IPS monitors, 3D printers, web hosting, and ANC headphones for study.",
+      regionalSub: {
+        IN: "College tech, student software suites, and early pre-festive drops across India."
+      }
+    },
+    {
+      key: "blackfriday",
+      months: [10, 11],
+      label: "Black Friday & Festive",
+      pill: "⚡ Oct–Nov · Festive, Black Friday & Cyber Deals",
+      title: "Black Friday, Cyber Week & Major Retail Price Cuts",
+      subtitle: "The year's deepest discounts on 4K OLED TVs, flagship headphones, multi-year VPNs, and web hosting.",
+      regionalSub: {
+        IN: "Diwali Festive Sale drops on Flipkart & Croma alongside global Black Friday software deals."
+      }
+    },
+    {
+      key: "holiday",
+      months: [12],
+      label: "Holiday & Year-End",
+      pill: "🎁 December · Holiday Gift & Year-End Clearance",
+      title: "December Holiday Clearance & Best Year-End Deals",
+      subtitle: "Last-chance gift markdowns, post-Cyber inventory clearance on TVs & audio, and winter travel savings.",
+      regionalSub: {
+        IN: "Year-End & Winter Holiday discounts across Flipkart, Croma, MakeMyTrip, and global SaaS."
+      }
+    }
+  ];
+
+  function getCalendarSeasonKey() {
+    const month = new Date().getMonth() + 1;
+    const found = SEASON_EVENTS.find((s) => s.months.includes(month));
+    return found ? found.key : "holiday";
+  }
+
+  function loadInitialSeasonKey() {
+    const params = new URLSearchParams(window.location.search);
+    const paramSeason = (params.get("season") || "").toLowerCase();
+    if (SEASON_EVENTS.some((s) => s.key === paramSeason)) {
+      return paramSeason;
+    }
+    return getCalendarSeasonKey();
+  }
+
   const EU_COUNTRIES = new Set([
     "DE", "FR", "ES", "IT", "NL", "BE", "AT", "IE", "PT", "PL", "SE", "DK", "FI", "NO", "CH", "GR", "CZ"
   ]);
@@ -93,6 +178,7 @@
     savedOnly: false,
     regionMode: initialRegionMode,
     detectedRegion: guessRegionFromLocale(),
+    activeSeason: loadInitialSeasonKey(),
     savedIds: loadSavedIds()
   };
 
@@ -209,7 +295,9 @@
     const nowLabel = hasPrice ? formatMoney(deal.priceNow, currency) : (hasPct ? `${deal.discountPct}% Off` : "Special Offer");
     const oldHtml = hasOld ? `<span class="price-old">${formatMoney(deal.priceOld, currency)}</span>` : "";
     const pctHtml = hasPct ? `<span class="discount-pill">${large ? "Save " + deal.discountPct + "%" : deal.discountPct + "% OFF"}</span>` : "";
-    return `<div class="price-row"><span class="price-now"${nowStyle}>${nowLabel}</span>${oldHtml}${pctHtml}</div>`;
+    const savingsAmt = hasPrice && hasOld ? Math.round(deal.priceOld - deal.priceNow) : 0;
+    const saveAmtHtml = savingsAmt >= 5 ? `<span class="save-amt-pill">Save ${formatMoney(savingsAmt, currency)}</span>` : "";
+    return `<div class="price-row"><span class="price-now"${nowStyle}>${nowLabel}</span>${oldHtml}${pctHtml}${saveAmtHtml}</div>`;
   }
 
   function escapeHtml(str) {
@@ -294,6 +382,9 @@
           state.detectedRegion = mapped;
           updateRegionIndicators();
           refreshStoreOptions();
+          renderTicker();
+          renderSeasonalShowcase();
+          renderCategoryTiles();
           renderSpotlight();
           renderDeals();
         }
@@ -427,6 +518,9 @@
         }
         updateRegionIndicators();
         refreshStoreOptions();
+        renderTicker();
+        renderSeasonalShowcase();
+        renderCategoryTiles();
         renderSpotlight();
         renderDeals();
         if (state.regionMode === "AUTO") {
@@ -531,6 +625,13 @@
 
     if (state.sort === "discount") {
       list = list.slice().sort((a, b) => b.discountPct - a.discountPct);
+    } else if (state.sort === "seasonal") {
+      list = list.slice().sort((a, b) => {
+        const aHit = Array.isArray(a.seasons) && a.seasons.includes(state.activeSeason) ? 0 : 1;
+        const bHit = Array.isArray(b.seasons) && b.seasons.includes(state.activeSeason) ? 0 : 1;
+        if (aHit !== bHit) return aHit - bHit;
+        return (b.discountPct || 0) - (a.discountPct || 0);
+      });
     } else if (state.sort === "price-asc") {
       list = list.slice().sort((a, b) => a.priceNow - b.priceNow);
     } else if (state.sort === "price-desc") {
@@ -657,19 +758,185 @@
             >
               ${isSaved ? "♥" : "♡"}
             </button>
+            <button
+              type="button"
+              class="save-btn"
+              data-share-id="${escapeHtml(d.id)}"
+              aria-label="Share ${escapeHtml(d.title)}"
+              title="Share deal"
+            >
+              ↗
+            </button>
           </div>
         </div>
       </article>
     `;
   }
 
-  // Event delegation for deal cards (copy code & save deal)
+  function renderSeasonalShowcase() {
+    const banner = document.getElementById("seasonalBanner");
+    if (!banner || !DEALS.length) return;
+
+    const currentCalKey = getCalendarSeasonKey();
+    const seasonObj = SEASON_EVENTS.find((s) => s.key === state.activeSeason) || SEASON_EVENTS[0];
+    const region = getActiveRegion();
+
+    banner.setAttribute("data-season", seasonObj.key);
+
+    const regionPool = DEALS.filter((d) => dealMatchesRegion(d, region));
+    const seasonalMatches = regionPool.filter(
+      (d) => Array.isArray(d.seasons) && (d.seasons.includes(seasonObj.key) || d.seasons.includes("all-year"))
+    );
+
+    // Prioritize exact local-region seasonal deals, then highest discounts
+    const topSeasonal = (seasonalMatches.length ? seasonalMatches : regionPool)
+      .slice()
+      .sort((a, b) => {
+        const aExactSeason = Array.isArray(a.seasons) && a.seasons.includes(seasonObj.key) ? 0 : 1;
+        const bExactSeason = Array.isArray(b.seasons) && b.seasons.includes(seasonObj.key) ? 0 : 1;
+        if (aExactSeason !== bExactSeason) return aExactSeason - bExactSeason;
+        const aLocal = Array.isArray(a.regions) && a.regions.includes(region) ? 0 : 1;
+        const bLocal = Array.isArray(b.regions) && b.regions.includes(region) ? 0 : 1;
+        if (aLocal !== bLocal) return aLocal - bLocal;
+        return (b.discountPct || 0) - (a.discountPct || 0);
+      })
+      .slice(0, 3);
+
+    const tabsHtml = SEASON_EVENTS.map((s) => {
+      const isActive = s.key === seasonObj.key;
+      const isNow = s.key === currentCalKey;
+      return `
+        <button type="button" class="season-tab ${isActive ? "active" : ""}" data-season-tab="${escapeHtml(s.key)}">
+          <span>${escapeHtml(s.label)}</span>
+          ${isNow ? '<span class="season-now-tag">Live</span>' : ""}
+        </button>
+      `;
+    }).join("");
+
+    const subtitleText =
+      (seasonObj.regionalSub && seasonObj.regionalSub[region]) || seasonObj.subtitle;
+    const isViewingLive = seasonObj.key === currentCalKey;
+
+    banner.innerHTML = `
+      <div class="seasonal-top">
+        <div>
+          <span class="seasonal-live-pill">
+            <span class="live-dot" aria-hidden="true"></span>
+            ${escapeHtml(seasonObj.pill)}${isViewingLive ? " · Active Now" : " · Preview"}
+          </span>
+          <h2>${escapeHtml(seasonObj.title)}</h2>
+          <p class="seasonal-sub">${escapeHtml(subtitleText)}</p>
+        </div>
+        <button type="button" class="btn btn-primary btn-sm" id="sortSeasonalBtn">
+          Sort All Deals by ${escapeHtml(seasonObj.label)} ↓
+        </button>
+      </div>
+      <div class="season-tabs" role="tablist" aria-label="Year-round seasonal events">
+        ${tabsHtml}
+      </div>
+      <div class="seasonal-grid">
+        ${topSeasonal.map((d) => renderDealCard(d)).join("")}
+      </div>
+    `;
+  }
+
+  function renderTicker() {
+    const ticker = document.getElementById("dealsTicker");
+    if (!ticker || !DEALS.length) return;
+    const region = getActiveRegion();
+    const pool = DEALS.filter((d) => dealMatchesRegion(d, region))
+      .slice()
+      .sort((a, b) => (b.discountPct || 0) - (a.discountPct || 0))
+      .slice(0, 5);
+    const chips = pool
+      .map((d) => {
+        const pct = d.discountPct ? `${d.discountPct}% Off ` : "";
+        return `<a href="deal.html?id=${encodeURIComponent(d.id)}" class="ticker-chip">${escapeHtml(pct + d.store + " — " + d.title.slice(0, 38) + (d.title.length > 38 ? "…" : ""))}</a>`;
+      })
+      .join("");
+    ticker.innerHTML = `<span class="ticker-label">🔥 Live Drops</span>${chips}`;
+  }
+
+  function renderCategoryTiles() {
+    const grid = document.getElementById("categoryTilesGrid");
+    if (!grid) return;
+    const region = getActiveRegion();
+    const visible = DEALS.filter((d) => dealMatchesRegion(d, region));
+    const meta = [
+      { cat: "Tech & Electronics", icon: "🎧", sub: "TVs, audio & monitors" },
+      { cat: "Software & SaaS", icon: "🛡️", sub: "VPNs, hosting & apps" },
+      { cat: "Home & Kitchen", icon: "🏠", sub: "Appliances & vacuums" },
+      { cat: "Fashion & Beauty", icon: "👟", sub: "Shoes & skincare sets" },
+      { cat: "Travel", icon: "✈️", sub: "Hotels & packages" },
+      { cat: "Gaming", icon: "🎮", sub: "Steam & PC bundles" }
+    ];
+    grid.innerHTML = meta
+      .map((m) => {
+        const count = visible.filter((d) => d.category === m.cat).length;
+        return `
+          <button type="button" class="cat-tile" data-jump-cat="${escapeHtml(m.cat)}">
+            <span class="cat-tile-icon" aria-hidden="true">${m.icon}</span>
+            <div>
+              <strong>${escapeHtml(m.cat)} (${count})</strong>
+              <span>${escapeHtml(m.sub)}</span>
+            </div>
+          </button>
+        `;
+      })
+      .join("");
+  }
+
+  // Event delegation for deal cards (copy code, save deal, share, category tiles)
   function initGridDelegation() {
     document.addEventListener("click", (e) => {
       const copyBtn = e.target.closest("[data-copy-code]");
       if (copyBtn) {
         const code = copyBtn.getAttribute("data-copy-code");
         copyText(code, `Promo code "${code}" copied!`);
+        return;
+      }
+
+      const shareBtn = e.target.closest("[data-share-id]");
+      if (shareBtn) {
+        const id = shareBtn.getAttribute("data-share-id");
+        const deal = DEALS.find((d) => d.id === id);
+        if (!deal) return;
+        const url = new URL(`deal.html?id=${encodeURIComponent(id)}`, window.location.href).href;
+        if (navigator.share) {
+          navigator.share({ title: deal.title, text: deal.summary, url }).catch(() => {});
+        } else {
+          copyText(url, "Deal link copied — share it anywhere!");
+        }
+        return;
+      }
+
+      const jumpCat = e.target.closest("[data-jump-cat]");
+      if (jumpCat) {
+        const cat = jumpCat.getAttribute("data-jump-cat");
+        state.category = cat;
+        document.querySelectorAll(".cat-pill").forEach((el) => {
+          el.classList.toggle("active", el.getAttribute("data-category") === cat);
+        });
+        renderDeals();
+        const sec = document.getElementById("dealsSection");
+        if (sec) sec.scrollIntoView({ behavior: "smooth" });
+        return;
+      }
+
+      const seasonTab = e.target.closest("[data-season-tab]");
+      if (seasonTab) {
+        state.activeSeason = seasonTab.getAttribute("data-season-tab");
+        renderSeasonalShowcase();
+        return;
+      }
+
+      if (e.target.closest("#sortSeasonalBtn")) {
+        state.sort = "seasonal";
+        const sortSel = document.getElementById("sortSelect");
+        if (sortSel) sortSel.value = "seasonal";
+        renderDeals();
+        const sec = document.getElementById("dealsSection");
+        if (sec) sec.scrollIntoView({ behavior: "smooth" });
         return;
       }
 
@@ -890,6 +1157,9 @@
     updateSavedBadges();
     initGridDelegation();
     initFilters();
+    renderTicker();
+    renderSeasonalShowcase();
+    renderCategoryTiles();
     renderSpotlight();
     renderDeals();
     renderDealDetail();
