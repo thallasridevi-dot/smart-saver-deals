@@ -1113,16 +1113,24 @@
     }
 
     const currencyCodeMap = { "$": "USD", "₹": "INR", "£": "GBP", "CA$": "CAD", "A$": "AUD", "€": "EUR" };
+    const imageUrl = new URL(
+      deal.image || "assets/img/deals/sony-wh1000xm5-anc.jpg",
+      window.location.href
+    ).href;
+    const validUntil = new Date(Date.now() + 14 * 24 * 60 * 60 * 1000).toISOString().slice(0, 10);
+
     const ld = {
       "@context": "https://schema.org",
       "@type": "Product",
       name: deal.title,
+      image: [imageUrl],
       description: deal.summary,
       brand: { "@type": "Brand", name: deal.store },
       offers: {
         "@type": "Offer",
         priceCurrency: currencyCodeMap[deal.currency] || "USD",
         price: deal.priceNow,
+        priceValidUntil: validUntil,
         availability: "https://schema.org/InStock",
         url: shareUrl
       }
