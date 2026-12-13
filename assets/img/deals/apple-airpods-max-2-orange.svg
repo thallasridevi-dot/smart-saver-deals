@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="ambg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#fff7ed"/>
+    </linearGradient>
+    <linearGradient id="cup" x1="250" y1="150" x2="550" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fdba74"/>
+      <stop offset="50%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#ambg)"/>
+  <ellipse cx="400" cy="396" rx="165" ry="18" fill="#e2e8f0"/>
+  <path d="M275 235 C275 118 525 118 525 235" stroke="#fdba74" stroke-width="26" stroke-linecap="round"/>
+  <path d="M275 235 C275 118 525 118 525 235" stroke="#f97316" stroke-width="6" stroke-opacity="0.35" stroke-linecap="round"/>
+  <rect x="268" y="218" width="14" height="48" rx="7" fill="#cbd5e1"/>
+  <rect x="518" y="218" width="14" height="48" rx="7" fill="#cbd5e1"/>
+  <rect x="228" y="252" width="76" height="118" rx="34" fill="url(#cup)"/>
+  <rect x="286" y="262" width="24" height="98" rx="12" fill="#fed7aa"/>
+  <rect x="496" y="252" width="76" height="118" rx="34" fill="url(#cup)"/>
+  <rect x="490" y="262" width="24" height="98" rx="12" fill="#fed7aa"/>
+  <circle cx="266" cy="285" r="7" fill="#ffffff" fill-opacity="0.45"/>
+</svg>

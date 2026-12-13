@@ -7,6 +7,33 @@
  */
 window.DEALSNEST_DEALS = [
   {
+    id: "apple-airpods-max-2-orange-walmart",
+    title: "Apple AirPods Max 2 (Orange) Wireless Over-Ear ANC Headphones",
+    store: "Walmart",
+    network: "Sovrn Commerce",
+    category: "Tech & Electronics",
+    regions: ["US"],
+    seasons: ["holiday", "blackfriday", "school", "winter"],
+    currency: "$",
+    image: "assets/img/deals/apple-airpods-max-2-orange.svg",
+    priceNow: 449.00,
+    priceOld: 549.00,
+    discountPct: 18,
+    badge: "Save $100",
+    isSpotlight: false,
+    verifiedDate: "Today",
+    expiresText: "Free shipping & holiday returns",
+    promoCode: "",
+    affiliateUrl: "https://sovrn.co/l7s7mty",
+    summary: "Powered by the Apple H2 chip with improved Active Noise Cancellation, Conversation Awareness, and up to 2 months free Apple Music.",
+    editorialNote: "Walmart's $100 markdown brings Apple's latest AirPods Max 2 (Orange colorway) down from $549 to $449 with free shipping and holiday return eligibility.",
+    highlights: [
+      "Apple H2 chip with improved Active Noise Cancellation",
+      "Conversation Awareness + Spatial Audio",
+      "Includes free shipping & extended holiday returns at Walmart"
+    ]
+  },
+  {
     id: "sony-wh1000xm5-anc",
     title: "Sony WH-1000XM5 Wireless Active Noise Cancelling Headphones",
     store: "Best Buy",
