@@ -27,7 +27,7 @@ window.DEALSNEST_CONFIG = {
    * Leave empty to keep ad slots hidden until approved.
    */
   ads: {
-    adsenseClientId: "",    // e.g., "ca-pub-XXXXXXXXXXXXXXXX"
+    adsenseClientId: "ca-pub-3377542897086243",    // Configured for dealbasket.cv
     adsenseSlotId: "",      // Optional specific responsive unit slot ID, e.g., "1234567890"
   },
 

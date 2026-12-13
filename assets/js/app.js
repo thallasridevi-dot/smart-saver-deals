@@ -377,11 +377,13 @@
     const ads = CONFIG.ads || {};
     if (ads.adsenseClientId && /^ca-pub-\d+$/.test(ads.adsenseClientId.trim())) {
       const client = ads.adsenseClientId.trim();
-      const adScript = document.createElement("script");
-      adScript.async = true;
-      adScript.crossOrigin = "anonymous";
-      adScript.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${encodeURIComponent(client)}`;
-      document.head.appendChild(adScript);
+      if (!document.querySelector('script[src*="adsbygoogle.js"]')) {
+        const adScript = document.createElement("script");
+        adScript.async = true;
+        adScript.crossOrigin = "anonymous";
+        adScript.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${encodeURIComponent(client)}`;
+        document.head.appendChild(adScript);
+      }
 
       const slotId = ads.adsenseSlotId && ads.adsenseSlotId.trim();
       if (slotId) {
