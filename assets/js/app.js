@@ -1051,6 +1051,18 @@
     const isSaved = state.savedIds.includes(deal.id);
     const shareUrl = window.location.href;
 
+    // Set unique canonical URL per deal page so Google indexes each deal separately
+    const canonicalHref = id
+      ? `${(CONFIG.siteUrl || "https://dealbasket.cv").replace(/\/$/, "")}/deal.html?id=${encodeURIComponent(deal.id)}`
+      : `${(CONFIG.siteUrl || "https://dealbasket.cv").replace(/\/$/, "")}/`;
+    let canonicalTag = document.querySelector('link[rel="canonical"]');
+    if (!canonicalTag) {
+      canonicalTag = document.createElement("link");
+      canonicalTag.rel = "canonical";
+      document.head.appendChild(canonicalTag);
+    }
+    canonicalTag.href = canonicalHref;
+
     const promoBlock = deal.promoCode
       ? `<div class="promo-box" style="margin-top:16px">
           <span>Use Promo Code: <span class="promo-code">${escapeHtml(deal.promoCode)}</span></span>
@@ -1244,8 +1256,8 @@
     }
   }
 
-  // Boot
-  document.addEventListener("DOMContentLoaded", () => {
+  // Boot (runs immediately if DOM is already parsed, ensuring fast bot rendering)
+  function boot() {
     initTheme();
     initMobileNav();
     updateSavedBadges();
@@ -1260,5 +1272,11 @@
     initForms();
     initAutoMonetizer();
     detectVisitorRegion();
-  });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", boot);
+  } else {
+    boot();
+  }
 })();
