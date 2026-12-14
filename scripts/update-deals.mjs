@@ -463,6 +463,14 @@ function buildSitemapXml(deals) {
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${entries}\n</urlset>\n`;
 }
 
+function resolveFeedImage(imgPath) {
+  const fallback = `${SITE_ORIGIN}/assets/img/deals/sony-wh1000xm5-anc.jpg`;
+  const raw = String(imgPath || "").trim();
+  if (!raw || raw.endsWith(".svg")) return fallback;
+  if (raw.startsWith("http://") || raw.startsWith("https://")) return raw;
+  return `${SITE_ORIGIN}/${raw.replace(/^\/+/, "")}`;
+}
+
 function buildRssFeedXml(deals) {
   const pubDate = new Date().toUTCString();
   const items = deals
@@ -470,18 +478,22 @@ function buildRssFeedXml(deals) {
     .map((d) => {
       const link = `${SITE_ORIGIN}/deal.html?id=${encodeURIComponent(d.id)}`;
       const priceText = d.priceNow > 0 ? `${d.currency || "$"}${d.priceNow}` : `${d.discountPct || ""}% Off`;
+      const imgUrl = resolveFeedImage(d.image);
+      const mimeType = imgUrl.toLowerCase().endsWith(".png") ? "image/png" : "image/jpeg";
       return `    <item>
       <title>${escapeXml(`${d.store}: ${d.title} (${priceText})`)}</title>
       <link>${escapeXml(link)}</link>
       <guid isPermaLink="true">${escapeXml(link)}</guid>
       <category>${escapeXml(d.category)}</category>
       <description>${escapeXml(d.summary)}</description>
+      <enclosure url="${escapeXml(imgUrl)}" length="0" type="${mimeType}" />
+      <media:content url="${escapeXml(imgUrl)}" medium="image" type="${mimeType}" />
       <pubDate>${pubDate}</pubDate>
     </item>`;
     })
     .join("\n");
   return `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0">
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
     <title>DealsNest — Daily Curated Deals</title>
     <link>${SITE_ORIGIN}/</link>
