@@ -374,6 +374,29 @@
       document.body.appendChild(v);
     }
 
+    const analytics = CONFIG.analytics || {};
+    if (analytics.ga4MeasurementId && /^G-[A-Z0-9]+$/i.test(analytics.ga4MeasurementId.trim())) {
+      const gaId = analytics.ga4MeasurementId.trim();
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+      window.gtag("js", new Date());
+      window.gtag("config", gaId);
+      const gaScript = document.createElement("script");
+      gaScript.async = true;
+      gaScript.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(gaId)}`;
+      document.head.appendChild(gaScript);
+    }
+
+    if (analytics.cloudflareBeaconToken && analytics.cloudflareBeaconToken.trim()) {
+      if (!document.querySelector('script[src*="cloudflareinsights.com/beacon.min.js"]')) {
+        const cfScript = document.createElement("script");
+        cfScript.type = "module";
+        cfScript.src = "https://static.cloudflareinsights.com/beacon.min.js";
+        cfScript.setAttribute("data-cf-beacon", JSON.stringify({ token: analytics.cloudflareBeaconToken.trim() }));
+        document.body.appendChild(cfScript);
+      }
+    }
+
     const ads = CONFIG.ads || {};
     if (ads.adsenseClientId && /^ca-pub-\d+$/.test(ads.adsenseClientId.trim())) {
       const client = ads.adsenseClientId.trim();
@@ -929,13 +952,33 @@
       .join("");
   }
 
-  // Event delegation for deal cards (copy code, save deal, share, category tiles)
+  function trackAnalyticsEvent(name, params) {
+    if (typeof window.gtag === "function") {
+      try {
+        window.gtag("event", name, params || {});
+      } catch {
+        // ignore analytics errors
+      }
+    }
+  }
+
+  // Event delegation for deal cards (copy code, save deal, share, category tiles, outbound clicks)
   function initGridDelegation() {
     document.addEventListener("click", (e) => {
+      const outbound = e.target.closest('a[rel*="sponsored"]');
+      if (outbound) {
+        trackAnalyticsEvent("affiliate_click", {
+          link_url: outbound.getAttribute("href") || "",
+          link_text: (outbound.textContent || "").trim(),
+          region: getActiveRegion()
+        });
+      }
+
       const copyBtn = e.target.closest("[data-copy-code]");
       if (copyBtn) {
         const code = copyBtn.getAttribute("data-copy-code");
         copyText(code, `Promo code "${code}" copied!`);
+        trackAnalyticsEvent("copy_promo_code", { promo_code: code });
         return;
       }
 

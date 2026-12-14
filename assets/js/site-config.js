@@ -32,6 +32,15 @@ window.DEALSNEST_CONFIG = {
   },
 
   /**
+   * Optional Free Visitor Analytics (Google Analytics 4 & Cloudflare Web Analytics)
+   * Paste your GA4 Measurement ID ("G-XXXXXXXXXX") and/or Cloudflare Web Analytics token.
+   */
+  analytics: {
+    ga4MeasurementId: "",      // e.g., "G-XXXXXXXXXX"
+    cloudflareBeaconToken: "a1a307b64874495c97decad3e24e736b", // Configured for dealbasket.cv
+  },
+
+  /**
    * Optional Free Form Endpoint (e.g., Formspree or Web3Forms)
    * Leave empty to use built-in local confirmation + mailto fallback.
    */
