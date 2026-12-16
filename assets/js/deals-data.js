@@ -1,12 +1,43 @@
 /**
- * DealsNest Curated Deals Catalog (Auto-synced 2026-12-15)
+ * DealsNest Curated Deals Catalog (Auto-synced 2026-12-16)
  * ---------------------------------------------------------------------------
  * Managed via scripts/update-deals.mjs and .github/workflows/update-deals.yml
  */
 window.DEALSNEST_DEALS = [
   {
-    "id": "amazon-32-in-1-wesdut-t-handle-magnetic-ratchet-screwdri",
-    "title": "32-in-1 Wesdut T-Handle Magnetic Ratchet Screwdriver Set $12.80",
+    "id": "amazon-just-dance-decades-of-hits-limited-edition-ninten",
+    "title": "Just Dance: Decades of Hits Limited Edition (Nintendo Switch, Code in Box) $15",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Gaming",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday",
+      "summer"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 15,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20539596-just-dance-2027-decades-of-hits-limited-edition-switch-code-in-box-14-99-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Amazon has *Just Dance: Decades of Hits Limited Edition* (Nintendo Switch, Code in Box) on sale for *$14.99*. *Shipping is free* w/ Prime or on $25+ orders. Thanks to Community Member *gabe23111*...",
+    "editorialNote": "Amazon has *Just Dance: Decades of Hits Limited Edition* (Nintendo Switch, Code in Box) on sale for *$14.99*. *Shipping is free* w/ Prime or on $25+ orders. Thanks to Community Member *gabe23111*...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-select-accounts-12-oz-taco-bell-creamy-sauce-chip",
+    "title": "Select Accounts: 12-Oz Taco Bell Creamy Sauce (Chipotle) $1.60 w/ S&S",
     "store": "Amazon",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -18,40 +49,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 12.8,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20532471-wesdut-32-piece-magnetic-ratchet-screwdriver-set-w-t-handle-s2-steel-bits-12-81-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Wesdut Tools via Amazon [amazon.com] has *Wesdut 32-Piece Magnetic Ratchet Screwdriver Set w/ T-Handle & S2 Steel Bits* on sale for $23.30 - $10.49 off w/ code 2TMCZ6D0 = *$12.81*. Shipping is free...",
-    "editorialNote": "Wesdut Tools via Amazon [amazon.com] has *Wesdut 32-Piece Magnetic Ratchet Screwdriver Set w/ T-Handle & S2 Steel Bits* on sale for $23.30 - $10.49 off w/ code 2TMCZ6D0 = *$12.81*. Shipping is free...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "nike-nike-men-s-metcon-10-amp-training-shoes-black-hyper",
-    "title": "Nike Men's Metcon 10 AMP Training Shoes (Black/ Hyper Punch/ Metallic Platinum) $68.25 + Free S&H",
-    "store": "Nike",
-    "network": "Daily Deal Feed",
-    "category": "Software & SaaS",
-    "regions": [
-      "US",
-      "UK",
-      "EU",
-      "CA"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 68.25,
+    "priceNow": 1.6,
     "priceOld": 0,
     "discountPct": 25,
     "badge": "Daily Drop",
@@ -59,20 +57,20 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20528100-nike-men-s-metcon-10-amp-training-shoes-black-hyper-punch-metallic-platinum-68-23-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Nike [nike.com] has *Nike Men's Metcon 10 AMP Training Shoes (Black/ Hyper Punch/ Metallic Platinum)* on sale for $90.97 - 25% off when you apply promo code FINISH at checkout = *$68.23*. Shipping is...",
-    "editorialNote": "Nike [nike.com] has *Nike Men's Metcon 10 AMP Training Shoes (Black/ Hyper Punch/ Metallic Platinum)* on sale for $90.97 - 25% off when you apply promo code FINISH at checkout = *$68.23*. Shipping is...",
+    "affiliateUrl": "https://slickdeals.net/f/20503428-12-oz-taco-bell-creamy-avocado-ranch-or-chipotle-sauce-1-59-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Amazon [amazon.com] has *12-Oz Taco Bell* Creamy Avocado Ranch [amazon.com] or Chipotle Sauce [amazon.com] on sale for $2.27 - 25% off when you 'clip' the coupon on product page [amazon.com] - an...",
+    "editorialNote": "Amazon [amazon.com] has *12-Oz Taco Bell* Creamy Avocado Ranch [amazon.com] or Chipotle Sauce [amazon.com] on sale for $2.27 - 25% off when you 'clip' the coupon on product page [amazon.com] - an...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "walmart-split-fiction-ps5-25-free-pickup",
-    "title": "Split Fiction (PS5) $25 + Free Pickup",
-    "store": "Walmart",
+    "id": "amazon-soundcore-by-anker-q31i-noise-cancelling-over-ear",
+    "title": "Soundcore by Anker Q31i Noise Cancelling Over-Ear Headphones (Various) $60 + Free S&H",
+    "store": "Amazon",
     "network": "Daily Deal Feed",
-    "category": "Gaming",
+    "category": "Tech & Electronics",
     "regions": [
       "US"
     ],
@@ -81,6 +79,187 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
+    "priceNow": 60,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20499381-soundcore-by-anker-q31i-adaptive-noise-cancelling-over-ear-headphones-various-colors-59-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Amazon.com: Soundcore by Anker Q31i, Adaptive Noise Cancelling Over-Ear Headphones | LDAC Hi-Res Wireless Audio, 50H ANC Playtime, Comfortable Fit, Clear Calls, Dual Connection, Bluetooth 6.0, Custom...",
+    "editorialNote": "Amazon.com: Soundcore by Anker Q31i, Adaptive Noise Cancelling Over-Ear Headphones | LDAC Hi-Res Wireless Audio, 50H ANC Playtime, Comfortable Fit, Clear Calls, Dual Connection, Bluetooth 6.0, Custom...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-150-ct-purple-ladybug-scratch-art-mini-notes-vari",
+    "title": "150-Ct Purple Ladybug Scratch Art Mini Notes (Various) $6",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday",
+      "summer"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 6,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20513925-150-count-purple-ladybug-rainbow-scratch-art-notes-for-kids-5-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Purple Ladybug (USA) via Amazon [amazon.com] has *150-Count Purple Ladybug Scratch Art Notes for Kids* on sale w/ code SNOTE599 for *$5*.*99.* Shipping is free w/ Prime or on orders $35+. *Colors...",
+    "editorialNote": "Purple Ladybug (USA) via Amazon [amazon.com] has *150-Count Purple Ladybug Scratch Art Notes for Kids* on sale w/ code SNOTE599 for *$5*.*99.* Shipping is free w/ Prime or on orders $35+. *Colors...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "best-buy-contixo-f19-arvo-foldable-drone-w-1080p-cam-fpv",
+    "title": "Contixo F19 Arvo Foldable Drone w/ 1080p Cam, FPV, Obstacle Avoidance & 2 Batteries $40 + Free S&H",
+    "store": "Best Buy",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 40,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20518320-contixo-f19-arvo-foldable-drone-w-1080p-fpv-camera-2-batteries-silver-39-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "*Best Buy* [bestbuy.com] has *Contixo F19 Arvo Foldable Drone w/ 1080P FPV Camera & 2 Batteries (Silver)* on sale for *$39.99*. *Shipping is free.* *Compiled From Merchant's Product...",
+    "editorialNote": "*Best Buy* [bestbuy.com] has *Contixo F19 Arvo Foldable Drone w/ 1080P FPV Camera & 2 Batteries (Silver)* on sale for *$39.99*. *Shipping is free.* *Compiled From Merchant's Product...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-120-ct-techmark-personalized-return-address-label",
+    "title": "120-Ct TechMark Personalized Return Address Labels (1\" x 2\") $2.50 + Free S&H",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Software & SaaS",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 2.5,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20468715-120-ct-techmark-personalized-return-address-labels-2-49-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "TechMatte via Amazon has *120-Count TechMark Personalized Return Address Labels* (1\" x 2\") for $4.99 - $2.50 when you apply promo code K7B2OPMH at checkout = *$2.49*. *Shipping is free*. Note: Be...",
+    "editorialNote": "TechMatte via Amazon has *120-Count TechMark Personalized Return Address Labels* (1\" x 2\") for $4.99 - $2.50 when you apply promo code K7B2OPMH at checkout = *$2.49*. *Shipping is free*. Note: Be...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "expedia-united-airlines-roundtrip-nonstop-flights-new-je",
+    "title": "United Airlines Roundtrip Nonstop Flights: New Jersey to Tokyo, Japan $878 (Limited Travel Feb 2027)",
+    "store": "Expedia",
+    "network": "Daily Deal Feed",
+    "category": "Travel",
+    "regions": [
+      "GLOBAL"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 878,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20498652-round-trip-new-jersey-to-tokyo-japan-878-nonstop-airfares-on-united-airlines-be-with-1-free-checked-bag-limited-travel-february-2027?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "United Airlines and Expedia have round trip airfares travelling from New Jersey (EWR) to Tokyo Japan (NRT) for $878 nonstop. These are basic economy fares that will allow you to have a personal item,...",
+    "editorialNote": "United Airlines and Expedia have round trip airfares travelling from New Jersey (EWR) to Tokyo Japan (NRT) for $878 nonstop. These are basic economy fares that will allow you to have a personal item,...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "slickdeals-5-pc-2-2-oz-ferrero-rocher-premium-milk-choco",
+    "title": "5-Pc 2.2-Oz Ferrero Rocher Premium Milk Chocolate Hazelnut Box $2.25 Free Pickup on $10+",
+    "store": "Slickdeals",
+    "network": "Daily Deal Feed",
+    "category": "Software & SaaS",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 2.25,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20502153-5-pieces-2-2-oz-ferrero-rocher-premium-milk-chocolate-hazelnut-individually-wrapped-2-49-free-store-pick-up-on-10?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Walgreens [walgreens.com] has *5-Pieces 2.2-Oz Ferrero Rocher Premium Milk Chocolate Hazelnut, Individually Wrapped* on sale for $2.49. Free store pick-up on orders of $10 + Product Description...",
+    "editorialNote": "Walgreens [walgreens.com] has *5-Pieces 2.2-Oz Ferrero Rocher Premium Milk Chocolate Hazelnut, Individually Wrapped* on sale for $2.49. Free store pick-up on orders of $10 + Product Description...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "walmart-meguiar-s-complete-car-care-kit-for-25-free-ship",
+    "title": "Meguiar's Complete Car Care Kit for $25 + free shipping w/ $35",
+    "store": "Walmart",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "https://d.dlnws.com/64599/1797388463-product-trimmed.png?h=165&amp;w=250",
     "priceNow": 25,
     "priceOld": 0,
     "discountPct": 0,
@@ -89,50 +268,17 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20531829-split-fiction-ps5-24-97-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Walmart [walmart.com] has *Split Fiction* (PlayStation 5) on sale for *$24.97*. Shipping is free w/ Walmart+ ($1 trial available [walmart.com]) or on orders $35+. Features:[list][*]Synopsis: (From...",
-    "editorialNote": "Walmart [walmart.com] has *Split Fiction* (PlayStation 5) on sale for *$24.97*. Shipping is free w/ Walmart+ ($1 trial available [walmart.com]) or on orders $35+. Features:[list][*]Synopsis: (From...",
+    "affiliateUrl": "https://www.dealnews.com/products/Meguiars/Meguiars-Complete-Car-Care-Kit/572816.html?iref=rss",
+    "summary": "Walmart offers the Meguiar's Complete Car Care Kit for $24.88.&nbsp; That's a $19 low.&nbsp; Choose pickup or spend $35 to avoid the $6.99 shipping charge. Buy Now at Walmart",
+    "editorialNote": "Walmart offers the Meguiar's Complete Car Care Kit for $24.88.&nbsp; That's a $19 low.&nbsp; Choose pickup or spend $35 to avoid the $6.99 shipping charge. Buy Now at Walmart",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "nike-nike-unisex-react-hyperset-volleyball-shoes-white-g",
-    "title": "Nike Unisex React HyperSet Volleyball Shoes (White/ Gum Light Brown/ Black) $55.50 + Free S&H",
-    "store": "Nike",
-    "network": "Daily Deal Feed",
-    "category": "Software & SaaS",
-    "regions": [
-      "US",
-      "UK",
-      "EU",
-      "CA"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 55.5,
-    "priceOld": 0,
-    "discountPct": 25,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20525889-nike-react-hyperset-volleyball-shoes-white-gum-light-brown-black-55-48-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Nike [nike.com] has *Nike React HyperSet Volleyball Shoes (White/ Gum Light Brown/ Black)* on sale for $73.97 - 25% off when you apply promo code FINISH at checkout = *$55.48. *Shipping is free for...",
-    "editorialNote": "Nike [nike.com] has *Nike React HyperSet Volleyball Shoes (White/ Gum Light Brown/ Black)* on sale for $73.97 - 25% off when you apply promo code FINISH at checkout = *$55.48. *Shipping is free for...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "walmart-men-s-relaxed-fit-button-up-shirt-w-short-sleeve",
-    "title": "Men's Relaxed Fit Button-Up Shirt w/ Short Sleeves (Inside Out or Disney) $6.50",
+    "id": "walmart-hyper-tough-12v-cordless-50-piece-project-kit-fo",
+    "title": "Hyper Tough 12V Cordless 50-Piece Project Kit for $40 + free shipping",
     "store": "Walmart",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -143,8 +289,8 @@ window.DEALSNEST_DEALS = [
       "holiday"
     ],
     "currency": "$",
-    "image": "",
-    "priceNow": 6.5,
+    "image": "https://d.dlnws.com/64599/1797387651-product-trimmed.png?h=167&amp;w=250",
+    "priceNow": 40,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -152,161 +298,9 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20531358-men-s-relaxed-fit-button-up-shirt-w-short-sleeves-inside-out-or-disney-6-50?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Only Mickey and Inside Out shirts left in most sizes. The 3XL size has more options. S https://www.walmart.com/ip/Inside...9548061768 https://www.walmart.com/ip/Inside...9553313192 M...",
-    "editorialNote": "Only Mickey and Inside Out shirts left in most sizes. The 3XL size has more options. S https://www.walmart.com/ip/Inside...9548061768 https://www.walmart.com/ip/Inside...9553313192 M...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-silent-hill-townfall-day-one-edition-ps5-23",
-    "title": "Silent Hill: Townfall Day One Edition (PS5) $23",
-    "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Gaming",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday",
-      "summer"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 23,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20533185-silent-hill-townfall-day-one-edition-ps5-22-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Amazon has *Silent Hill: Townfall Day One Edition* (PlayStation 5) on sale for *$22.99*. *Shipping is free* with Prime or orders $25-$35+. Thanks to Deal Hunter *Eragorn* for finding this deal. ...",
-    "editorialNote": "Amazon has *Silent Hill: Townfall Day One Edition* (PlayStation 5) on sale for *$22.99*. *Shipping is free* with Prime or orders $25-$35+. Thanks to Deal Hunter *Eragorn* for finding this deal. ...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-3-port-wegear-100w-gan-slim-usb-c-wall-charger-w-",
-    "title": "3-Port wegear 100W GaN Slim USB-C Wall Charger w/ Foldable Plug $17 + Free S&H",
-    "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday",
-      "summer"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 17,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20527896-prime-100w-wegear-gan-3-port-usb-c-wall-charger-w-foldable-pins-silver-or-black-16-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Lenovo product marketplace, inc. via Amazon [amazon.com] has for *Prime Members*: *100W Wegear GaN 3-Port Usb-C Wall Charger w/ Foldable Pins (Silver or Black)* on sale for $34.99 - $18 off when you...",
-    "editorialNote": "Lenovo product marketplace, inc. via Amazon [amazon.com] has for *Prime Members*: *100W Wegear GaN 3-Port Usb-C Wall Charger w/ Foldable Pins (Silver or Black)* on sale for $34.99 - $18 off when you...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "slickdeals-refurb-43mm-citizen-men-s-sport-date-solar-po",
-    "title": "Refurb: 43mm Citizen Men's Sport Date Solar Powered Eco-Drive Watch $120 + Free S&H",
-    "store": "Slickdeals",
-    "network": "Daily Deal Feed",
-    "category": "Fashion & Beauty",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 120,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20526855-refurbished-citizen-men-s-eco-drive-watch-43mm-120?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "REFURBISHED Citizen Men's Red Black Silicone Date Window Eco-Drive Watch 43 MM AW1769-10E ...",
-    "editorialNote": "REFURBISHED Citizen Men's Red Black Silicone Date Window Eco-Drive Watch 43 MM AW1769-10E ...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "walmart-cincinnati-reds-men-s-top-ranking-cooperstown-co",
-    "title": "Cincinnati Reds Men's Top Ranking Cooperstown Collection Classic Fit Ringer T-Shirt for $4 + free shipping w/ $35",
-    "store": "Walmart",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "https://d.dlnws.com/64599/1797322628-cincinnati-reds-men-s-red-top-ranking-cooperstown-collection-t-shirt-up-to-size-3xl_e9efe9b4-5fc1-45.avif?h=250&amp;w=250",
-    "priceNow": 4,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/Cincinnati-Reds-Mens-Top-Ranking-Cooperstown-Collection-Classic-Fit-Ringer-T-Shirt-for-4-free-shipping-w-35/22504685.html?iref=rss",
-    "summary": "At Walmart, this Cincinnati Reds Cooperstown Collection ringer t-shirt is $13 off the regular price. Shipping adds $6.99 or is free over $35. (Pickup may also be available.) Buy Now at Walmart",
-    "editorialNote": "At Walmart, this Cincinnati Reds Cooperstown Collection ringer t-shirt is $13 off the regular price. Shipping adds $6.99 or is free over $35. (Pickup may also be available.) Buy Now at Walmart",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "walmart-msi-cyborg-ryzen-7-260-15-6-gaming-laptop-w-rtx-",
-    "title": "MSI Cyborg Ryzen 7 260 15.6\" Gaming Laptop w/ RTX 5070 for $1,199 + free shipping",
-    "store": "Walmart",
-    "network": "Daily Deal Feed",
-    "category": "Gaming",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "https://d.dlnws.com/64599/1797302130-msi-cyborg-15-6-144hz-gaming-laptop-amd-ryzen-7-260-nvidia-geforce-rtx-5070-16gb-ram-1tb-ssd-2026_f1.avif?h=250&amp;w=250",
-    "priceNow": 1199,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/products/MSI/MSI-Cyborg-Ryzen-7-260-15-6-Gaming-Laptop-w-RTX-5070/572308.html?iref=rss",
-    "summary": "Walmart offers the MSI Cyborg Ryzen 7 260 15.6\" Gaming Laptop for $1,199.&nbsp; That's a $400 low.&nbsp; Shipping is free. Buy Now at Walmart Features 15.6\" 1920 x 1080 display AMD Ryzen 7 260 processor NVIDIA GeForce RT",
-    "editorialNote": "Walmart offers the MSI Cyborg Ryzen 7 260 15.6\" Gaming Laptop for $1,199.&nbsp; That's a $400 low.&nbsp; Shipping is free. Buy Now at Walmart Features 15.6\" 1920 x 1080 display AMD Ryzen 7 260 processor NVIDIA GeForce RTX 5070 8GB graphics 16GB RAM & 1TB SSD Windows 11",
+    "affiliateUrl": "https://www.dealnews.com/products/Hyper-Tough/Hyper-Tough-12-V-Cordless-50-Piece-Project-Kit/572808.html?iref=rss",
+    "summary": "Walmart offers the Hyper Tough 12V Cordless 50-Piece Project Kit for $39.97.&nbsp; That's a $5 savings.&nbsp; Shipping is free. Buy Now at Walmart",
+    "editorialNote": "Walmart offers the Hyper Tough 12V Cordless 50-Piece Project Kit for $39.97.&nbsp; That's a $5 savings.&nbsp; Shipping is free. Buy Now at Walmart",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
