@@ -16,6 +16,7 @@
   const SAVED_KEY = "dealsnest_saved_deals_v1";
   const THEME_KEY = "dealsnest_theme_v1";
   const REGION_KEY = "dealsnest_region_v1";
+  const GEO_CACHE_KEY = "dealsnest_geo_region_v1";
 
   const CATEGORIES = [
     "All",
@@ -135,6 +136,12 @@
   }
 
   function guessRegionFromLocale() {
+    try {
+      const cachedGeo = sessionStorage.getItem(GEO_CACHE_KEY);
+      if (cachedGeo && REGION_LABELS[cachedGeo]) return cachedGeo;
+    } catch {
+      // ignore sessionStorage access errors
+    }
     try {
       const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
       if (tz.includes("Kolkata") || tz.includes("Calcutta")) return "IN";
@@ -431,10 +438,16 @@
     }
   }
 
-  // Region Detection (Instant timezone/locale + lightweight non-blocking IP country check)
+  // Region Detection (Instant timezone/locale + cached IP lookup)
   async function detectVisitorRegion() {
     updateRegionIndicators();
     if (state.regionMode !== "AUTO") return;
+
+    try {
+      if (sessionStorage.getItem(GEO_CACHE_KEY)) return;
+    } catch {
+      // ignore
+    }
 
     try {
       const res = await fetch("https://api.country.is/", {
@@ -444,6 +457,11 @@
       const data = await res.json();
       if (data && data.country) {
         const mapped = mapCountryCodeToRegion(data.country);
+        try {
+          sessionStorage.setItem(GEO_CACHE_KEY, mapped);
+        } catch {
+          // ignore
+        }
         if (mapped !== state.detectedRegion) {
           state.detectedRegion = mapped;
           updateRegionIndicators();
@@ -500,7 +518,7 @@
     const detailHref = `deal.html?id=${encodeURIComponent(deal.id)}`;
     const mediaHtml = deal.image
       ? `<a href="${detailHref}" class="spotlight-media" style="display:block;">
-          <img src="${escapeHtml(deal.image)}" alt="${escapeHtml(deal.title)}" loading="eager" onerror="this.parentElement.style.display='none'" />
+          <img src="${escapeHtml(deal.image)}" alt="${escapeHtml(deal.title)}" width="640" height="360" loading="eager" onerror="this.parentElement.style.display='none'" />
         </a>`
       : "";
 
@@ -779,7 +797,7 @@
 
     const hasImage = Boolean(d.image);
     const imgHtml = hasImage
-      ? `<img class="deal-visual-img" src="${escapeHtml(d.image)}" alt="${escapeHtml(d.title)}" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.remove('has-image');" />`
+      ? `<img class="deal-visual-img" src="${escapeHtml(d.image)}" alt="${escapeHtml(d.title)}" width="640" height="360" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.remove('has-image');" />`
       : "";
 
     const regionTag = Array.isArray(d.regions) && d.regions.includes("GLOBAL")
@@ -1076,7 +1094,7 @@
 
     const detailImgHtml = deal.image
       ? `<div class="detail-hero-media">
-          <img src="${escapeHtml(deal.image)}" alt="${escapeHtml(deal.title)}" onerror="this.parentElement.style.display='none'" />
+          <img src="${escapeHtml(deal.image)}" alt="${escapeHtml(deal.title)}" width="800" height="450" onerror="this.parentElement.style.display='none'" />
         </div>`
       : "";
 

@@ -56,6 +56,11 @@
 
 html {
   scroll-behavior: smooth;
+  scrollbar-gutter: stable;
+}
+
+main {
+  min-height: 75vh;
 }
 
 body {
@@ -236,7 +241,7 @@ textarea {
   display: grid;
   grid-template-columns: 1.25fr 0.95fr;
   gap: 28px;
-  align-items: center;
+  align-items: start;
 }
 
 .hero-pill {
@@ -370,6 +375,13 @@ textarea {
   padding: 20px;
   box-shadow: var(--shadow-lg);
   position: relative;
+  min-height: 476px;
+  display: flex;
+  flex-direction: column;
+}
+
+.spotlight-card .deal-actions {
+  margin-top: auto;
 }
 
 .spotlight-header {
@@ -422,12 +434,20 @@ textarea {
   margin: 0 0 8px;
   font-size: 1.18rem;
   line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
 .spotlight-desc {
   margin: 0 0 14px;
   font-size: 0.9rem;
   color: var(--text-muted);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
 .price-row {
@@ -469,6 +489,7 @@ textarea {
   flex-wrap: wrap;
   gap: 8px;
   margin-bottom: 14px;
+  min-height: 38px;
 }
 
 .cat-pill {
@@ -542,6 +563,7 @@ textarea {
   color: var(--surface);
   font-size: 0.82rem;
   padding: 8px 0;
+  min-height: 41px;
   border-bottom: 1px solid var(--border);
 }
 
@@ -601,6 +623,7 @@ textarea {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
   gap: 12px;
+  min-height: 82px;
 }
 
 .cat-tile {
@@ -691,6 +714,7 @@ textarea {
 .seasonal-banner {
   border-radius: var(--radius-lg);
   padding: 24px;
+  min-height: 660px;
   border: 1px solid var(--border);
   box-shadow: var(--shadow-md);
   background: linear-gradient(135deg, #fff7ed 0%, #fef2f2 50%, #ecfdf5 100%);
@@ -842,6 +866,7 @@ textarea {
   display: none;
   margin: 22px auto;
   padding: 12px;
+  min-height: 110px;
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   background: var(--surface);
@@ -859,14 +884,21 @@ textarea {
 }
 
 @media (max-width: 980px) {
+  .seasonal-banner {
+    min-height: 1120px;
+  }
   .seasonal-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (max-width: 720px) {
+  .spotlight-card {
+    min-height: 510px;
+  }
   .seasonal-banner {
     padding: 18px;
+    min-height: 1580px;
   }
   .seasonal-grid {
     grid-template-columns: 1fr;
@@ -879,6 +911,10 @@ textarea {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
   padding: 10px 0 40px;
+}
+
+#dealsGrid {
+  min-height: 1200px;
 }
 
 .deal-card {
@@ -951,6 +987,8 @@ textarea {
 
 .detail-hero-media {
   width: 100%;
+  aspect-ratio: 16 / 9;
+  min-height: 220px;
   max-height: 340px;
   border-radius: var(--radius-md);
   overflow: hidden;
@@ -1347,6 +1385,10 @@ textarea {
 }
 
 /* Deal Detail Page */
+#dealDetailRoot {
+  min-height: 85vh;
+}
+
 .detail-layout {
   padding: 32px 0 56px;
   display: grid;
