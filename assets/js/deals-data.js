@@ -1,12 +1,12 @@
 /**
- * DealsNest Curated Deals Catalog (Auto-synced 2026-12-16)
+ * DealsNest Curated Deals Catalog (Auto-synced 2026-12-17)
  * ---------------------------------------------------------------------------
  * Managed via scripts/update-deals.mjs and .github/workflows/update-deals.yml
  */
 window.DEALSNEST_DEALS = [
   {
-    "id": "amazon-18-oz-yeti-rambler-flip-chug-cap-bottle-pace-purp",
-    "title": "18-Oz YETI Rambler Flip Chug Cap Bottle (Pace Purple) $20.80",
+    "id": "amazon-2-pk-joyroom-2-port-up-to-125w-car-chargers-11",
+    "title": "2-Pk JOYROOM 2-Port up to 125W Car Chargers $11",
     "store": "Amazon",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -14,12 +14,11 @@ window.DEALSNEST_DEALS = [
       "US"
     ],
     "seasons": [
-      "holiday",
-      "summer"
+      "holiday"
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 20.8,
+    "priceNow": 11,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -27,17 +26,137 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20534004-18-ounce-yeti-rambler-flip-chug-cap-bottle-pace-purple-20-80-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "YETI Authorized via Amazon [amazon.com] has *YETI Rambler 18-Oz Flip Chug Cap Bottle (Pace Purple)* on sale for *$20.80*. Shipping is free w/ Prime or on orders...",
-    "editorialNote": "YETI Authorized via Amazon [amazon.com] has *YETI Rambler 18-Oz Flip Chug Cap Bottle (Pace Purple)* on sale for *$20.80*. Shipping is free w/ Prime or on orders...",
+    "affiliateUrl": "https://slickdeals.net/f/20536326-2-pack-joyroom-2-port-up-to-125w-car-chargers-pd-65w-qc-60w-10-98-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "XiaoChengTech via Amazon [amazon.com] has *2-Pack JOYROOM 2-Port up to 125W Car Chargers (PD 65W + QC 60W)* on sale for $13.99 - $3.01 with promo code JOYROOMVIP1 = *$10.98*. Shipping is free w/...",
+    "editorialNote": "XiaoChengTech via Amazon [amazon.com] has *2-Pack JOYROOM 2-Port up to 125W Car Chargers (PD 65W + QC 60W)* on sale for $13.99 - $3.01 with promo code JOYROOMVIP1 = *$10.98*. Shipping is free w/...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "walmart-761-pc-lego-up-scaled-santa-minifigure-building-",
-    "title": "761-Pc LEGO Up-Scaled Santa Minifigure Building Toy Set (40820) $30",
+    "id": "slickdeals-us-mobile-new-lines-256gb-locked-google-pixel",
+    "title": "US Mobile New Lines: 256GB Locked Google Pixel 11 Pro w/ Purchase of Annual Plan $349 (Port-In Required) + $10 S/H",
+    "store": "Slickdeals",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 349,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20538213-google-pixel-11-pro-349-regular-price-1-099-at-us-mobile?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Google Pixel 11 Pro $349 (Regular price$1,099) with a new annual or 18-month plan. $449 without plan purchase. Pixel flash sale starts December 17, 2026 at 11 AM ET and runs to December 21, 2026...",
+    "editorialNote": "Google Pixel 11 Pro $349 (Regular price$1,099) with a new annual or 18-month plan. $449 without plan purchase. Pixel flash sale starts December 17, 2026 at 11 AM ET and runs to December 21, 2026...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-select-accts-8-pk-4-23-oz-maruchan-yakisoba-insta",
+    "title": "Select Accts: 8-Pk 4.23-Oz Maruchan Yakisoba Instant Ramen Noodles (Orange Chicken) $6.30 w/ S&S",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 6.3,
+    "priceOld": 0,
+    "discountPct": 30,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20545989-8-pack-4-2-oz-maruchan-yakisoba-orange-chicken-noodles-6-30-0-79-each-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Amazon [amazon.com] has *8-Pack 4.2-Oz Maruchan Yakisoba Orange Chicken Noodles* for $9.69 - 30% off when you 'clip' the coupon on product page [amazon.com] - 5% off when you checkout via Subscribe &...",
+    "editorialNote": "Amazon [amazon.com] has *8-Pack 4.2-Oz Maruchan Yakisoba Orange Chicken Noodles* for $9.69 - 30% off when you 'clip' the coupon on product page [amazon.com] - 5% off when you checkout via Subscribe &...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "slickdeals-40mm-citizen-men-s-automatic-tsuyosa-stainles",
+    "title": "40mm Citizen Men's Automatic Tsuyosa Stainless Steel Sport Luxury Watch from $239 + Free S&H",
+    "store": "Slickdeals",
+    "network": "Daily Deal Feed",
+    "category": "Software & SaaS",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 239,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20526900-citizen-tsuyosa-automatic-yellow-dial-men-s-watch-item-no-nj0150-81z-239?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "CITIZEN Tsuyosa Automatic Yellow Dial Men's Watch Item No. NJ0150-81Z *sapphire crystal HOLIDAY20 https://www.jomashop.com/citizen-...0-81z.html *BLUE DIAL $249*...",
+    "editorialNote": "CITIZEN Tsuyosa Automatic Yellow Dial Men's Watch Item No. NJ0150-81Z *sapphire crystal HOLIDAY20 https://www.jomashop.com/citizen-...0-81z.html *BLUE DIAL $249*...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "slickdeals-40mm-hamilton-jazzmaster-brown-dial-men-s-aut",
+    "title": "40mm Hamilton Jazzmaster Brown Dial Men's Automatic Watch $319.20 + Free S&H",
+    "store": "Slickdeals",
+    "network": "Daily Deal Feed",
+    "category": "Fashion & Beauty",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 319.2,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20527395-jazzmaster-40mm-brown-dial-men-s-automatic-eta-calibre-2892-2-watch-319-2?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "*HAMILTON* Jazzmaster 40mm Brown Dial Men's Automatic Watch HAM20 https://www.ashford.com/products/...3806&_ss=r Sporting uniquely vintage elements, the Hamilton Jazzmaster Thinline men’s...",
+    "editorialNote": "*HAMILTON* Jazzmaster 40mm Brown Dial Men's Automatic Watch HAM20 https://www.ashford.com/products/...3806&_ss=r Sporting uniquely vintage elements, the Hamilton Jazzmaster Thinline men’s...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "walmart-4-pc-workpro-72-tooth-3-8-drive-quick-release-st",
+    "title": "4-Pc WORKPRO 72-Tooth 3/8\" Drive Quick-Release Stubby Ratchet & Extension Bar Set $10",
     "store": "Walmart",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -49,7 +168,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 30,
+    "priceNow": 10,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -57,80 +176,18 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20544087-761-pc-lego-up-scaled-santa-minifigure-building-toy-set-40820-30?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "*Walmart* [walmart.com] has *LEGO Up-Scaled Santa Minifigure (40820) 761-Pc* on sale for *$30.00*.",
-    "editorialNote": "*Walmart* [walmart.com] has *LEGO Up-Scaled Santa Minifigure (40820) 761-Pc* on sale for *$30.00*.",
+    "affiliateUrl": "https://slickdeals.net/f/20546358-workpro-4-piece-3-8-drive-72-tooth-stubby-ratchet-extension-bar-set-9-99-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "GREAT STAR USA Direct via Walmart [walmart.com] has *WORKPRO 4-Piece 3/8\" Drive 72-Tooth Stubby Ratchet & Extension Bar Set* on sale for *$9.99*. Shipping is free w/ Walmart+ ($1 trial available...",
+    "editorialNote": "GREAT STAR USA Direct via Walmart [walmart.com] has *WORKPRO 4-Piece 3/8\" Drive 72-Tooth Stubby Ratchet & Extension Bar Set* on sale for *$9.99*. Shipping is free w/ Walmart+ ($1 trial available...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "ebay-refurb-dyson-v11-outsize-cordless-vacuum-cleaner-re",
-    "title": "Refurb: Dyson V11 Outsize Cordless Vacuum Cleaner (Red) $200 + Free S&H",
-    "store": "eBay",
-    "network": "Daily Deal Feed",
-    "category": "Software & SaaS",
-    "regions": [
-      "US",
-      "UK",
-      "CA"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 200,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20540301-dyson-v11-outsize-cordless-vacuum-cleaner-cert-refurb-free-2yr-wrnty-199-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "https://www.ebay.com/itm/277946898910 dysonofficial @ ebay has V11 Outsize Cordless Vacuum Cleaner | Certified Refurbished on sale for $249.99 - $50 off when you apply promo code SHOPGIFTS20 at...",
-    "editorialNote": "https://www.ebay.com/itm/277946898910 dysonofficial @ ebay has V11 Outsize Cordless Vacuum Cleaner | Certified Refurbished on sale for $249.99 - $50 off when you apply promo code SHOPGIFTS20 at...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "slickdeals-invincible-vs-ps5-20-free-s-h",
-    "title": "Invincible VS (PS5) $20 + Free S&H",
-    "store": "Slickdeals",
-    "network": "Daily Deal Feed",
-    "category": "Gaming",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 20,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20528208-invincible-vs-playstation-5-19-99-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Free store pick up or shipping PlayStation 5 https://www.bestbuy.com/product/i...ku/6667427 Xbox Series X https://www.bestbuy.com/product/i...J3GWP6KS3Q",
-    "editorialNote": "Free store pick up or shipping PlayStation 5 https://www.bestbuy.com/product/i...ku/6667427 Xbox Series X https://www.bestbuy.com/product/i...J3GWP6KS3Q",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-roborock-qrevo-edge-3-pro-robot-vacuum-mop-w-36-0",
-    "title": "roborock Qrevo Edge 3 Pro Robot Vacuum & Mop w/ 36,000 Pa Suction $850 + Free S&H",
-    "store": "Amazon",
+    "id": "home-depot-3-pc-stanley-wood-forged-carbon-steel-blade-c",
+    "title": "3-Pc Stanley Wood Forged Carbon Steel Blade Chisel Set $10 + Free S&H",
+    "store": "Home Depot",
     "network": "Daily Deal Feed",
     "category": "Home & Kitchen",
     "regions": [
@@ -141,7 +198,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 850,
+    "priceNow": 10,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -149,18 +206,18 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20529057-roborock-qrevo-edge-3-pro-robot-vacuum-mop-w-36-000-pa-suction-849-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Roborock Technology Co. Ltd via Amazon [amazon.com] has *roborock Qrevo Edge 3 Pro Robot Vacuum & Mop w/ 36,000 Pa Suction* on sale for *$849.99*. *Shipping is free*.",
-    "editorialNote": "Roborock Technology Co. Ltd via Amazon [amazon.com] has *roborock Qrevo Edge 3 Pro Robot Vacuum & Mop w/ 36,000 Pa Suction* on sale for *$849.99*. *Shipping is free*.",
+    "affiliateUrl": "https://slickdeals.net/f/20545284-9-97-fs-hd-stanley-wood-chisel-set-3-piece-at-home-depot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Home Depot has Stanley Wood Chisel Set (3-Piece) for $9.97. Shipping is free. https://www.homedepot.com/p/Stanl.../308728574",
+    "editorialNote": "Home Depot has Stanley Wood Chisel Set (3-Piece) for $9.97. Shipping is free. https://www.homedepot.com/p/Stanl.../308728574",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "slickdeals-costco-members-100-inkind-one-egift-card-emai",
-    "title": "Costco Members: $100 inKind One eGift Card (Email Delivery) $65",
-    "store": "Slickdeals",
+    "id": "walmart-tonies-toniebox-2-screen-free-audio-player-bundl",
+    "title": "tonies Toniebox 2 Screen-Free Audio Player Bundle w/ Ms. Rachel Tonie $65 + Free S&H",
+    "store": "Walmart",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
     "regions": [
@@ -171,7 +228,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 100,
+    "priceNow": 65,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -179,107 +236,17 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20541132-64-99-inkind-one-egift-card-thousands-of-restaurants-100-value-costco?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "$64.99: inKind One eGift Card, Thousands of Restaurants ($100 Value), Costco https://www.costco.com/p/-/inkind...4000233859",
-    "editorialNote": "$64.99: inKind One eGift Card, Thousands of Restaurants ($100 Value), Costco https://www.costco.com/p/-/inkind...4000233859",
+    "affiliateUrl": "https://slickdeals.net/f/20548353-tonies-toniebox-2-screen-free-audio-player-bundle-w-ms-rachel-tonie-65-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Walmart [walmart.com] has *tonies Toniebox 2 Screen-Free Audio Player Bundle w/ Ms. Rachel Tonie* (Sunset Red) on sale for *$65.45*. *Shipping is free*. Note: Available exclusively at Walmart....",
+    "editorialNote": "Walmart [walmart.com] has *tonies Toniebox 2 Screen-Free Audio Player Bundle w/ Ms. Rachel Tonie* (Sunset Red) on sale for *$65.45*. *Shipping is free*. Note: Available exclusively at Walmart....",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "slickdeals-milwaukee-m18-redlithium-forge-xc8-0-ah-lithi",
-    "title": "Milwaukee M18 REDLITHIUM FORGE XC8.0 Ah Lithium Battery $119 + Free S&H $150+",
-    "store": "Slickdeals",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 119,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20541213-milwaukee-tool-48-11-1881-m18-redlithium-forge-xc8-0-battery-pack-119?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Fasteners Inc has the M18 FORGE 8Ah for $119 • $8.74 shipping, or free at $150 • Fasteners doesn't collect sales tax outside CA • Fasteners Inc is a Milwaukee authorized dealer who sell genuine...",
-    "editorialNote": "Fasteners Inc has the M18 FORGE 8Ah for $119 • $8.74 shipping, or free at $150 • Fasteners doesn't collect sales tax outside CA • Fasteners Inc is a Milwaukee authorized dealer who sell genuine...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "b-h-photo-apple-mac-studio-w-3-year-applecare-m4-max-14-",
-    "title": "Apple Mac Studio w/ 3 Year AppleCare+: M4 Max, 14-Core CPU, 36GB RAM, 512GB SSD $1999 + Free S&H",
-    "store": "B&H Photo",
-    "network": "Daily Deal Feed",
-    "category": "Software & SaaS",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 1999,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20538696-apple-mac-studio-w-3-year-applecare-plan-m4-max-14-core-cpu-36gb-ram-512gb-ssd-1999-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "B&H Photo Video [bhphotovideo.com] has *Apple Mac Studio w/ 3 Year AppleCare+ Plan (M4 Max, 14-Core CPU, 36GB RAM, 512GB SSD)* on sale for *$1999*. *Shipping is free.*",
-    "editorialNote": "B&H Photo Video [bhphotovideo.com] has *Apple Mac Studio w/ 3 Year AppleCare+ Plan (M4 Max, 14-Core CPU, 36GB RAM, 512GB SSD)* on sale for *$1999*. *Shipping is free.*",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "dealnews-nordivale-8x4-foot-triple-door-metal-storage-sh",
-    "title": "Nordivale 8x4-Foot Triple Door Metal Storage Shed for $154 + free shipping",
-    "store": "Dealnews",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "https://d.dlnws.com/64599/1797451289-ac719c7d6e41347bf80d94c3ed33d3a0f1-jpg_480x480q75-jpg.avif?h=250&amp;w=250",
-    "priceNow": 154,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/Nordivale-8-x4-Foot-Triple-Door-Metal-Storage-Shed-for-154-free-shipping/22508987.html?iref=rss",
-    "summary": "With promo code \"14DEALUS\", this Nordivale 8x4-foot metal storage shed is $154 at AliExpress, down from $445. It has three lockable doors and a sloped roof, and the metal build is listed as waterproof and rot proof. It s",
-    "editorialNote": "With promo code \"14DEALUS\", this Nordivale 8x4-foot metal storage shed is $154 at AliExpress, down from $445. It has three lockable doors and a sloped roof, and the metal build is listed as waterproof and rot proof. It ships free from the US. The deal ends December 18. Buy Now at AliExpress Features 8x4-foot outdoor storage shed with a sloped roof Three lockable doors Metal frame and metal construction Listed as wate",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "dealnews-8-night-southern-italy-hotel-and-tour-vacation-",
-    "title": "8-Night Southern Italy Hotel and Tour Vacation for From $2,758 for 2",
+    "id": "dealnews-14-night-china-vietnam-and-thailand-flight-hote",
+    "title": "14-Night China, Vietnam, and Thailand Flight, Hotel, and Tour Vacation for From $5,398 for 2",
     "store": "Dealnews",
     "network": "Daily Deal Feed",
     "category": "Travel",
@@ -290,8 +257,8 @@ window.DEALSNEST_DEALS = [
       "holiday"
     ],
     "currency": "$",
-    "image": "https://d.dlnws.com/64599/1797430843-colorful-coastal-town-boats-nj8d.jpeg?h=249&amp;w=250",
-    "priceNow": 2758,
+    "image": "https://d.dlnws.com/64599/1797509086-great-wall-of-china-winter-gqyv.jpeg?h=249&amp;w=250",
+    "priceNow": 5398,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -299,9 +266,39 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/8-Night-Southern-Italy-Hotel-and-Tour-Vacation-for-From-2-758-for-2/22508562.html?iref=rss",
-    "summary": "Discover Southern Italy on this escorted Globus tour from Naples to the Alberobello area, visiting Matera, Manduria, Lecce, and Bari along the way. Explore ancient cave dwellings, admire Baroque architecture, tour tradit",
-    "editorialNote": "Discover Southern Italy on this escorted Globus tour from Naples to the Alberobello area, visiting Matera, Manduria, Lecce, and Bari along the way. Explore ancient cave dwellings, admire Baroque architecture, tour traditional conical-roof houses, and venture underground into the Castellana Grotte cave system. This price is based on a February 20, 2027 departure. Book this travel deal by December 31, 2026. Satisfy you",
+    "affiliateUrl": "https://www.dealnews.com/14-Night-China-Vietnam-and-Thailand-Flight-Hotel-and-Tour-Vacation-for-From-5-398-for-2/22512263.html?iref=rss",
+    "summary": "Explore three Asian countries on this 16-day escorted small-group tour from Beijing to Bangkok. Discover China's Forbidden City, Great Wall, Suzhou's Lingering Garden, and Shanghai's historic waterfront. In Vietnam, crui",
+    "editorialNote": "Explore three Asian countries on this 16-day escorted small-group tour from Beijing to Bangkok. Discover China's Forbidden City, Great Wall, Suzhou's Lingering Garden, and Shanghai's historic waterfront. In Vietnam, cruise among the limestone islands of Halong Bay and enjoy a pedicab ride through Hanoi's Old Quarter. Round out your adventure in Thailand with a visit to the Damnoen Saduak floating market, Bangkok's Gr",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "walmart-walmart-holiday-stocking-stuffer-deals-for-from-",
+    "title": "Walmart Holiday Stocking Stuffer Deals for From $1 + free shipping w/ $35",
+    "store": "Walmart",
+    "network": "Daily Deal Feed",
+    "category": "Software & SaaS",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "https://d.dlnws.com/64599/1797526704-product-trimmed.jpg?h=196&amp;w=250",
+    "priceNow": 1,
+    "priceOld": 0,
+    "discountPct": 70,
+    "badge": "70% Off",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://www.dealnews.com/Walmart-Holiday-Stocking-Stuffer-Deals-for-From-1-free-shipping-w-35/22512614.html?iref=rss",
+    "summary": "Walmart has holiday stocking stuffers from $1 across candy, toys, beauty, jewelry, and tech at a savings of up to 70% off. A 2nd-generation Apple AirTag is $23, down from $29, and a physical copy of God of War Ragnarök f",
+    "editorialNote": "Walmart has holiday stocking stuffers from $1 across candy, toys, beauty, jewelry, and tech at a savings of up to 70% off. A 2nd-generation Apple AirTag is $23, down from $29, and a physical copy of God of War Ragnarök for PlayStation 5 is $30, down from $69. We've pictured the Hot Wheels Monster Truck for $3.88 (about a buck off). Shipping is free on most orders over $35; free pickup is available at most local store",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
