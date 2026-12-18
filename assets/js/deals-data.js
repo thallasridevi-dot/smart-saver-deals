@@ -1,13 +1,13 @@
 /**
- * DealsNest Curated Deals Catalog (Auto-synced 2026-12-17)
+ * DealsNest Curated Deals Catalog (Auto-synced 2026-12-18)
  * ---------------------------------------------------------------------------
  * Managed via scripts/update-deals.mjs and .github/workflows/update-deals.yml
  */
 window.DEALSNEST_DEALS = [
   {
-    "id": "amazon-2-pk-joyroom-2-port-up-to-125w-car-chargers-11",
-    "title": "2-Pk JOYROOM 2-Port up to 125W Car Chargers $11",
-    "store": "Amazon",
+    "id": "b-h-photo-mackie-cr-stealthbar-desktop-soundbar-w-blueto",
+    "title": "Mackie CR StealthBar Desktop Soundbar w/ Bluetooth $30 + Free S&H",
+    "store": "B&H Photo",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
     "regions": [
@@ -18,7 +18,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 11,
+    "priceNow": 30,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -26,17 +26,17 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20536326-2-pack-joyroom-2-port-up-to-125w-car-chargers-pd-65w-qc-60w-10-98-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "XiaoChengTech via Amazon [amazon.com] has *2-Pack JOYROOM 2-Port up to 125W Car Chargers (PD 65W + QC 60W)* on sale for $13.99 - $3.01 with promo code JOYROOMVIP1 = *$10.98*. Shipping is free w/...",
-    "editorialNote": "XiaoChengTech via Amazon [amazon.com] has *2-Pack JOYROOM 2-Port up to 125W Car Chargers (PD 65W + QC 60W)* on sale for $13.99 - $3.01 with promo code JOYROOMVIP1 = *$10.98*. Shipping is free w/...",
+    "affiliateUrl": "https://slickdeals.net/f/20548881-mackie-cr-stealthbar-desktop-soundbar-w-bluetooth-30-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "B&H Photo Video [bhphotovideo.com] has *Mackie CR StealthBar Desktop Soundbar w/ Bluetooth* on sale for *$29.99*. *Shipping is free.* Key Features[LIST][*]Compact Desktop Design[*]Fits Under Most...",
+    "editorialNote": "B&H Photo Video [bhphotovideo.com] has *Mackie CR StealthBar Desktop Soundbar w/ Bluetooth* on sale for *$29.99*. *Shipping is free.* Key Features[LIST][*]Compact Desktop Design[*]Fits Under Most...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "slickdeals-us-mobile-new-lines-256gb-locked-google-pixel",
-    "title": "US Mobile New Lines: 256GB Locked Google Pixel 11 Pro w/ Purchase of Annual Plan $349 (Port-In Required) + $10 S/H",
+    "id": "slickdeals-iniu-20000mah-up-to-45w-power-bank-w-built-in",
+    "title": "INIU 20000mAh Up to 45W Power Bank w/ Built-in USB C Cable $28 + Free S&H",
     "store": "Slickdeals",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -48,7 +48,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 349,
+    "priceNow": 28,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -56,48 +56,18 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20538213-google-pixel-11-pro-349-regular-price-1-099-at-us-mobile?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Google Pixel 11 Pro $349 (Regular price$1,099) with a new annual or 18-month plan. $449 without plan purchase. Pixel flash sale starts December 17, 2026 at 11 AM ET and runs to December 21, 2026...",
-    "editorialNote": "Google Pixel 11 Pro $349 (Regular price$1,099) with a new annual or 18-month plan. $449 without plan purchase. Pixel flash sale starts December 17, 2026 at 11 AM ET and runs to December 21, 2026...",
+    "affiliateUrl": "https://slickdeals.net/f/20546655-iniu-portable-charger-compact-20000mah-pd-power-bank-with-built-in-cable-digital-display-for-iphone-samsung-etc-black-27-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "https://www.bestbuy.com/product/i...ku/6670844",
+    "editorialNote": "https://www.bestbuy.com/product/i...ku/6670844",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-select-accts-8-pk-4-23-oz-maruchan-yakisoba-insta",
-    "title": "Select Accts: 8-Pk 4.23-Oz Maruchan Yakisoba Instant Ramen Noodles (Orange Chicken) $6.30 w/ S&S",
+    "id": "amazon-20-x-15-x-8-noah-paw-orthopedic-memory-foam-cat-d",
+    "title": "20 x 15 x 8\" Noah & Paw Orthopedic Memory Foam Cat & Dog Bed (Small, Blue) $32.50 + Free S&H",
     "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 6.3,
-    "priceOld": 0,
-    "discountPct": 30,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20545989-8-pack-4-2-oz-maruchan-yakisoba-orange-chicken-noodles-6-30-0-79-each-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Amazon [amazon.com] has *8-Pack 4.2-Oz Maruchan Yakisoba Orange Chicken Noodles* for $9.69 - 30% off when you 'clip' the coupon on product page [amazon.com] - 5% off when you checkout via Subscribe &...",
-    "editorialNote": "Amazon [amazon.com] has *8-Pack 4.2-Oz Maruchan Yakisoba Orange Chicken Noodles* for $9.69 - 30% off when you 'clip' the coupon on product page [amazon.com] - 5% off when you checkout via Subscribe &...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "slickdeals-40mm-citizen-men-s-automatic-tsuyosa-stainles",
-    "title": "40mm Citizen Men's Automatic Tsuyosa Stainless Steel Sport Luxury Watch from $239 + Free S&H",
-    "store": "Slickdeals",
     "network": "Daily Deal Feed",
     "category": "Software & SaaS",
     "regions": [
@@ -108,7 +78,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 239,
+    "priceNow": 32.5,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -116,49 +86,140 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20526900-citizen-tsuyosa-automatic-yellow-dial-men-s-watch-item-no-nj0150-81z-239?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "CITIZEN Tsuyosa Automatic Yellow Dial Men's Watch Item No. NJ0150-81Z *sapphire crystal HOLIDAY20 https://www.jomashop.com/citizen-...0-81z.html *BLUE DIAL $249*...",
-    "editorialNote": "CITIZEN Tsuyosa Automatic Yellow Dial Men's Watch Item No. NJ0150-81Z *sapphire crystal HOLIDAY20 https://www.jomashop.com/citizen-...0-81z.html *BLUE DIAL $249*...",
+    "affiliateUrl": "https://slickdeals.net/f/20544669-noah-paw-20-x15-x8-orthopedic-memory-foam-cat-dog-bed-small-dark-blue-32-50-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Woot via Amazon [amazon.com] has *Noah & Paw 20\"x15\"x8\" Orthopedic Memory Foam Cat & Dog Bed (Small, Dark Blue)* on sale for $38.24 - $5.74 off when you apply promo code BFK57NP11 at checkout =...",
+    "editorialNote": "Woot via Amazon [amazon.com] has *Noah & Paw 20\"x15\"x8\" Orthopedic Memory Foam Cat & Dog Bed (Small, Dark Blue)* on sale for $38.24 - $5.74 off when you apply promo code BFK57NP11 at checkout =...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "slickdeals-40mm-hamilton-jazzmaster-brown-dial-men-s-aut",
-    "title": "40mm Hamilton Jazzmaster Brown Dial Men's Automatic Watch $319.20 + Free S&H",
+    "id": "amazon-select-accounts-40-pk-1-oz-belvita-crunchy-bites-",
+    "title": "Select Accounts: 40-Pk 1-Oz belVita Crunchy Bites Snack Packs (Variety Pack) $12.95 w/ S&S",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 12.95,
+    "priceOld": 0,
+    "discountPct": 35,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20545869-select-accounts-40-pk-1-oz-belvita-crunchy-bites-snack-packs-variety-pack-12-95-w-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Amazon has for *Select Accounts: 40-Pack 1-Oz belVita Crunchy Bites Snack Packs* (Variety Pack) for $21.60 - 35% off when you 'clip' the coupon on product page - 5% off when you check out via...",
+    "editorialNote": "Amazon has for *Select Accounts: 40-Pack 1-Oz belVita Crunchy Bites Snack Packs* (Variety Pack) for $21.60 - 35% off when you 'clip' the coupon on product page - 5% off when you check out via...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-scarlet-darkness-women-s-summer-boho-sundress-cor",
+    "title": "Scarlet Darkness Women's Summer Boho Sundress Corset Dress $17",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday",
+      "summer"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 17,
+    "priceOld": 0,
+    "discountPct": 57,
+    "badge": "57% Off",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20536137-women-s-summer-boho-sundress-with-corset-w-promo-code-16-99-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "*Scarlet Darkness Women's Summer Boho Sundress Corset Dress* is *$16.99 w/ Prime after promo code *FS7T8J3L* (Reg. $39.99)* at Amazon *Price drop:* * $16.99 after promo code FS7T8J3L (57% off)...",
+    "editorialNote": "*Scarlet Darkness Women's Summer Boho Sundress Corset Dress* is *$16.99 w/ Prime after promo code *FS7T8J3L* (Reg. $39.99)* at Amazon *Price drop:* * $16.99 after promo code FS7T8J3L (57% off)...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "walmart-topteng-3-in-1-16-round-vertical-charcoal-bbq-gr",
+    "title": "Topteng 3-in-1 16\" Round Vertical Charcoal BBQ Grill / Smoker $48 + Free S&H",
+    "store": "Walmart",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 48,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20536233-47-99-vertical-16-charcoal-bbq-smoker-grill-3-in-1-w-thermometer-and-2-cooking-areas-at-walmart?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Topteng Tech via Walmart.com has Vertical Charcoal BBQ Smoker, 3-in-1 16\" Round Charcoal Barbecue Grill with Thermometer, 2 Cooking Areas for Outdoor Camping Picnic Backyard, Black for $47.99....",
+    "editorialNote": "Topteng Tech via Walmart.com has Vertical Charcoal BBQ Smoker, 3-in-1 16\" Round Charcoal Barbecue Grill with Thermometer, 2 Cooking Areas for Outdoor Camping Picnic Backyard, Black for $47.99....",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-lunar-remastered-collection-nintendo-switch-37-40",
+    "title": "LUNAR Remastered Collection (Nintendo Switch) $37.40",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Gaming",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 37.4,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20539302-lunar-remastered-collection-nintendo-switch-37-40-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Several sellers has LUNAR Remastered Collection on sale for $37.40. Choose the seller you prefer. Just make sure its shipped by Amazon https://www.amazon.com/gp/product...mid=&psc=1",
+    "editorialNote": "Several sellers has LUNAR Remastered Collection on sale for $37.40. Choose the seller you prefer. Just make sure its shipped by Amazon https://www.amazon.com/gp/product...mid=&psc=1",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "slickdeals-upcoming-costco-wholesale-members-in-warehous",
+    "title": "Upcoming: Costco Wholesale Members: In-Warehouse & Online Savings See Thread for Pricing (Valid 12/21 - 1/18)",
     "store": "Slickdeals",
     "network": "Daily Deal Feed",
-    "category": "Fashion & Beauty",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 319.2,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20527395-jazzmaster-40mm-brown-dial-men-s-automatic-eta-calibre-2892-2-watch-319-2?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "*HAMILTON* Jazzmaster 40mm Brown Dial Men's Automatic Watch HAM20 https://www.ashford.com/products/...3806&_ss=r Sporting uniquely vintage elements, the Hamilton Jazzmaster Thinline men’s...",
-    "editorialNote": "*HAMILTON* Jazzmaster 40mm Brown Dial Men's Automatic Watch HAM20 https://www.ashford.com/products/...3806&_ss=r Sporting uniquely vintage elements, the Hamilton Jazzmaster Thinline men’s...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "walmart-4-pc-workpro-72-tooth-3-8-drive-quick-release-st",
-    "title": "4-Pc WORKPRO 72-Tooth 3/8\" Drive Quick-Release Stubby Ratchet & Extension Bar Set $10",
-    "store": "Walmart",
-    "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
     "regions": [
       "US"
@@ -168,7 +229,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 10,
+    "priceNow": 0,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -176,80 +237,20 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20546358-workpro-4-piece-3-8-drive-72-tooth-stubby-ratchet-extension-bar-set-9-99-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "GREAT STAR USA Direct via Walmart [walmart.com] has *WORKPRO 4-Piece 3/8\" Drive 72-Tooth Stubby Ratchet & Extension Bar Set* on sale for *$9.99*. Shipping is free w/ Walmart+ ($1 trial available...",
-    "editorialNote": "GREAT STAR USA Direct via Walmart [walmart.com] has *WORKPRO 4-Piece 3/8\" Drive 72-Tooth Stubby Ratchet & Extension Bar Set* on sale for *$9.99*. Shipping is free w/ Walmart+ ($1 trial available...",
+    "affiliateUrl": "https://slickdeals.net/f/20541252-upcoming-costco-wholesale-members-in-warehouse-online-savings-see-thread-for-pricing-valid-12-21-1-18?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Searched but didn't find any, please merge if repost. [costcoinsider.com] - Picture 1 [fbcdn.net]",
+    "editorialNote": "Searched but didn't find any, please merge if repost. [costcoinsider.com] - Picture 1 [fbcdn.net]",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "home-depot-3-pc-stanley-wood-forged-carbon-steel-blade-c",
-    "title": "3-Pc Stanley Wood Forged Carbon Steel Blade Chisel Set $10 + Free S&H",
-    "store": "Home Depot",
-    "network": "Daily Deal Feed",
-    "category": "Home & Kitchen",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 10,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20545284-9-97-fs-hd-stanley-wood-chisel-set-3-piece-at-home-depot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Home Depot has Stanley Wood Chisel Set (3-Piece) for $9.97. Shipping is free. https://www.homedepot.com/p/Stanl.../308728574",
-    "editorialNote": "Home Depot has Stanley Wood Chisel Set (3-Piece) for $9.97. Shipping is free. https://www.homedepot.com/p/Stanl.../308728574",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "walmart-tonies-toniebox-2-screen-free-audio-player-bundl",
-    "title": "tonies Toniebox 2 Screen-Free Audio Player Bundle w/ Ms. Rachel Tonie $65 + Free S&H",
-    "store": "Walmart",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 65,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20548353-tonies-toniebox-2-screen-free-audio-player-bundle-w-ms-rachel-tonie-65-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Walmart [walmart.com] has *tonies Toniebox 2 Screen-Free Audio Player Bundle w/ Ms. Rachel Tonie* (Sunset Red) on sale for *$65.45*. *Shipping is free*. Note: Available exclusively at Walmart....",
-    "editorialNote": "Walmart [walmart.com] has *tonies Toniebox 2 Screen-Free Audio Player Bundle w/ Ms. Rachel Tonie* (Sunset Red) on sale for *$65.45*. *Shipping is free*. Note: Available exclusively at Walmart....",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "dealnews-14-night-china-vietnam-and-thailand-flight-hote",
-    "title": "14-Night China, Vietnam, and Thailand Flight, Hotel, and Tour Vacation for From $5,398 for 2",
+    "id": "dealnews-old-navy-last-minute-gift-deals-up-to-75-off-fr",
+    "title": "Old Navy Last Minute Gift Deals: Up to 75% off + free shipping w/ $50",
     "store": "Dealnews",
     "network": "Daily Deal Feed",
-    "category": "Travel",
+    "category": "Tech & Electronics",
     "regions": [
       "US"
     ],
@@ -257,8 +258,38 @@ window.DEALSNEST_DEALS = [
       "holiday"
     ],
     "currency": "$",
-    "image": "https://d.dlnws.com/64599/1797509086-great-wall-of-china-winter-gqyv.jpeg?h=249&amp;w=250",
-    "priceNow": 5398,
+    "image": "https://d.dlnws.com/64599/1701448394-dn-image-6645691.jpg?h=152&amp;w=250",
+    "priceNow": 50,
+    "priceOld": 0,
+    "discountPct": 75,
+    "badge": "75% Off",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://www.dealnews.com/Old-Navy-Last-Minute-Gift-Deals-Up-to-75-off-free-shipping-w-50/22513091.html?iref=rss",
+    "summary": "Old Navy's Last Minute Gift Deals include outerwear and sweaters as well as pajamas, such as a water-resistant puffer vest at $20, down from $50. Several pajama styles carry a Family Matching tag. The Disney flannel paja",
+    "editorialNote": "Old Navy's Last Minute Gift Deals include outerwear and sweaters as well as pajamas, such as a water-resistant puffer vest at $20, down from $50. Several pajama styles carry a Family Matching tag. The Disney flannel pajama pants, flannel boxer shorts, and toddler and baby cotton pajama set are final sale. Encore Members get free shipping on orders of $50 or more, and pickup is also available. Shop Now at Old Navy Fea",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "dealnews-mission-hat-sale-buy-2-get-1-free-shipping-vari",
+    "title": "Mission Hat Sale: Buy 2, Get 1 Free + shipping varies",
+    "store": "Dealnews",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "https://d.dlnws.com/64599/1797554333-109401mis_booniehat_khaki_front_1.jpg?h=250&amp;w=250",
+    "priceNow": 26,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -266,39 +297,9 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/14-Night-China-Vietnam-and-Thailand-Flight-Hotel-and-Tour-Vacation-for-From-5-398-for-2/22512263.html?iref=rss",
-    "summary": "Explore three Asian countries on this 16-day escorted small-group tour from Beijing to Bangkok. Discover China's Forbidden City, Great Wall, Suzhou's Lingering Garden, and Shanghai's historic waterfront. In Vietnam, crui",
-    "editorialNote": "Explore three Asian countries on this 16-day escorted small-group tour from Beijing to Bangkok. Discover China's Forbidden City, Great Wall, Suzhou's Lingering Garden, and Shanghai's historic waterfront. In Vietnam, cruise among the limestone islands of Halong Bay and enjoy a pedicab ride through Hanoi's Old Quarter. Round out your adventure in Thailand with a visit to the Damnoen Saduak floating market, Bangkok's Gr",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "walmart-walmart-holiday-stocking-stuffer-deals-for-from-",
-    "title": "Walmart Holiday Stocking Stuffer Deals for From $1 + free shipping w/ $35",
-    "store": "Walmart",
-    "network": "Daily Deal Feed",
-    "category": "Software & SaaS",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "https://d.dlnws.com/64599/1797526704-product-trimmed.jpg?h=196&amp;w=250",
-    "priceNow": 1,
-    "priceOld": 0,
-    "discountPct": 70,
-    "badge": "70% Off",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/Walmart-Holiday-Stocking-Stuffer-Deals-for-From-1-free-shipping-w-35/22512614.html?iref=rss",
-    "summary": "Walmart has holiday stocking stuffers from $1 across candy, toys, beauty, jewelry, and tech at a savings of up to 70% off. A 2nd-generation Apple AirTag is $23, down from $29, and a physical copy of God of War Ragnarök f",
-    "editorialNote": "Walmart has holiday stocking stuffers from $1 across candy, toys, beauty, jewelry, and tech at a savings of up to 70% off. A 2nd-generation Apple AirTag is $23, down from $29, and a physical copy of God of War Ragnarök for PlayStation 5 is $30, down from $69. We've pictured the Hot Wheels Monster Truck for $3.88 (about a buck off). Shipping is free on most orders over $35; free pickup is available at most local store",
+    "affiliateUrl": "https://www.dealnews.com/Mission-Hat-Sale-Buy-2-Get-1-Free-shipping-varies/22513090.html?iref=rss",
+    "summary": "Mission's buy 2, get 1 free hat offer covers bucket, boonie, baseball, trucker, and kids' styles. We've pictured the Cooling Boonie Hat for $26 before the quantity discount ($4 off).&nbsp; Shop Now at Mission Features Bu",
+    "editorialNote": "Mission's buy 2, get 1 free hat offer covers bucket, boonie, baseball, trucker, and kids' styles. We've pictured the Cooling Boonie Hat for $26 before the quantity discount ($4 off).&nbsp; Shop Now at Mission Features Buy 2 hats, get 1 free on cooling and everyday hat styles Cooling Performance Hat starts at $14.99, down from $24.99 Cooling Sun Defender Hat is $17.19, down from $42.99 Kids Cooling Performance Hat is ",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
