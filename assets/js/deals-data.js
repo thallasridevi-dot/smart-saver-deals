@@ -246,8 +246,8 @@ window.DEALSNEST_DEALS = [
     ]
   },
   {
-    "id": "dealnews-old-navy-last-minute-gift-deals-up-to-75-off-fr",
-    "title": "Old Navy Last Minute Gift Deals: Up to 75% off + free shipping w/ $50",
+    "id": "dealnews-brookstone-10-000mah-20w-power-bank-2-pack-for-",
+    "title": "Brookstone 10,000mAh 20W Power Bank 2-Pack for $20 + free shipping",
     "store": "Dealnews",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -258,38 +258,8 @@ window.DEALSNEST_DEALS = [
       "holiday"
     ],
     "currency": "$",
-    "image": "https://d.dlnws.com/64599/1701448394-dn-image-6645691.jpg?h=152&amp;w=250",
-    "priceNow": 50,
-    "priceOld": 0,
-    "discountPct": 75,
-    "badge": "75% Off",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/Old-Navy-Last-Minute-Gift-Deals-Up-to-75-off-free-shipping-w-50/22513091.html?iref=rss",
-    "summary": "Old Navy's Last Minute Gift Deals include outerwear and sweaters as well as pajamas, such as a water-resistant puffer vest at $20, down from $50. Several pajama styles carry a Family Matching tag. The Disney flannel paja",
-    "editorialNote": "Old Navy's Last Minute Gift Deals include outerwear and sweaters as well as pajamas, such as a water-resistant puffer vest at $20, down from $50. Several pajama styles carry a Family Matching tag. The Disney flannel pajama pants, flannel boxer shorts, and toddler and baby cotton pajama set are final sale. Encore Members get free shipping on orders of $50 or more, and pickup is also available. Shop Now at Old Navy Fea",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "dealnews-mission-hat-sale-buy-2-get-1-free-shipping-vari",
-    "title": "Mission Hat Sale: Buy 2, Get 1 Free + shipping varies",
-    "store": "Dealnews",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "https://d.dlnws.com/64599/1797554333-109401mis_booniehat_khaki_front_1.jpg?h=250&amp;w=250",
-    "priceNow": 26,
+    "image": "https://d.dlnws.com/64599/1797555157-ivxh22hyuhnyae5jy5yt.png?h=250&amp;w=250",
+    "priceNow": 20,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -297,9 +267,39 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/Mission-Hat-Sale-Buy-2-Get-1-Free-shipping-varies/22513090.html?iref=rss",
-    "summary": "Mission's buy 2, get 1 free hat offer covers bucket, boonie, baseball, trucker, and kids' styles. We've pictured the Cooling Boonie Hat for $26 before the quantity discount ($4 off).&nbsp; Shop Now at Mission Features Bu",
-    "editorialNote": "Mission's buy 2, get 1 free hat offer covers bucket, boonie, baseball, trucker, and kids' styles. We've pictured the Cooling Boonie Hat for $26 before the quantity discount ($4 off).&nbsp; Shop Now at Mission Features Buy 2 hats, get 1 free on cooling and everyday hat styles Cooling Performance Hat starts at $14.99, down from $24.99 Cooling Sun Defender Hat is $17.19, down from $42.99 Kids Cooling Performance Hat is ",
+    "affiliateUrl": "https://www.dealnews.com/Brookstone-10-000-m-Ah-20-W-Power-Bank-2-Pack-for-20-free-shipping/22513110.html?iref=rss",
+    "summary": "MorningSave offers the Brookstone 10,000mAh 20W Power Bank 2-Pack for $20.&nbsp; That's a $60 savings.&nbsp; Use promo code \"DEALNEWS\" for free shipping. Buy Now at MorningSave Features 20W fast charging Built-in USB-C a",
+    "editorialNote": "MorningSave offers the Brookstone 10,000mAh 20W Power Bank 2-Pack for $20.&nbsp; That's a $60 savings.&nbsp; Use promo code \"DEALNEWS\" for free shipping. Buy Now at MorningSave Features 20W fast charging Built-in USB-C and Lightning cables Charges up to 5 devices at once",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "dealnews-old-navy-men-s-rotation-hoodie-for-22-or-less-f",
+    "title": "Old Navy Men's Rotation Hoodie for $22... or less + free shipping w/ $50",
+    "store": "Dealnews",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "https://d.dlnws.com/64599/1797554876-cn64286817.avif?h=250&amp;w=188",
+    "priceNow": 22,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://www.dealnews.com/Old-Navy-Mens-Rotation-Hoodie-for-22-or-less-free-shipping-w-50/22513109.html?iref=rss",
+    "summary": "At Old Navy, this Rotation Hoodie is $22, down from $45. Prices vary by color, ranging from $18 to $36. Shipping is free on orders of $50 or more for Encore Members, and it's free to join. Buy Now at Old Navy Features 60",
+    "editorialNote": "At Old Navy, this Rotation Hoodie is $22, down from $45. Prices vary by color, ranging from $18 to $36. Shipping is free on orders of $50 or more for Encore Members, and it's free to join. Buy Now at Old Navy Features 60% cotton and 40% recycled polyester fabric Loose fit that hits at the hip Built-in hood with a kangaroo pocket Rib-knit trim and pullover style Available in sizes XS to XXXXL in Regular and Tall fits",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
