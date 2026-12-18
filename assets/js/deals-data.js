@@ -5,128 +5,8 @@
  */
 window.DEALSNEST_DEALS = [
   {
-    "id": "b-h-photo-mackie-cr-stealthbar-desktop-soundbar-w-blueto",
-    "title": "Mackie CR StealthBar Desktop Soundbar w/ Bluetooth $30 + Free S&H",
-    "store": "B&H Photo",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 30,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20548881-mackie-cr-stealthbar-desktop-soundbar-w-bluetooth-30-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "B&H Photo Video [bhphotovideo.com] has *Mackie CR StealthBar Desktop Soundbar w/ Bluetooth* on sale for *$29.99*. *Shipping is free.* Key Features[LIST][*]Compact Desktop Design[*]Fits Under Most...",
-    "editorialNote": "B&H Photo Video [bhphotovideo.com] has *Mackie CR StealthBar Desktop Soundbar w/ Bluetooth* on sale for *$29.99*. *Shipping is free.* Key Features[LIST][*]Compact Desktop Design[*]Fits Under Most...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "slickdeals-iniu-20000mah-up-to-45w-power-bank-w-built-in",
-    "title": "INIU 20000mAh Up to 45W Power Bank w/ Built-in USB C Cable $28 + Free S&H",
-    "store": "Slickdeals",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 28,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20546655-iniu-portable-charger-compact-20000mah-pd-power-bank-with-built-in-cable-digital-display-for-iphone-samsung-etc-black-27-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "https://www.bestbuy.com/product/i...ku/6670844",
-    "editorialNote": "https://www.bestbuy.com/product/i...ku/6670844",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-20-x-15-x-8-noah-paw-orthopedic-memory-foam-cat-d",
-    "title": "20 x 15 x 8\" Noah & Paw Orthopedic Memory Foam Cat & Dog Bed (Small, Blue) $32.50 + Free S&H",
-    "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Software & SaaS",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 32.5,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20544669-noah-paw-20-x15-x8-orthopedic-memory-foam-cat-dog-bed-small-dark-blue-32-50-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Woot via Amazon [amazon.com] has *Noah & Paw 20\"x15\"x8\" Orthopedic Memory Foam Cat & Dog Bed (Small, Dark Blue)* on sale for $38.24 - $5.74 off when you apply promo code BFK57NP11 at checkout =...",
-    "editorialNote": "Woot via Amazon [amazon.com] has *Noah & Paw 20\"x15\"x8\" Orthopedic Memory Foam Cat & Dog Bed (Small, Dark Blue)* on sale for $38.24 - $5.74 off when you apply promo code BFK57NP11 at checkout =...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-select-accounts-40-pk-1-oz-belvita-crunchy-bites-",
-    "title": "Select Accounts: 40-Pk 1-Oz belVita Crunchy Bites Snack Packs (Variety Pack) $12.95 w/ S&S",
-    "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 12.95,
-    "priceOld": 0,
-    "discountPct": 35,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20545869-select-accounts-40-pk-1-oz-belvita-crunchy-bites-snack-packs-variety-pack-12-95-w-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Amazon has for *Select Accounts: 40-Pack 1-Oz belVita Crunchy Bites Snack Packs* (Variety Pack) for $21.60 - 35% off when you 'clip' the coupon on product page - 5% off when you check out via...",
-    "editorialNote": "Amazon has for *Select Accounts: 40-Pack 1-Oz belVita Crunchy Bites Snack Packs* (Variety Pack) for $21.60 - 35% off when you 'clip' the coupon on product page - 5% off when you check out via...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-scarlet-darkness-women-s-summer-boho-sundress-cor",
-    "title": "Scarlet Darkness Women's Summer Boho Sundress Corset Dress $17",
+    "id": "amazon-radiohead-kid-a-2lp-vinyl-mp3-album-28",
+    "title": "Radiohead \"Kid A\" (2LP Vinyl + MP3 Album) $28",
     "store": "Amazon",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -139,26 +19,26 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 17,
+    "priceNow": 28,
     "priceOld": 0,
-    "discountPct": 57,
-    "badge": "57% Off",
+    "discountPct": 0,
+    "badge": "Daily Drop",
     "isSpotlight": false,
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20536137-women-s-summer-boho-sundress-with-corset-w-promo-code-16-99-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "*Scarlet Darkness Women's Summer Boho Sundress Corset Dress* is *$16.99 w/ Prime after promo code *FS7T8J3L* (Reg. $39.99)* at Amazon *Price drop:* * $16.99 after promo code FS7T8J3L (57% off)...",
-    "editorialNote": "*Scarlet Darkness Women's Summer Boho Sundress Corset Dress* is *$16.99 w/ Prime after promo code *FS7T8J3L* (Reg. $39.99)* at Amazon *Price drop:* * $16.99 after promo code FS7T8J3L (57% off)...",
+    "affiliateUrl": "https://slickdeals.net/f/20543355-radiohead-kid-a-2lp-vinyl-mp3-album-28-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Amazon [amazon.com] has *Radiohead \"Kid A\"* (2LP Vinyl) on sale for *$28.04*. Shipping is free w/ Prime or on orders $35+. Note: Amazon purchase should include free MP3 version of this album....",
+    "editorialNote": "Amazon [amazon.com] has *Radiohead \"Kid A\"* (2LP Vinyl) on sale for *$28.04*. Shipping is free w/ Prime or on orders $35+. Note: Amazon purchase should include free MP3 version of this album....",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "walmart-topteng-3-in-1-16-round-vertical-charcoal-bbq-gr",
-    "title": "Topteng 3-in-1 16\" Round Vertical Charcoal BBQ Grill / Smoker $48 + Free S&H",
-    "store": "Walmart",
+    "id": "amazon-3-4-oz-neutrogena-ultra-gentle-daily-face-moistur",
+    "title": "3.4-oz Neutrogena Ultra Gentle Daily Face Moisturizer (Fragrance-Free) $4 w/ S&S",
+    "store": "Amazon",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
     "regions": [
@@ -169,7 +49,38 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 48,
+    "priceNow": 4,
+    "priceOld": 0,
+    "discountPct": 40,
+    "badge": "40% Off",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20536686-3-4-oz-neutrogena-ultra-gentle-daily-face-moisturizer-fragrance-free-4-01-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Amazon has *3.4-oz Neutrogena Ultra Gentle Daily Face Moisturizer* (Fragrance-Free) on sale for $7.29 - $2.92 (clip the *40% off coupon* on the item page) - $0.36 (5% Subscribe & Save discount) =...",
+    "editorialNote": "Amazon has *3.4-oz Neutrogena Ultra Gentle Daily Face Moisturizer* (Fragrance-Free) on sale for $7.29 - $2.92 (clip the *40% off coupon* on the item page) - $0.36 (5% Subscribe & Save discount) =...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-longbay-men-s-memory-foam-indoor-slippers-various",
+    "title": "LongBay Men's Memory Foam Indoor Slippers (Various) $10",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Software & SaaS",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday",
+      "summer"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 10,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -177,20 +88,20 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20536233-47-99-vertical-16-charcoal-bbq-smoker-grill-3-in-1-w-thermometer-and-2-cooking-areas-at-walmart?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Topteng Tech via Walmart.com has Vertical Charcoal BBQ Smoker, 3-in-1 16\" Round Charcoal Barbecue Grill with Thermometer, 2 Cooking Areas for Outdoor Camping Picnic Backyard, Black for $47.99....",
-    "editorialNote": "Topteng Tech via Walmart.com has Vertical Charcoal BBQ Smoker, 3-in-1 16\" Round Charcoal Barbecue Grill with Thermometer, 2 Cooking Areas for Outdoor Camping Picnic Backyard, Black for $47.99....",
+    "affiliateUrl": "https://slickdeals.net/f/20537298-longbay-men-s-memory-foam-indoor-slippers-various-10?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Homeier Store via Amazon [amazon.com] has *LongBay Men's Memory Foam Indoor Slippers *(various) on sale for *$9.99* when you apply promo code LLL015 at checkout. Shipping is free w/ Prime or on...",
+    "editorialNote": "Homeier Store via Amazon [amazon.com] has *LongBay Men's Memory Foam Indoor Slippers *(various) on sale for *$9.99* when you apply promo code LLL015 at checkout. Shipping is free w/ Prime or on...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-lunar-remastered-collection-nintendo-switch-37-40",
-    "title": "LUNAR Remastered Collection (Nintendo Switch) $37.40",
+    "id": "amazon-select-accts-10-pk-8-ct-3-5-oz-nutter-butter-pean",
+    "title": "Select Accts: 10-Pk 8-Ct 3.5-Oz Nutter Butter Peanut Butter Sandwich Cookies $6.60 w/ S&S",
     "store": "Amazon",
     "network": "Daily Deal Feed",
-    "category": "Gaming",
+    "category": "Tech & Electronics",
     "regions": [
       "US"
     ],
@@ -199,7 +110,37 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 37.4,
+    "priceNow": 6.6,
+    "priceOld": 0,
+    "discountPct": 35,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20552343-10-pack-3-5-oz-nutter-butter-king-size-peanut-butter-sandwich-cookies-6-60-0-66-each-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Amazon [amazon.com] has * 10-Pack 3.5-Oz Nutter Butter King Size Peanut Butter Sandwich Cookies *for $11 - 35% off when you 'clip' the coupon on product page [amazon.com] - 5% off when you checkout...",
+    "editorialNote": "Amazon [amazon.com] has * 10-Pack 3.5-Oz Nutter Butter King Size Peanut Butter Sandwich Cookies *for $11 - 35% off when you 'clip' the coupon on product page [amazon.com] - 5% off when you checkout...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-100-google-play-gift-card-physical-card-10-amazon",
+    "title": "$100 Google Play Gift Card (Physical Card) + $10 Amazon Gift Card $100 + Free S&H",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 100,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -207,17 +148,80 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20539302-lunar-remastered-collection-nintendo-switch-37-40-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Several sellers has LUNAR Remastered Collection on sale for $37.40. Choose the seller you prefer. Just make sure its shipped by Amazon https://www.amazon.com/gp/product...mid=&psc=1",
-    "editorialNote": "Several sellers has LUNAR Remastered Collection on sale for $37.40. Choose the seller you prefer. Just make sure its shipped by Amazon https://www.amazon.com/gp/product...mid=&psc=1",
+    "affiliateUrl": "https://slickdeals.net/f/20553456-ac-100-100-google-play-gift-card-us-only-10-amazon-gift-card-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Amazon [amazon.com] has *$100 Google Play Gift Card *(US Only) for *$100*. *Shipping is free*. *Savings* $10 Amazon Gift Card with $100 purchase. (check and activate [amazon.com]) ...",
+    "editorialNote": "Amazon [amazon.com] has *$100 Google Play Gift Card *(US Only) for *$100*. *Shipping is free*. *Savings* $10 Amazon Gift Card with $100 purchase. (check and activate [amazon.com]) ...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "slickdeals-upcoming-costco-wholesale-members-in-warehous",
-    "title": "Upcoming: Costco Wholesale Members: In-Warehouse & Online Savings See Thread for Pricing (Valid 12/21 - 1/18)",
+    "id": "best-buy-snaptain-k30-mini-720p-hd-camera-drone-w-remote",
+    "title": "Snaptain K30 Mini 720p HD Camera Drone w/ Remote Controller (White) $50 + Free S&H",
+    "store": "Best Buy",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 50,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20550303-snaptain-k30-mini-720p-hd-camera-drone-w-remote-controller-white-49-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Best Buy [bestbuy.com] has *Snaptain K30 Mini 720p HD Camera Drone w/ Remote Controller (White)* on sale for *$49.99*. *Shipping is free.* Note: Controller requires AAA batteries (not included). ...",
+    "editorialNote": "Best Buy [bestbuy.com] has *Snaptain K30 Mini 720p HD Camera Drone w/ Remote Controller (White)* on sale for *$49.99*. *Shipping is free.* Note: Controller requires AAA batteries (not included). ...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "nike-nike-women-s-nikecourt-zoom-lite-3-tennis-shoes-whi",
+    "title": "Nike Women's NikeCourt Zoom Lite 3 Tennis Shoes (White/Metallic Silver) $33 + Free S&H",
+    "store": "Nike",
+    "network": "Daily Deal Feed",
+    "category": "Software & SaaS",
+    "regions": [
+      "US",
+      "UK",
+      "EU",
+      "CA"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 33,
+    "priceOld": 0,
+    "discountPct": 25,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20542311-nike-women-s-nikecourt-zoom-lite-3-tennis-shoes-white-metallic-silver-33-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Nike [nike.com] has *Nike Women's NikeCourt Zoom Lite 3 Tennis Shoes (White/Metallic Silver)* on sale for $43.97 - extra 25% off when you apply promo code FINISH at checkout = *$32.98*. Shipping is...",
+    "editorialNote": "Nike [nike.com] has *Nike Women's NikeCourt Zoom Lite 3 Tennis Shoes (White/Metallic Silver)* on sale for $43.97 - extra 25% off when you apply promo code FINISH at checkout = *$32.98*. Shipping is...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "slickdeals-select-lego-minecraft-sets-20-off-233-pc-mine",
+    "title": "Select Lego Minecraft Sets 20% Off: 233-pc Minecraft Chicken Farm (21585) $15.95 & More + Free S&H",
     "store": "Slickdeals",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -229,37 +233,38 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 0,
+    "priceNow": 15.95,
     "priceOld": 0,
-    "discountPct": 0,
+    "discountPct": 20,
     "badge": "Daily Drop",
     "isSpotlight": false,
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20541252-upcoming-costco-wholesale-members-in-warehouse-online-savings-see-thread-for-pricing-valid-12-21-1-18?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Searched but didn't find any, please merge if repost. [costcoinsider.com] - Picture 1 [fbcdn.net]",
-    "editorialNote": "Searched but didn't find any, please merge if repost. [costcoinsider.com] - Picture 1 [fbcdn.net]",
+    "affiliateUrl": "https://slickdeals.net/f/20540754-save-20-on-select-minecraft-lego-building-sets-bestbuy-com?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "https://www.bestbuy.com/site/prom...lding-sets",
+    "editorialNote": "https://www.bestbuy.com/site/prom...lding-sets",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "dealnews-brookstone-10-000mah-20w-power-bank-2-pack-for-",
-    "title": "Brookstone 10,000mAh 20W Power Bank 2-Pack for $20 + free shipping",
-    "store": "Dealnews",
+    "id": "amazon-dockers-men-s-easedale-dress-casual-lace-up-oxfor",
+    "title": "Dockers Men's Easedale Dress Casual Lace-Up Oxford Shoes for $25 + free shipping w/ Prime",
+    "store": "Amazon",
     "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
+    "category": "Fashion & Beauty",
     "regions": [
       "US"
     ],
     "seasons": [
-      "holiday"
+      "holiday",
+      "summer"
     ],
     "currency": "$",
-    "image": "https://d.dlnws.com/64599/1797555157-ivxh22hyuhnyae5jy5yt.png?h=250&amp;w=250",
-    "priceNow": 20,
+    "image": "https://d.dlnws.com/64599/1797611631-product-trimmed.jpg?h=162&amp;w=250",
+    "priceNow": 25,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -267,39 +272,40 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/Brookstone-10-000-m-Ah-20-W-Power-Bank-2-Pack-for-20-free-shipping/22513110.html?iref=rss",
-    "summary": "MorningSave offers the Brookstone 10,000mAh 20W Power Bank 2-Pack for $20.&nbsp; That's a $60 savings.&nbsp; Use promo code \"DEALNEWS\" for free shipping. Buy Now at MorningSave Features 20W fast charging Built-in USB-C a",
-    "editorialNote": "MorningSave offers the Brookstone 10,000mAh 20W Power Bank 2-Pack for $20.&nbsp; That's a $60 savings.&nbsp; Use promo code \"DEALNEWS\" for free shipping. Buy Now at MorningSave Features 20W fast charging Built-in USB-C and Lightning cables Charges up to 5 devices at once",
+    "affiliateUrl": "https://www.dealnews.com/Dockers-Mens-Easedale-Dress-Casual-Lace-Up-Oxford-Shoes-for-25-free-shipping-w-Prime/22516091.html?iref=rss",
+    "summary": "Amazon has these Dockers Easedale Oxford Shoes in Cognac at $50 off. (You'd pay close to $60 elsewhere.) Plus, the price matches their all-time low. Shipping is free for Prime members. Buy Now at Amazon",
+    "editorialNote": "Amazon has these Dockers Easedale Oxford Shoes in Cognac at $50 off. (You'd pay close to $60 elsewhere.) Plus, the price matches their all-time low. Shipping is free for Prime members. Buy Now at Amazon",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "dealnews-old-navy-men-s-rotation-hoodie-for-22-or-less-f",
-    "title": "Old Navy Men's Rotation Hoodie for $22... or less + free shipping w/ $50",
-    "store": "Dealnews",
+    "id": "amazon-valvoline-dot-3-synthetic-brake-fluid-for-9-free-",
+    "title": "Valvoline DOT 3 Synthetic Brake Fluid for $9 + free shipping w/ Prime",
+    "store": "Amazon",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
     "regions": [
       "US"
     ],
     "seasons": [
-      "holiday"
+      "holiday",
+      "summer"
     ],
     "currency": "$",
-    "image": "https://d.dlnws.com/64599/1797554876-cn64286817.avif?h=250&amp;w=188",
-    "priceNow": 22,
+    "image": "https://d.dlnws.com/64599/1797611455-61gq0h4_h7l.jpg?h=250&amp;w=250",
+    "priceNow": 9,
     "priceOld": 0,
-    "discountPct": 0,
+    "discountPct": 19,
     "badge": "Daily Drop",
     "isSpotlight": false,
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/Old-Navy-Mens-Rotation-Hoodie-for-22-or-less-free-shipping-w-50/22513109.html?iref=rss",
-    "summary": "At Old Navy, this Rotation Hoodie is $22, down from $45. Prices vary by color, ranging from $18 to $36. Shipping is free on orders of $50 or more for Encore Members, and it's free to join. Buy Now at Old Navy Features 60",
-    "editorialNote": "At Old Navy, this Rotation Hoodie is $22, down from $45. Prices vary by color, ranging from $18 to $36. Shipping is free on orders of $50 or more for Encore Members, and it's free to join. Buy Now at Old Navy Features 60% cotton and 40% recycled polyester fabric Loose fit that hits at the hip Built-in hood with a kangaroo pocket Rib-knit trim and pullover style Available in sizes XS to XXXXL in Regular and Tall fits",
+    "affiliateUrl": "https://www.dealnews.com/Valvoline-DOT-3-Synthetic-Brake-Fluid-for-9-free-shipping-w-Prime/22516077.html?iref=rss",
+    "summary": "Valvoline DOT 3 synthetic brake fluid is 19% off the regular price at Amazon. The current price matches its all-time low. Shipping is free for Prime members. Buy Now at Amazon",
+    "editorialNote": "Valvoline DOT 3 synthetic brake fluid is 19% off the regular price at Amazon. The current price matches its all-time low. Shipping is free for Prime members. Buy Now at Amazon",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
