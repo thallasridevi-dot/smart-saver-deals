@@ -1,46 +1,15 @@
 /**
- * DealsNest Curated Deals Catalog (Auto-synced 2026-12-18)
+ * DealsNest Curated Deals Catalog (Auto-synced 2026-12-19)
  * ---------------------------------------------------------------------------
  * Managed via scripts/update-deals.mjs and .github/workflows/update-deals.yml
  */
 window.DEALSNEST_DEALS = [
   {
-    "id": "amazon-radiohead-kid-a-2lp-vinyl-mp3-album-28",
-    "title": "Radiohead \"Kid A\" (2LP Vinyl + MP3 Album) $28",
+    "id": "amazon-35mm-tissot-prx-35-swiss-quartz-red-dial-watch-w-",
+    "title": "35mm Tissot PRX 35 Swiss Quartz Red Dial Watch w/ Stainless Steel Case & Strap $234 + Free S&H",
     "store": "Amazon",
     "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday",
-      "summer"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 28,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20543355-radiohead-kid-a-2lp-vinyl-mp3-album-28-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Amazon [amazon.com] has *Radiohead \"Kid A\"* (2LP Vinyl) on sale for *$28.04*. Shipping is free w/ Prime or on orders $35+. Note: Amazon purchase should include free MP3 version of this album....",
-    "editorialNote": "Amazon [amazon.com] has *Radiohead \"Kid A\"* (2LP Vinyl) on sale for *$28.04*. Shipping is free w/ Prime or on orders $35+. Note: Amazon purchase should include free MP3 version of this album....",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-3-4-oz-neutrogena-ultra-gentle-daily-face-moistur",
-    "title": "3.4-oz Neutrogena Ultra Gentle Daily Face Moisturizer (Fragrance-Free) $4 w/ S&S",
-    "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
+    "category": "Fashion & Beauty",
     "regions": [
       "US"
     ],
@@ -49,38 +18,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 4,
-    "priceOld": 0,
-    "discountPct": 40,
-    "badge": "40% Off",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20536686-3-4-oz-neutrogena-ultra-gentle-daily-face-moisturizer-fragrance-free-4-01-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Amazon has *3.4-oz Neutrogena Ultra Gentle Daily Face Moisturizer* (Fragrance-Free) on sale for $7.29 - $2.92 (clip the *40% off coupon* on the item page) - $0.36 (5% Subscribe & Save discount) =...",
-    "editorialNote": "Amazon has *3.4-oz Neutrogena Ultra Gentle Daily Face Moisturizer* (Fragrance-Free) on sale for $7.29 - $2.92 (clip the *40% off coupon* on the item page) - $0.36 (5% Subscribe & Save discount) =...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-longbay-men-s-memory-foam-indoor-slippers-various",
-    "title": "LongBay Men's Memory Foam Indoor Slippers (Various) $10",
-    "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Software & SaaS",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday",
-      "summer"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 10,
+    "priceNow": 234,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -88,48 +26,18 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20537298-longbay-men-s-memory-foam-indoor-slippers-various-10?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Homeier Store via Amazon [amazon.com] has *LongBay Men's Memory Foam Indoor Slippers *(various) on sale for *$9.99* when you apply promo code LLL015 at checkout. Shipping is free w/ Prime or on...",
-    "editorialNote": "Homeier Store via Amazon [amazon.com] has *LongBay Men's Memory Foam Indoor Slippers *(various) on sale for *$9.99* when you apply promo code LLL015 at checkout. Shipping is free w/ Prime or on...",
+    "affiliateUrl": "https://slickdeals.net/f/20547201-tissot-prx-swiss-quartz-35mm-red-dial-unisex-watch-314-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Tissot PRX, Swiss Quartz, 35mm, Red Dial, Unisex Watch [amazon.com] $314.99",
+    "editorialNote": "Tissot PRX, Swiss Quartz, 35mm, Red Dial, Unisex Watch [amazon.com] $314.99",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-select-accts-10-pk-8-ct-3-5-oz-nutter-butter-pean",
-    "title": "Select Accts: 10-Pk 8-Ct 3.5-Oz Nutter Butter Peanut Butter Sandwich Cookies $6.60 w/ S&S",
-    "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 6.6,
-    "priceOld": 0,
-    "discountPct": 35,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20552343-10-pack-3-5-oz-nutter-butter-king-size-peanut-butter-sandwich-cookies-6-60-0-66-each-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Amazon [amazon.com] has * 10-Pack 3.5-Oz Nutter Butter King Size Peanut Butter Sandwich Cookies *for $11 - 35% off when you 'clip' the coupon on product page [amazon.com] - 5% off when you checkout...",
-    "editorialNote": "Amazon [amazon.com] has * 10-Pack 3.5-Oz Nutter Butter King Size Peanut Butter Sandwich Cookies *for $11 - 35% off when you 'clip' the coupon on product page [amazon.com] - 5% off when you checkout...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-100-google-play-gift-card-physical-card-10-amazon",
-    "title": "$100 Google Play Gift Card (Physical Card) + $10 Amazon Gift Card $100 + Free S&H",
-    "store": "Amazon",
+    "id": "slickdeals-new-verizon-customers-4x-unlimited-welcome-4x",
+    "title": "New Verizon Customers: 4x Unlimited Welcome + 4x 256 GB iPhone 18 Pro $100/month for 36 months after Bill Credits + Taxes & Fees + Free S&H",
+    "store": "Slickdeals",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
     "regions": [
@@ -148,20 +56,20 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20553456-ac-100-100-google-play-gift-card-us-only-10-amazon-gift-card-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Amazon [amazon.com] has *$100 Google Play Gift Card *(US Only) for *$100*. *Shipping is free*. *Savings* $10 Amazon Gift Card with $100 purchase. (check and activate [amazon.com]) ...",
-    "editorialNote": "Amazon [amazon.com] has *$100 Google Play Gift Card *(US Only) for *$100*. *Shipping is free*. *Savings* $10 Amazon Gift Card with $100 purchase. (check and activate [amazon.com]) ...",
+    "affiliateUrl": "https://slickdeals.net/f/20543277-new-verizon-customers-4x-unlimited-welcome-4x-256-gb-iphone-18-pro-100-month-for-36-months-after-bill-credits-taxes-fees?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Update: This popular deal is still available. *Note*: If you are only seeing Simplicity plan option, try using incognito or clearing cookies, then check for the Unlimited Welcome Plan. Verizon...",
+    "editorialNote": "Update: This popular deal is still available. *Note*: If you are only seeing Simplicity plan option, try using incognito or clearing cookies, then check for the Unlimited Welcome Plan. Verizon...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "best-buy-snaptain-k30-mini-720p-hd-camera-drone-w-remote",
-    "title": "Snaptain K30 Mini 720p HD Camera Drone w/ Remote Controller (White) $50 + Free S&H",
-    "store": "Best Buy",
+    "id": "slickdeals-adidas-men-s-workout-essentials-feelready-sho",
+    "title": "adidas Men's Workout Essentials Feelready Shorts (Khaki Six 7\" or 9\") $9.80 + Free S&H",
+    "store": "Slickdeals",
     "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
+    "category": "Software & SaaS",
     "regions": [
       "US"
     ],
@@ -170,58 +78,25 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 50,
+    "priceNow": 9.8,
     "priceOld": 0,
-    "discountPct": 0,
+    "discountPct": 30,
     "badge": "Daily Drop",
     "isSpotlight": false,
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20550303-snaptain-k30-mini-720p-hd-camera-drone-w-remote-controller-white-49-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Best Buy [bestbuy.com] has *Snaptain K30 Mini 720p HD Camera Drone w/ Remote Controller (White)* on sale for *$49.99*. *Shipping is free.* Note: Controller requires AAA batteries (not included). ...",
-    "editorialNote": "Best Buy [bestbuy.com] has *Snaptain K30 Mini 720p HD Camera Drone w/ Remote Controller (White)* on sale for *$49.99*. *Shipping is free.* Note: Controller requires AAA batteries (not included). ...",
+    "affiliateUrl": "https://slickdeals.net/f/20546937-adidas-men-s-workout-essentials-feelready-shorts-khaki-six-9-8?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "adidas has *adidas Men's Workout Essentials Feelready Shorts* (Khaki Six 7\" or 9\") for $14 - $4.20 when you apply 30% Off promo code HOLIDAY = *$9.80*. *Shipping is free*. Thanks Community Member...",
+    "editorialNote": "adidas has *adidas Men's Workout Essentials Feelready Shorts* (Khaki Six 7\" or 9\") for $14 - $4.20 when you apply 30% Off promo code HOLIDAY = *$9.80*. *Shipping is free*. Thanks Community Member...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "nike-nike-women-s-nikecourt-zoom-lite-3-tennis-shoes-whi",
-    "title": "Nike Women's NikeCourt Zoom Lite 3 Tennis Shoes (White/Metallic Silver) $33 + Free S&H",
-    "store": "Nike",
-    "network": "Daily Deal Feed",
-    "category": "Software & SaaS",
-    "regions": [
-      "US",
-      "UK",
-      "EU",
-      "CA"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 33,
-    "priceOld": 0,
-    "discountPct": 25,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20542311-nike-women-s-nikecourt-zoom-lite-3-tennis-shoes-white-metallic-silver-33-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Nike [nike.com] has *Nike Women's NikeCourt Zoom Lite 3 Tennis Shoes (White/Metallic Silver)* on sale for $43.97 - extra 25% off when you apply promo code FINISH at checkout = *$32.98*. Shipping is...",
-    "editorialNote": "Nike [nike.com] has *Nike Women's NikeCourt Zoom Lite 3 Tennis Shoes (White/Metallic Silver)* on sale for $43.97 - extra 25% off when you apply promo code FINISH at checkout = *$32.98*. Shipping is...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "slickdeals-select-lego-minecraft-sets-20-off-233-pc-mine",
-    "title": "Select Lego Minecraft Sets 20% Off: 233-pc Minecraft Chicken Farm (21585) $15.95 & More + Free S&H",
+    "id": "slickdeals-rtic-outdoors-stainless-steel-insulated-tumbl",
+    "title": "RTIC Outdoors Stainless Steel Insulated Tumbler (Various) from $5 + Free S&H",
     "store": "Slickdeals",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -233,38 +108,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 15.95,
-    "priceOld": 0,
-    "discountPct": 20,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20540754-save-20-on-select-minecraft-lego-building-sets-bestbuy-com?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "https://www.bestbuy.com/site/prom...lding-sets",
-    "editorialNote": "https://www.bestbuy.com/site/prom...lding-sets",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-dockers-men-s-easedale-dress-casual-lace-up-oxfor",
-    "title": "Dockers Men's Easedale Dress Casual Lace-Up Oxford Shoes for $25 + free shipping w/ Prime",
-    "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Fashion & Beauty",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday",
-      "summer"
-    ],
-    "currency": "$",
-    "image": "https://d.dlnws.com/64599/1797611631-product-trimmed.jpg?h=162&amp;w=250",
-    "priceNow": 25,
+    "priceNow": 5,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -272,17 +116,47 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/Dockers-Mens-Easedale-Dress-Casual-Lace-Up-Oxford-Shoes-for-25-free-shipping-w-Prime/22516091.html?iref=rss",
-    "summary": "Amazon has these Dockers Easedale Oxford Shoes in Cognac at $50 off. (You'd pay close to $60 elsewhere.) Plus, the price matches their all-time low. Shipping is free for Prime members. Buy Now at Amazon",
-    "editorialNote": "Amazon has these Dockers Easedale Oxford Shoes in Cognac at $50 off. (You'd pay close to $60 elsewhere.) Plus, the price matches their all-time low. Shipping is free for Prime members. Buy Now at Amazon",
+    "affiliateUrl": "https://slickdeals.net/f/20556651-rtic-outdoors-stainless-steel-insulated-tumbler-20-oz-4-99-30-oz-5-99-3-colors-available?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Available for pickup and free shipping *Link to 30oz Below ( white 30 oz is $4.99 other colors are $5.99 )* ...",
+    "editorialNote": "Available for pickup and free shipping *Link to 30oz Below ( white 30 oz is $4.99 other colors are $5.99 )* ...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-valvoline-dot-3-synthetic-brake-fluid-for-9-free-",
-    "title": "Valvoline DOT 3 Synthetic Brake Fluid for $9 + free shipping w/ Prime",
+    "id": "amazon-cincom-6-zone-air-compression-leg-massager-recove",
+    "title": "CINCOM 6-Zone Air Compression Leg Massager & Recovery System (Various Sizes) $118 + Free S&H",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 118,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20530380-cincom-6-zone-air-compression-leg-massager-recovery-system-various-sizes-118-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "*CINCOM CM-098A 6-Zone Full-Leg Compression Boots* with 11 Pressure Levels & 3 Modes $118 + Free Shipping *CINCOM *via Amazon has the CM-098A 6-Zone Leg Compression Boots on sale for *$118* when...",
+    "editorialNote": "*CINCOM CM-098A 6-Zone Full-Leg Compression Boots* with 11 Pressure Levels & 3 Modes $118 + Free Shipping *CINCOM *via Amazon has the CM-098A 6-Zone Leg Compression Boots on sale for *$118* when...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-12-pk-12-oz-pepsi-cola-soda-wild-cherry-cream-4-6",
+    "title": "12-pk 12-oz Pepsi Cola Soda (Wild Cherry & Cream) $4.65 w/ S&S",
     "store": "Amazon",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -294,18 +168,141 @@ window.DEALSNEST_DEALS = [
       "summer"
     ],
     "currency": "$",
-    "image": "https://d.dlnws.com/64599/1797611455-61gq0h4_h7l.jpg?h=250&amp;w=250",
-    "priceNow": 9,
+    "image": "",
+    "priceNow": 4.65,
     "priceOld": 0,
-    "discountPct": 19,
+    "discountPct": 0,
     "badge": "Daily Drop",
     "isSpotlight": false,
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/Valvoline-DOT-3-Synthetic-Brake-Fluid-for-9-free-shipping-w-Prime/22516077.html?iref=rss",
-    "summary": "Valvoline DOT 3 synthetic brake fluid is 19% off the regular price at Amazon. The current price matches its all-time low. Shipping is free for Prime members. Buy Now at Amazon",
-    "editorialNote": "Valvoline DOT 3 synthetic brake fluid is 19% off the regular price at Amazon. The current price matches its all-time low. Shipping is free for Prime members. Buy Now at Amazon",
+    "affiliateUrl": "https://slickdeals.net/f/20531919-12-pk-12-oz-pepsi-cola-wild-cherry-cream-soda-4-65-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Amazon [amazon.com] has *12-pk 12-oz Pepsi Cola Wild Cherry & Cream Soda* for *$4.65* when ypu check out via Subscribe and Save. Shipping is free w/ Prime or on $35+.",
+    "editorialNote": "Amazon [amazon.com] has *12-pk 12-oz Pepsi Cola Wild Cherry & Cream Soda* for *$4.65* when ypu check out via Subscribe and Save. Shipping is free w/ Prime or on $35+.",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "slickdeals-lg-partner-store-65-lg-b6-oled-ai-4k-120hz-sm",
+    "title": "LG Partner Store: 65\" LG B6 OLED AI 4K 120Hz Smart TV (2026) $809 + Free Delivery",
+    "store": "Slickdeals",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 809,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20544381-lg-partner-store-65-inch-class-lg-oled-ai-b6-4k-smart-tv-2026-809?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "For LG Partner Members - 65 Inch Class LG OLED AI B6 4K Smart TV is $809.99 with HOLIDAY10. + Free shipping. Deal Instructions 1. Sign up or log in to LG Partner Store [lg.com] with an eligible...",
+    "editorialNote": "For LG Partner Members - 65 Inch Class LG OLED AI B6 4K Smart TV is $809.99 with HOLIDAY10. + Free shipping. Deal Instructions 1. Sign up or log in to LG Partner Store [lg.com] with an eligible...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-there-will-be-blood-blu-ray-8-15",
+    "title": "There Will Be Blood (Blu-ray) $8.15",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 8.15,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20553774-there-will-be-blood-blu-ray-8-15-amazon-com?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "https://www.amazon.com/There-Will...317&sr=8-1",
+    "editorialNote": "https://www.amazon.com/There-Will...317&sr=8-1",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-streamlight-pocketmate-325-lumen-usb-rechargeable",
+    "title": "Streamlight PocketMate 325-Lumen USB Rechargeable Clip-On Flashlight for $18 + free shipping w/ Prime",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday",
+      "summer",
+      "spring"
+    ],
+    "currency": "$",
+    "image": "https://d.dlnws.com/64599/1797694422-product-trimmed.jpg?h=223&amp;w=250",
+    "priceNow": 18,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://www.dealnews.com/products/Streamlight/Streamlight-Pocket-Mate-325-Lumen-USB-Rechargeable-Clip-On-Flashlight/574385.html?iref=rss",
+    "summary": "At Amazon, this Streamlight PocketMate flashlight has dropped to $18, down from $26. That's an all-time low price. It puts out up to 325 lumens, charges over micro-USB, and weighs 0.5 oz. with a built-in clip. We've pict",
+    "editorialNote": "At Amazon, this Streamlight PocketMate flashlight has dropped to $18, down from $26. That's an all-time low price. It puts out up to 325 lumens, charges over micro-USB, and weighs 0.5 oz. with a built-in clip. We've pictured the Streamlight 73300 PocketMate. Shipping is free for Prime members and it will arrive in time for Christmas. Buy Now at Amazon Features Up to 325 lumens with a beam that reaches up to 250 feet ",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-amazon-pet-supplies-sale-extra-35-off-w-sub-save-",
+    "title": "Amazon Pet Supplies Sale: Extra 35% off w/ Sub & Save + free shipping w/ Prime",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Fashion & Beauty",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday",
+      "summer"
+    ],
+    "currency": "$",
+    "image": "https://d.dlnws.com/64599/1797694152-product-trimmed.jpg?h=250&amp;w=249",
+    "priceNow": 15.6,
+    "priceOld": 0,
+    "discountPct": 35,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://www.dealnews.com/Amazon-Pet-Supplies-Sale-Extra-35-off-w-Sub-Save-free-shipping-w-Prime/22519540.html?iref=rss",
+    "summary": "Amazon is taking an extra 35% off pet care and pet cleaning items from Glad for Pets, Arm & Hammer, Wet Ones, Fresh Step, and Burt's Bees when you check out via Subscribe & Save. Products range from puppy pads and dog po",
+    "editorialNote": "Amazon is taking an extra 35% off pet care and pet cleaning items from Glad for Pets, Arm & Hammer, Wet Ones, Fresh Step, and Burt's Bees when you check out via Subscribe & Save. Products range from puppy pads and dog poop bags to dental kits, shampoos, and cat litter deodorizer. A 120-count pack of Glad for Pets puppy pads is $15.60, while Arm & Hammer Complete Care dog toothpaste is $4.55. Shipping is free for Prim",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
