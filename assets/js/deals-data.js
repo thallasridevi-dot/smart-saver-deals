@@ -1,42 +1,12 @@
 /**
- * DealsNest Curated Deals Catalog (Auto-synced 2026-12-19)
+ * DealsNest Curated Deals Catalog (Auto-synced 2026-12-20)
  * ---------------------------------------------------------------------------
  * Managed via scripts/update-deals.mjs and .github/workflows/update-deals.yml
  */
 window.DEALSNEST_DEALS = [
   {
-    "id": "amazon-35mm-tissot-prx-35-swiss-quartz-red-dial-watch-w-",
-    "title": "35mm Tissot PRX 35 Swiss Quartz Red Dial Watch w/ Stainless Steel Case & Strap $234 + Free S&H",
-    "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Fashion & Beauty",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 234,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20547201-tissot-prx-swiss-quartz-35mm-red-dial-unisex-watch-314-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Tissot PRX, Swiss Quartz, 35mm, Red Dial, Unisex Watch [amazon.com] $314.99",
-    "editorialNote": "Tissot PRX, Swiss Quartz, 35mm, Red Dial, Unisex Watch [amazon.com] $314.99",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "slickdeals-new-verizon-customers-4x-unlimited-welcome-4x",
-    "title": "New Verizon Customers: 4x Unlimited Welcome + 4x 256 GB iPhone 18 Pro $100/month for 36 months after Bill Credits + Taxes & Fees + Free S&H",
+    "id": "slickdeals-4-2-oz-jean-paul-gaultier-le-male-in-blue-lim",
+    "title": "4.2-Oz Jean Paul Gaultier Le Male in Blue Limited Edition Eau de Parfum $69.60 + Free S&H",
     "store": "Slickdeals",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -48,7 +18,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 100,
+    "priceNow": 69.6,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -56,77 +26,17 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20543277-new-verizon-customers-4x-unlimited-welcome-4x-256-gb-iphone-18-pro-100-month-for-36-months-after-bill-credits-taxes-fees?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Update: This popular deal is still available. *Note*: If you are only seeing Simplicity plan option, try using incognito or clearing cookies, then check for the Unlimited Welcome Plan. Verizon...",
-    "editorialNote": "Update: This popular deal is still available. *Note*: If you are only seeing Simplicity plan option, try using incognito or clearing cookies, then check for the Unlimited Welcome Plan. Verizon...",
+    "affiliateUrl": "https://slickdeals.net/f/20558133-jpg-jean-paul-gaultier-le-male-in-blue-limited-edition-edp?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "jpg Jean Paul Gaultier Le Male in Blue Limited Edition Eau de Parfum 4.2/125 eau de parfum sprayJean Paul Gaultier Le Male in Blue Limited Edition for $69 after using coupon ALLSCENTS ...",
+    "editorialNote": "jpg Jean Paul Gaultier Le Male in Blue Limited Edition Eau de Parfum 4.2/125 eau de parfum sprayJean Paul Gaultier Le Male in Blue Limited Edition for $69 after using coupon ALLSCENTS ...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "slickdeals-adidas-men-s-workout-essentials-feelready-sho",
-    "title": "adidas Men's Workout Essentials Feelready Shorts (Khaki Six 7\" or 9\") $9.80 + Free S&H",
-    "store": "Slickdeals",
-    "network": "Daily Deal Feed",
-    "category": "Software & SaaS",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 9.8,
-    "priceOld": 0,
-    "discountPct": 30,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20546937-adidas-men-s-workout-essentials-feelready-shorts-khaki-six-9-8?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "adidas has *adidas Men's Workout Essentials Feelready Shorts* (Khaki Six 7\" or 9\") for $14 - $4.20 when you apply 30% Off promo code HOLIDAY = *$9.80*. *Shipping is free*. Thanks Community Member...",
-    "editorialNote": "adidas has *adidas Men's Workout Essentials Feelready Shorts* (Khaki Six 7\" or 9\") for $14 - $4.20 when you apply 30% Off promo code HOLIDAY = *$9.80*. *Shipping is free*. Thanks Community Member...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "slickdeals-rtic-outdoors-stainless-steel-insulated-tumbl",
-    "title": "RTIC Outdoors Stainless Steel Insulated Tumbler (Various) from $5 + Free S&H",
-    "store": "Slickdeals",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 5,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20556651-rtic-outdoors-stainless-steel-insulated-tumbler-20-oz-4-99-30-oz-5-99-3-colors-available?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Available for pickup and free shipping *Link to 30oz Below ( white 30 oz is $4.99 other colors are $5.99 )* ...",
-    "editorialNote": "Available for pickup and free shipping *Link to 30oz Below ( white 30 oz is $4.99 other colors are $5.99 )* ...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-cincom-6-zone-air-compression-leg-massager-recove",
-    "title": "CINCOM 6-Zone Air Compression Leg Massager & Recovery System (Various Sizes) $118 + Free S&H",
+    "id": "amazon-select-accounts-24-pk-0-87-oz-mccormick-brown-gra",
+    "title": "Select Accounts: 24-Pk 0.87-Oz McCormick Brown Gravy Mix $3.25 w/ S&S",
     "store": "Amazon",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -138,25 +48,25 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 118,
+    "priceNow": 3.25,
     "priceOld": 0,
-    "discountPct": 0,
+    "discountPct": 5,
     "badge": "Daily Drop",
     "isSpotlight": false,
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20530380-cincom-6-zone-air-compression-leg-massager-recovery-system-various-sizes-118-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "*CINCOM CM-098A 6-Zone Full-Leg Compression Boots* with 11 Pressure Levels & 3 Modes $118 + Free Shipping *CINCOM *via Amazon has the CM-098A 6-Zone Leg Compression Boots on sale for *$118* when...",
-    "editorialNote": "*CINCOM CM-098A 6-Zone Full-Leg Compression Boots* with 11 Pressure Levels & 3 Modes $118 + Free Shipping *CINCOM *via Amazon has the CM-098A 6-Zone Leg Compression Boots on sale for *$118* when...",
+    "affiliateUrl": "https://slickdeals.net/f/20562996-24-pack-0-87-oz-mccormick-brown-gravy-mix-3-23-w-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Amazon has for *Select Accounts*: *24-Pack 0.87-Oz McCormick Brown Gravy Mix* on sale for $5.38 - 35% when you 'clip' the coupon on the product page - 5% off when you check out via Subscribe & Save =...",
+    "editorialNote": "Amazon has for *Select Accounts*: *24-Pack 0.87-Oz McCormick Brown Gravy Mix* on sale for $5.38 - 35% when you 'clip' the coupon on the product page - 5% off when you check out via Subscribe & Save =...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-12-pk-12-oz-pepsi-cola-soda-wild-cherry-cream-4-6",
-    "title": "12-pk 12-oz Pepsi Cola Soda (Wild Cherry & Cream) $4.65 w/ S&S",
+    "id": "amazon-30-national-tree-company-pre-lit-crestwood-spruce",
+    "title": "30\" National Tree Company Pre-Lit Crestwood Spruce Artificial Christmas Wreath $30",
     "store": "Amazon",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -169,7 +79,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 4.65,
+    "priceNow": 30,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -177,17 +87,107 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20531919-12-pk-12-oz-pepsi-cola-wild-cherry-cream-soda-4-65-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Amazon [amazon.com] has *12-pk 12-oz Pepsi Cola Wild Cherry & Cream Soda* for *$4.65* when ypu check out via Subscribe and Save. Shipping is free w/ Prime or on $35+.",
-    "editorialNote": "Amazon [amazon.com] has *12-pk 12-oz Pepsi Cola Wild Cherry & Cream Soda* for *$4.65* when ypu check out via Subscribe and Save. Shipping is free w/ Prime or on $35+.",
+    "affiliateUrl": "https://slickdeals.net/f/20561250-30-national-tree-company-pre-lit-crestwood-spruce-artificial-christmas-wreath-w-clear-lights-pinecones-29-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Amazon [amazon.com] has *30\" National Tree Company Pre-Lit Crestwood Spruce Artificial Christmas Wreath w/ Clear Lights & Pinecones* on sale for *$29.99*. Shipping is free w/ Prime or on orders $35+....",
+    "editorialNote": "Amazon [amazon.com] has *30\" National Tree Company Pre-Lit Crestwood Spruce Artificial Christmas Wreath w/ Clear Lights & Pinecones* on sale for *$29.99*. Shipping is free w/ Prime or on orders $35+....",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "slickdeals-lg-partner-store-65-lg-b6-oled-ai-4k-120hz-sm",
-    "title": "LG Partner Store: 65\" LG B6 OLED AI 4K 120Hz Smart TV (2026) $809 + Free Delivery",
+    "id": "amazon-12-pk-3-oz-nerds-gummy-clusters-candy-rainbow-9-w",
+    "title": "12-Pk 3-Oz Nerds Gummy Clusters Candy (Rainbow) $9 w/ S&S",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 9,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20556810-s-s-ac-9-00-nerds-gummy-clusters-rainbow-candy-3-oz-12-pack?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Amazon.com [amazon.com] has *NERDS Gummy Clusters Rainbow Candy, Crunchy & Gummy, 3 oz, 12 Pk* on sale for *$9.00* with Subscribe & Save (first Subscribe & Save order only) and by clipping the 20%...",
+    "editorialNote": "Amazon.com [amazon.com] has *NERDS Gummy Clusters Rainbow Candy, Crunchy & Gummy, 3 oz, 12 Pk* on sale for *$9.00* with Subscribe & Save (first Subscribe & Save order only) and by clipping the 20%...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "walmart-45-lb-intrtlockinging-tiles-2-olympic-bumper-wei",
+    "title": "45-Lb INTRTLOCKINGING TILES 2\" Olympic Bumper Weight Plates (Pair) $61.60 + Free S&H",
+    "store": "Walmart",
+    "network": "Daily Deal Feed",
+    "category": "Home & Kitchen",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 61.6,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20562354-intrtlockinging-tiles-2x45lb-olympic-bumper-plate-pair-2-inch-rubber-weight-plates-for-olympic-barbell-low-bounce-weightlifting-plates-for-home-gym-black-62-fs-walmart?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "INTRTLOCKINGING TILES 45 LB (90lb total) Olympic Bumper Plate Pair, 2-Inch Rubber Weight Plates for Olympic Barbell, Low Bounce Weightlifting Plates for Home Gym, Black $62 FS @ Walmart Also has...",
+    "editorialNote": "INTRTLOCKINGING TILES 45 LB (90lb total) Olympic Bumper Plate Pair, 2-Inch Rubber Weight Plates for Olympic Barbell, Low Bounce Weightlifting Plates for Home Gym, Black $62 FS @ Walmart Also has...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-american-pie-4-movie-collection-unrated-blu-ray-1",
+    "title": "American Pie 4-Movie Collection (Unrated, Blu-ray) $11",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 11,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20561097-american-pie-4-movie-collection-unrated-blu-ray-11?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "https://www.amazon.com/dp/B01BDCTH9S",
+    "editorialNote": "https://www.amazon.com/dp/B01BDCTH9S",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "slickdeals-craftsman-essential-33-66-w-x-28-9-h-metal-sa",
+    "title": "CRAFTSMAN Essential 33.66\" W x 28.9\" H Metal Saw Horse (1000-Lbs Capacity/Pair) $17 + Free S&H",
     "store": "Slickdeals",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -199,7 +199,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 809,
+    "priceNow": 17,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -207,18 +207,18 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20544381-lg-partner-store-65-inch-class-lg-oled-ai-b6-4k-smart-tv-2026-809?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "For LG Partner Members - 65 Inch Class LG OLED AI B6 4K Smart TV is $809.99 with HOLIDAY10. + Free shipping. Deal Instructions 1. Sign up or log in to LG Partner Store [lg.com] with an eligible...",
-    "editorialNote": "For LG Partner Members - 65 Inch Class LG OLED AI B6 4K Smart TV is $809.99 with HOLIDAY10. + Free shipping. Deal Instructions 1. Sign up or log in to LG Partner Store [lg.com] with an eligible...",
+    "affiliateUrl": "https://slickdeals.net/f/20554707-craftsman-essential-33-66-in-w-x-28-9-in-h-metal-saw-horse-1000-lb-capacity-rubber-cmst11154-16-98?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Available for pickup and free shipping Overview The Metal Sawhorse has a robust, stable structure that can hold up to 1,000 lbs. when used as a pair. Upper metal bar allows direct clamping for...",
+    "editorialNote": "Available for pickup and free shipping Overview The Metal Sawhorse has a robust, stable structure that can hold up to 1,000 lbs. when used as a pair. Upper metal bar allows direct clamping for...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-there-will-be-blood-blu-ray-8-15",
-    "title": "There Will Be Blood (Blu-ray) $8.15",
-    "store": "Amazon",
+    "id": "walmart-171-pc-lego-botanicals-cosmos-flower-toy-buildin",
+    "title": "171-Pc LEGO Botanicals Cosmos Flower Toy Building Set + $4.50 Walmart Cash $7.80 + Free Pickup",
+    "store": "Walmart",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
     "regions": [
@@ -229,7 +229,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 8.15,
+    "priceNow": 4.5,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -237,52 +237,20 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20553774-there-will-be-blood-blu-ray-8-15-amazon-com?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "https://www.amazon.com/There-Will...317&sr=8-1",
-    "editorialNote": "https://www.amazon.com/There-Will...317&sr=8-1",
+    "affiliateUrl": "https://slickdeals.net/f/20563194-4-50-wm-cash-lego-botanicals-cosmos-flowers-171-pcs-11514-7-82?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Walmart has *171-Pc LEGO Botanicals Cosmos Flower Toy Building Set* (15514) *+ $4.50 Walmart Cash* ('clip' Walmart cash on product page) for *$7.82*. Select free store pickup where stock permits....",
+    "editorialNote": "Walmart has *171-Pc LEGO Botanicals Cosmos Flower Toy Building Set* (15514) *+ $4.50 Walmart Cash* ('clip' Walmart cash on product page) for *$7.82*. Select free store pickup where stock permits....",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-streamlight-pocketmate-325-lumen-usb-rechargeable",
-    "title": "Streamlight PocketMate 325-Lumen USB Rechargeable Clip-On Flashlight for $18 + free shipping w/ Prime",
+    "id": "amazon-woot-christmas-clearance-corner-sale-up-to-70-off",
+    "title": "Woot Christmas Clearance Corner Sale: Up to 70% off + free shipping w/ Prime",
     "store": "Amazon",
     "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday",
-      "summer",
-      "spring"
-    ],
-    "currency": "$",
-    "image": "https://d.dlnws.com/64599/1797694422-product-trimmed.jpg?h=223&amp;w=250",
-    "priceNow": 18,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/products/Streamlight/Streamlight-Pocket-Mate-325-Lumen-USB-Rechargeable-Clip-On-Flashlight/574385.html?iref=rss",
-    "summary": "At Amazon, this Streamlight PocketMate flashlight has dropped to $18, down from $26. That's an all-time low price. It puts out up to 325 lumens, charges over micro-USB, and weighs 0.5 oz. with a built-in clip. We've pict",
-    "editorialNote": "At Amazon, this Streamlight PocketMate flashlight has dropped to $18, down from $26. That's an all-time low price. It puts out up to 325 lumens, charges over micro-USB, and weighs 0.5 oz. with a built-in clip. We've pictured the Streamlight 73300 PocketMate. Shipping is free for Prime members and it will arrive in time for Christmas. Buy Now at Amazon Features Up to 325 lumens with a beam that reaches up to 250 feet ",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-amazon-pet-supplies-sale-extra-35-off-w-sub-save-",
-    "title": "Amazon Pet Supplies Sale: Extra 35% off w/ Sub & Save + free shipping w/ Prime",
-    "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Fashion & Beauty",
+    "category": "Home & Kitchen",
     "regions": [
       "US"
     ],
@@ -291,18 +259,49 @@ window.DEALSNEST_DEALS = [
       "summer"
     ],
     "currency": "$",
-    "image": "https://d.dlnws.com/64599/1797694152-product-trimmed.jpg?h=250&amp;w=249",
-    "priceNow": 15.6,
+    "image": "https://d.dlnws.com/64599/1797781966-product-trimmed.jpg?h=188&amp;w=250",
+    "priceNow": 0,
     "priceOld": 0,
-    "discountPct": 35,
-    "badge": "Daily Drop",
+    "discountPct": 70,
+    "badge": "70% Off",
     "isSpotlight": false,
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/Amazon-Pet-Supplies-Sale-Extra-35-off-w-Sub-Save-free-shipping-w-Prime/22519540.html?iref=rss",
-    "summary": "Amazon is taking an extra 35% off pet care and pet cleaning items from Glad for Pets, Arm & Hammer, Wet Ones, Fresh Step, and Burt's Bees when you check out via Subscribe & Save. Products range from puppy pads and dog po",
-    "editorialNote": "Amazon is taking an extra 35% off pet care and pet cleaning items from Glad for Pets, Arm & Hammer, Wet Ones, Fresh Step, and Burt's Bees when you check out via Subscribe & Save. Products range from puppy pads and dog poop bags to dental kits, shampoos, and cat litter deodorizer. A 120-count pack of Glad for Pets puppy pads is $15.60, while Arm & Hammer Complete Care dog toothpaste is $4.55. Shipping is free for Prim",
+    "affiliateUrl": "https://www.dealnews.com/Woot-Christmas-Clearance-Corner-Sale-Up-to-70-off-free-shipping-w-Prime/22522716.html?iref=rss",
+    "summary": "Woot is clearing out Christmas deals across home, electronics, tools, sports, and computers. Prime members get free shipping. The sale runs through January 1. Shop Now at Woot! An Amazon Company",
+    "editorialNote": "Woot is clearing out Christmas deals across home, electronics, tools, sports, and computers. Prime members get free shipping. The sale runs through January 1. Shop Now at Woot! An Amazon Company",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-woot-liquidation-clearance-sale-up-to-80-off-free",
+    "title": "Woot Liquidation Clearance Sale: Up to 80% off + free shipping w/ Prime",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Home & Kitchen",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday",
+      "summer"
+    ],
+    "currency": "$",
+    "image": "https://d.dlnws.com/64599/1796818971-product-trimmed.jpg?h=188&amp;w=250",
+    "priceNow": 0,
+    "priceOld": 0,
+    "discountPct": 80,
+    "badge": "80% Off",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://www.dealnews.com/Woot-Liquidation-Clearance-Sale-Up-to-80-off-free-shipping-w-Prime/22481408.html?iref=rss",
+    "summary": "Woot is clearing out stock across home, electronics, computers, tools & garden, and sports, plus a batch of liquidation tees. Prime members get free shipping. Deals run through December 22. Shop Now at Woot! An Amazon Co",
+    "editorialNote": "Woot is clearing out stock across home, electronics, computers, tools & garden, and sports, plus a batch of liquidation tees. Prime members get free shipping. Deals run through December 22. Shop Now at Woot! An Amazon Company",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
