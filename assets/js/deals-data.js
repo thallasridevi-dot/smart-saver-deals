@@ -1,12 +1,102 @@
 /**
- * DealsNest Curated Deals Catalog (Auto-synced 2026-12-20)
+ * DealsNest Curated Deals Catalog (Auto-synced 2026-12-21)
  * ---------------------------------------------------------------------------
  * Managed via scripts/update-deals.mjs and .github/workflows/update-deals.yml
  */
 window.DEALSNEST_DEALS = [
   {
-    "id": "slickdeals-4-2-oz-jean-paul-gaultier-le-male-in-blue-lim",
-    "title": "4.2-Oz Jean Paul Gaultier Le Male in Blue Limited Edition Eau de Parfum $69.60 + Free S&H",
+    "id": "best-buy-open-box-8-legion-go-s-handheld-gaming-system-z",
+    "title": "Open Box: 8\" Legion Go S Handheld Gaming System: Z1 Extreme, 32GB RAM, 1TB SSD from $697 (Select Stores) + Free Pickup",
+    "store": "Best Buy",
+    "network": "Daily Deal Feed",
+    "category": "Gaming",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 697,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20567400-open-box-legion-go-s-8-120hz-gaming-handheld-amd-ryzen-z1-extreme-steamos-32gb-with-1tb-ssd-from-696-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Best Buy has *Legion Go S 8\" 120Hz Gaming Handheld - AMD Ryzen Z1 Extreme - SteamOS - 32GB with 1TB SSD* on sale new for $849.99 *Open Box* versions are available *starting at $696.99* w/store...",
+    "editorialNote": "Best Buy has *Legion Go S 8\" 120Hz Gaming Handheld - AMD Ryzen Z1 Extreme - SteamOS - 32GB with 1TB SSD* on sale new for $849.99 *Open Box* versions are available *starting at $696.99* w/store...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "slickdeals-60-pc-lego-storage-brick-square-w-santa-recru",
+    "title": "60-Pc LEGO Storage Brick Square w/ Santa Recruitment Bag Building Set (Red) $7.80 + Free Pickup",
+    "store": "Slickdeals",
+    "network": "Daily Deal Feed",
+    "category": "Fashion & Beauty",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 7.8,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20562741-lego-storage-brick-square-with-santa-recruitment-bag-red-7-79?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "seems to be a bundle LEGO Storage Brick Square with Santa Recruitment Bag Red Stackable LEGO Storage Brick. Strong, safe and durable translucent plastic ...",
+    "editorialNote": "seems to be a bundle LEGO Storage Brick Square with Santa Recruitment Bag Red Stackable LEGO Storage Brick. Strong, safe and durable translucent plastic ...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "slickdeals-tissot-40mm-carson-automatic-powermatic-80-si",
+    "title": "TISSOT 40mm Carson Automatic Powermatic 80 (Silver Dial) $294 & More + Free S&H",
+    "store": "Slickdeals",
+    "network": "Daily Deal Feed",
+    "category": "Software & SaaS",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 294,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20564610-tissot-carson-automatic-powermatic-80-silver-dial-men-s-watch-item-no-t122-407-11-031-00-294?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Jomashop has select *TISSOT 40mm Carson Automatic Powermatic 80 Watches* for the prices listed after applying the respective coupon code. *Shipping is free*. Thanks to Community Member *cvp33* for...",
+    "editorialNote": "Jomashop has select *TISSOT 40mm Carson Automatic Powermatic 80 Watches* for the prices listed after applying the respective coupon code. *Shipping is free*. Thanks to Community Member *cvp33* for...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "slickdeals-new-balance-x-47-brand-core-clean-up-cap-2-co",
+    "title": "New Balance x 47 Brand Core Clean Up Cap (2 Colors) $10 + Free S&H",
     "store": "Slickdeals",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -18,7 +108,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 69.6,
+    "priceNow": 10,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -26,18 +116,18 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20558133-jpg-jean-paul-gaultier-le-male-in-blue-limited-edition-edp?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "jpg Jean Paul Gaultier Le Male in Blue Limited Edition Eau de Parfum 4.2/125 eau de parfum sprayJean Paul Gaultier Le Male in Blue Limited Edition for $69 after using coupon ALLSCENTS ...",
-    "editorialNote": "jpg Jean Paul Gaultier Le Male in Blue Limited Edition Eau de Parfum 4.2/125 eau de parfum sprayJean Paul Gaultier Le Male in Blue Limited Edition for $69 after using coupon ALLSCENTS ...",
+    "affiliateUrl": "https://slickdeals.net/f/20568111-new-balance-x-47-brand-core-clean-up-adult-unisex-cap-white-black-9-98-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Champs Sports has *New Balance x 47 Brand Core Clean Up Cap* (2 Colors) on sale for *$9.98*. *Shipping is free* for FLX Rewards Members (free to join).",
+    "editorialNote": "Champs Sports has *New Balance x 47 Brand Core Clean Up Cap* (2 Colors) on sale for *$9.98*. *Shipping is free* for FLX Rewards Members (free to join).",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-select-accounts-24-pk-0-87-oz-mccormick-brown-gra",
-    "title": "Select Accounts: 24-Pk 0.87-Oz McCormick Brown Gravy Mix $3.25 w/ S&S",
-    "store": "Amazon",
+    "id": "lowe-s-24v-max-kobalt-1-2-brushless-high-torque-impact-w",
+    "title": "24V Max Kobalt 1/2\" Brushless High-Torque Impact Wrench w/ 4Ah Battery & Charger $149 + Free S&H",
+    "store": "Lowe's",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
     "regions": [
@@ -48,26 +138,26 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 3.25,
+    "priceNow": 149,
     "priceOld": 0,
-    "discountPct": 5,
+    "discountPct": 0,
     "badge": "Daily Drop",
     "isSpotlight": false,
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20562996-24-pack-0-87-oz-mccormick-brown-gravy-mix-3-23-w-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Amazon has for *Select Accounts*: *24-Pack 0.87-Oz McCormick Brown Gravy Mix* on sale for $5.38 - 35% when you 'clip' the coupon on the product page - 5% off when you check out via Subscribe & Save =...",
-    "editorialNote": "Amazon has for *Select Accounts*: *24-Pack 0.87-Oz McCormick Brown Gravy Mix* on sale for $5.38 - 35% when you 'clip' the coupon on the product page - 5% off when you check out via Subscribe & Save =...",
+    "affiliateUrl": "https://slickdeals.net/f/20546310-24v-kobalt-max-1-2-brushless-cordless-high-torque-impact-wrench-kit-w-4-0ah-battery-charger-149-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Lowe's [lowes.com] has *24V Kobalt Max 1/2\" Brushless Cordless High-Torque Impact Wrench Kit w/ 4.0Ah Battery & Charger* on sale for *$149*. *Shipping if free* Product Description from...",
+    "editorialNote": "Lowe's [lowes.com] has *24V Kobalt Max 1/2\" Brushless Cordless High-Torque Impact Wrench Kit w/ 4.0Ah Battery & Charger* on sale for *$149*. *Shipping if free* Product Description from...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-30-national-tree-company-pre-lit-crestwood-spruce",
-    "title": "30\" National Tree Company Pre-Lit Crestwood Spruce Artificial Christmas Wreath $30",
-    "store": "Amazon",
+    "id": "slickdeals-uniqlo-winter-essentials-sale-unisex-hybrid-d",
+    "title": "Uniqlo Winter Essentials Sale: Unisex Hybrid Down Parka, Men's Seamless Down Parka $130 & More + Free S&H",
+    "store": "Slickdeals",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
     "regions": [
@@ -75,11 +165,11 @@ window.DEALSNEST_DEALS = [
     ],
     "seasons": [
       "holiday",
-      "summer"
+      "winter"
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 30,
+    "priceNow": 130,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -87,107 +177,17 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20561250-30-national-tree-company-pre-lit-crestwood-spruce-artificial-christmas-wreath-w-clear-lights-pinecones-29-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Amazon [amazon.com] has *30\" National Tree Company Pre-Lit Crestwood Spruce Artificial Christmas Wreath w/ Clear Lights & Pinecones* on sale for *$29.99*. Shipping is free w/ Prime or on orders $35+....",
-    "editorialNote": "Amazon [amazon.com] has *30\" National Tree Company Pre-Lit Crestwood Spruce Artificial Christmas Wreath w/ Clear Lights & Pinecones* on sale for *$29.99*. Shipping is free w/ Prime or on orders $35+....",
+    "affiliateUrl": "https://slickdeals.net/f/20557272-uniqlo-winter-essentials-sale?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Men's Seamless Down Parka $50 Off $129.90 https://www.uniqlo.com/us/en/prod...m=20261218 Women's Seamless Down Parka | Pattern $129.90 https://www.uniqlo.com/us/en/prod...m=20261218",
+    "editorialNote": "Men's Seamless Down Parka $50 Off $129.90 https://www.uniqlo.com/us/en/prod...m=20261218 Women's Seamless Down Parka | Pattern $129.90 https://www.uniqlo.com/us/en/prod...m=20261218",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-12-pk-3-oz-nerds-gummy-clusters-candy-rainbow-9-w",
-    "title": "12-Pk 3-Oz Nerds Gummy Clusters Candy (Rainbow) $9 w/ S&S",
-    "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 9,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20556810-s-s-ac-9-00-nerds-gummy-clusters-rainbow-candy-3-oz-12-pack?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Amazon.com [amazon.com] has *NERDS Gummy Clusters Rainbow Candy, Crunchy & Gummy, 3 oz, 12 Pk* on sale for *$9.00* with Subscribe & Save (first Subscribe & Save order only) and by clipping the 20%...",
-    "editorialNote": "Amazon.com [amazon.com] has *NERDS Gummy Clusters Rainbow Candy, Crunchy & Gummy, 3 oz, 12 Pk* on sale for *$9.00* with Subscribe & Save (first Subscribe & Save order only) and by clipping the 20%...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "walmart-45-lb-intrtlockinging-tiles-2-olympic-bumper-wei",
-    "title": "45-Lb INTRTLOCKINGING TILES 2\" Olympic Bumper Weight Plates (Pair) $61.60 + Free S&H",
-    "store": "Walmart",
-    "network": "Daily Deal Feed",
-    "category": "Home & Kitchen",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 61.6,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20562354-intrtlockinging-tiles-2x45lb-olympic-bumper-plate-pair-2-inch-rubber-weight-plates-for-olympic-barbell-low-bounce-weightlifting-plates-for-home-gym-black-62-fs-walmart?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "INTRTLOCKINGING TILES 45 LB (90lb total) Olympic Bumper Plate Pair, 2-Inch Rubber Weight Plates for Olympic Barbell, Low Bounce Weightlifting Plates for Home Gym, Black $62 FS @ Walmart Also has...",
-    "editorialNote": "INTRTLOCKINGING TILES 45 LB (90lb total) Olympic Bumper Plate Pair, 2-Inch Rubber Weight Plates for Olympic Barbell, Low Bounce Weightlifting Plates for Home Gym, Black $62 FS @ Walmart Also has...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-american-pie-4-movie-collection-unrated-blu-ray-1",
-    "title": "American Pie 4-Movie Collection (Unrated, Blu-ray) $11",
-    "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 11,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20561097-american-pie-4-movie-collection-unrated-blu-ray-11?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "https://www.amazon.com/dp/B01BDCTH9S",
-    "editorialNote": "https://www.amazon.com/dp/B01BDCTH9S",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "slickdeals-craftsman-essential-33-66-w-x-28-9-h-metal-sa",
-    "title": "CRAFTSMAN Essential 33.66\" W x 28.9\" H Metal Saw Horse (1000-Lbs Capacity/Pair) $17 + Free S&H",
+    "id": "slickdeals-select-craftsman-items-2-pk-tape-measure-or-p",
+    "title": "Select Craftsman Items (2-Pk Tape Measure or Pliers, 8-Pc Screwdriver Set) 4 for $51 + Free S&H",
     "store": "Slickdeals",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -199,7 +199,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 17,
+    "priceNow": 51,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -207,18 +207,78 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20554707-craftsman-essential-33-66-in-w-x-28-9-in-h-metal-saw-horse-1000-lb-capacity-rubber-cmst11154-16-98?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Available for pickup and free shipping Overview The Metal Sawhorse has a robust, stable structure that can hold up to 1,000 lbs. when used as a pair. Upper metal bar allows direct clamping for...",
-    "editorialNote": "Available for pickup and free shipping Overview The Metal Sawhorse has a robust, stable structure that can hold up to 1,000 lbs. when used as a pair. Upper metal bar allows direct clamping for...",
+    "affiliateUrl": "https://slickdeals.net/f/20564112-lowes-bmsm-craftsman-25-ft-compact-easy-grip-red-tape-measure-2-pack-12-74?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "from lowes. double stack with BMSM (buy 3 with 4th free), bring it down to 12.74 for two pack. good price. https://www.lowes.com/pd/CRAFTSMA...5015427875 Other things you can add: screwdriver...",
+    "editorialNote": "from lowes. double stack with BMSM (buy 3 with 4th free), bring it down to 12.74 for two pack. good price. https://www.lowes.com/pd/CRAFTSMA...5015427875 Other things you can add: screwdriver...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "walmart-171-pc-lego-botanicals-cosmos-flower-toy-buildin",
-    "title": "171-Pc LEGO Botanicals Cosmos Flower Toy Building Set + $4.50 Walmart Cash $7.80 + Free Pickup",
-    "store": "Walmart",
+    "id": "slickdeals-orient-contemporary-stretto-38mm-sapphire-cry",
+    "title": "Orient Contemporary Stretto 38mm Sapphire Crystal Automatic Watch (3 Colors) from $238 + Free S&H",
+    "store": "Slickdeals",
+    "network": "Daily Deal Feed",
+    "category": "Software & SaaS",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 238,
+    "priceOld": 0,
+    "discountPct": 15,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20564844-orient-contemporary-stretto-38mm-sapphire-crystal-automatic-watch-3-colors-from-238-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Ashford has *Orient Contemporary Stretto 38mm Sapphire Crystal Sunburst Dial Automatic Watch* (3 styles) on sale from $279.99 - 15% off when you apply coupon code HOLIDAY15 in cart = *$238*....",
+    "editorialNote": "Ashford has *Orient Contemporary Stretto 38mm Sapphire Crystal Sunburst Dial Automatic Watch* (3 styles) on sale from $279.99 - 15% off when you apply coupon code HOLIDAY15 in cart = *$238*....",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "dealnews-kate-spade-outlet-handbags-accessories-clearanc",
+    "title": "Kate Spade Outlet Handbags & Accessories Clearance Sale: 25% + free shipping w/ $50",
+    "store": "Dealnews",
+    "network": "Daily Deal Feed",
+    "category": "Fashion & Beauty",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "https://d.dlnws.com/64599/1797882323-product-trimmed.jpg?h=113&amp;w=250",
+    "priceNow": 50,
+    "priceOld": 0,
+    "discountPct": 25,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://www.dealnews.com/Kate-Spade-Outlet-Handbags-Accessories-Clearance-Sale-25-free-shipping-w-50/22526679.html?iref=rss",
+    "summary": "Kate Spade Outlet has over clearance items across handbags, accessories, and clothing. Buying two or more styles takes an extra 25% off. We've pictured the Lenox Mini Crossbody Bag for $65. Orders over $50 ship free via ",
+    "editorialNote": "Kate Spade Outlet has over clearance items across handbags, accessories, and clothing. Buying two or more styles takes an extra 25% off. We've pictured the Lenox Mini Crossbody Bag for $65. Orders over $50 ship free via ground to the U.S. Order by 12/22 at 12pm EST Next-Day Shipping for arrival by Christmas. Shop Now at Kate Spade Outlet Features 939 clearance products across handbags, clothing, & accessories Lenox M",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "dealnews-12v-2-000w-vertical-axis-wind-turbine-generator",
+    "title": "12V 2,000W Vertical Axis Wind Turbine Generator for $199 + free shipping",
+    "store": "Dealnews",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
     "regions": [
@@ -228,8 +288,8 @@ window.DEALSNEST_DEALS = [
       "holiday"
     ],
     "currency": "$",
-    "image": "",
-    "priceNow": 4.5,
+    "image": "https://d.dlnws.com/64599/1797881741-product-trimmed.png?h=250&amp;w=160",
+    "priceNow": 199,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -237,71 +297,9 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20563194-4-50-wm-cash-lego-botanicals-cosmos-flowers-171-pcs-11514-7-82?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Walmart has *171-Pc LEGO Botanicals Cosmos Flower Toy Building Set* (15514) *+ $4.50 Walmart Cash* ('clip' Walmart cash on product page) for *$7.82*. Select free store pickup where stock permits....",
-    "editorialNote": "Walmart has *171-Pc LEGO Botanicals Cosmos Flower Toy Building Set* (15514) *+ $4.50 Walmart Cash* ('clip' Walmart cash on product page) for *$7.82*. Select free store pickup where stock permits....",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-woot-christmas-clearance-corner-sale-up-to-70-off",
-    "title": "Woot Christmas Clearance Corner Sale: Up to 70% off + free shipping w/ Prime",
-    "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Home & Kitchen",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday",
-      "summer"
-    ],
-    "currency": "$",
-    "image": "https://d.dlnws.com/64599/1797781966-product-trimmed.jpg?h=188&amp;w=250",
-    "priceNow": 0,
-    "priceOld": 0,
-    "discountPct": 70,
-    "badge": "70% Off",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/Woot-Christmas-Clearance-Corner-Sale-Up-to-70-off-free-shipping-w-Prime/22522716.html?iref=rss",
-    "summary": "Woot is clearing out Christmas deals across home, electronics, tools, sports, and computers. Prime members get free shipping. The sale runs through January 1. Shop Now at Woot! An Amazon Company",
-    "editorialNote": "Woot is clearing out Christmas deals across home, electronics, tools, sports, and computers. Prime members get free shipping. The sale runs through January 1. Shop Now at Woot! An Amazon Company",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-woot-liquidation-clearance-sale-up-to-80-off-free",
-    "title": "Woot Liquidation Clearance Sale: Up to 80% off + free shipping w/ Prime",
-    "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Home & Kitchen",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday",
-      "summer"
-    ],
-    "currency": "$",
-    "image": "https://d.dlnws.com/64599/1796818971-product-trimmed.jpg?h=188&amp;w=250",
-    "priceNow": 0,
-    "priceOld": 0,
-    "discountPct": 80,
-    "badge": "80% Off",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/Woot-Liquidation-Clearance-Sale-Up-to-80-off-free-shipping-w-Prime/22481408.html?iref=rss",
-    "summary": "Woot is clearing out stock across home, electronics, computers, tools & garden, and sports, plus a batch of liquidation tees. Prime members get free shipping. Deals run through December 22. Shop Now at Woot! An Amazon Co",
-    "editorialNote": "Woot is clearing out stock across home, electronics, computers, tools & garden, and sports, plus a batch of liquidation tees. Prime members get free shipping. Deals run through December 22. Shop Now at Woot! An Amazon Company",
+    "affiliateUrl": "https://www.dealnews.com/12-V-2-000-W-Vertical-Axis-Wind-Turbine-Generator-for-199-free-shipping/22526678.html?iref=rss",
+    "summary": "With promo code \"28DEALUS\", this 2000W vertical axis wind turbine comes to $199 at AliExpress. That's down from the $519 regular price. It is CE certified, and sold as the turbine only. Shipping is free.&nbsp; Buy Now at",
+    "editorialNote": "With promo code \"28DEALUS\", this 2000W vertical axis wind turbine comes to $199 at AliExpress. That's down from the $519 regular price. It is CE certified, and sold as the turbine only. Shipping is free.&nbsp; Buy Now at AliExpress Features Rated at 2000W Available in 12V, 24V, and 48V versions Vertical axis design built to start in low wind speeds CE certified Sold as the turbine only, assembly required Free returns",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
