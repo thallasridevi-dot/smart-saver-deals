@@ -1,72 +1,12 @@
 /**
- * DealsNest Curated Deals Catalog (Auto-synced 2026-12-21)
+ * DealsNest Curated Deals Catalog (Auto-synced 2026-12-22)
  * ---------------------------------------------------------------------------
  * Managed via scripts/update-deals.mjs and .github/workflows/update-deals.yml
  */
 window.DEALSNEST_DEALS = [
   {
-    "id": "best-buy-open-box-8-legion-go-s-handheld-gaming-system-z",
-    "title": "Open Box: 8\" Legion Go S Handheld Gaming System: Z1 Extreme, 32GB RAM, 1TB SSD from $697 (Select Stores) + Free Pickup",
-    "store": "Best Buy",
-    "network": "Daily Deal Feed",
-    "category": "Gaming",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 697,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20567400-open-box-legion-go-s-8-120hz-gaming-handheld-amd-ryzen-z1-extreme-steamos-32gb-with-1tb-ssd-from-696-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Best Buy has *Legion Go S 8\" 120Hz Gaming Handheld - AMD Ryzen Z1 Extreme - SteamOS - 32GB with 1TB SSD* on sale new for $849.99 *Open Box* versions are available *starting at $696.99* w/store...",
-    "editorialNote": "Best Buy has *Legion Go S 8\" 120Hz Gaming Handheld - AMD Ryzen Z1 Extreme - SteamOS - 32GB with 1TB SSD* on sale new for $849.99 *Open Box* versions are available *starting at $696.99* w/store...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "slickdeals-60-pc-lego-storage-brick-square-w-santa-recru",
-    "title": "60-Pc LEGO Storage Brick Square w/ Santa Recruitment Bag Building Set (Red) $7.80 + Free Pickup",
-    "store": "Slickdeals",
-    "network": "Daily Deal Feed",
-    "category": "Fashion & Beauty",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 7.8,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20562741-lego-storage-brick-square-with-santa-recruitment-bag-red-7-79?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "seems to be a bundle LEGO Storage Brick Square with Santa Recruitment Bag Red Stackable LEGO Storage Brick. Strong, safe and durable translucent plastic ...",
-    "editorialNote": "seems to be a bundle LEGO Storage Brick Square with Santa Recruitment Bag Red Stackable LEGO Storage Brick. Strong, safe and durable translucent plastic ...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "slickdeals-tissot-40mm-carson-automatic-powermatic-80-si",
-    "title": "TISSOT 40mm Carson Automatic Powermatic 80 (Silver Dial) $294 & More + Free S&H",
+    "id": "slickdeals-24-tubes-dazzle-bright-864-led-christmas-mete",
+    "title": "24-Tubes Dazzle Bright 864 LED Christmas Meteor Shower Outdoor Lights $12",
     "store": "Slickdeals",
     "network": "Daily Deal Feed",
     "category": "Software & SaaS",
@@ -78,7 +18,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 294,
+    "priceNow": 12,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -86,18 +26,18 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20564610-tissot-carson-automatic-powermatic-80-silver-dial-men-s-watch-item-no-t122-407-11-031-00-294?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Jomashop has select *TISSOT 40mm Carson Automatic Powermatic 80 Watches* for the prices listed after applying the respective coupon code. *Shipping is free*. Thanks to Community Member *cvp33* for...",
-    "editorialNote": "Jomashop has select *TISSOT 40mm Carson Automatic Powermatic 80 Watches* for the prices listed after applying the respective coupon code. *Shipping is free*. Thanks to Community Member *cvp33* for...",
+    "affiliateUrl": "https://slickdeals.net/f/20535960-dazzle-bright-864-led-christmas-meteor-shower-lights-outdoor-24-tubes-11-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "eCoupon at checkout: AQ9PIN92 Cheaper than the previous thumbed up deal. ​Note: Promo codes are typically for one-time use and don't always apply seamlessly. If you run into this issue, refresh...",
+    "editorialNote": "eCoupon at checkout: AQ9PIN92 Cheaper than the previous thumbed up deal. ​Note: Promo codes are typically for one-time use and don't always apply seamlessly. If you run into this issue, refresh...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "slickdeals-new-balance-x-47-brand-core-clean-up-cap-2-co",
-    "title": "New Balance x 47 Brand Core Clean Up Cap (2 Colors) $10 + Free S&H",
-    "store": "Slickdeals",
+    "id": "amazon-minthouz-3-in-1-usb-c-to-dual-hdmi-multiport-adap",
+    "title": "Minthouz 3-in-1 USB-C to Dual HDMI Multiport Adapter w/ 100W PD Charging $10.80",
+    "store": "Amazon",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
     "regions": [
@@ -108,56 +48,26 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 10,
+    "priceNow": 10.8,
     "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
+    "discountPct": 40,
+    "badge": "40% Off",
     "isSpotlight": false,
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20568111-new-balance-x-47-brand-core-clean-up-adult-unisex-cap-white-black-9-98-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Champs Sports has *New Balance x 47 Brand Core Clean Up Cap* (2 Colors) on sale for *$9.98*. *Shipping is free* for FLX Rewards Members (free to join).",
-    "editorialNote": "Champs Sports has *New Balance x 47 Brand Core Clean Up Cap* (2 Colors) on sale for *$9.98*. *Shipping is free* for FLX Rewards Members (free to join).",
+    "affiliateUrl": "https://slickdeals.net/f/20536788-minthouz-3-in-1-usb-c-to-dual-hdmi-multiport-adapter-w-100w-pd-charging-4k-60hz-10-79-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Minthouz Direct via Amazon [amazon.com] has *Minthouz 3-in-1 USB-C to Dual HDMI Multiport Adapter w/ 100W PD Charging (4K@60Hz)* on sale for $26.99 - 40% off when you 'clip' the coupon on product...",
+    "editorialNote": "Minthouz Direct via Amazon [amazon.com] has *Minthouz 3-in-1 USB-C to Dual HDMI Multiport Adapter w/ 100W PD Charging (4K@60Hz)* on sale for $26.99 - 40% off when you 'clip' the coupon on product...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "lowe-s-24v-max-kobalt-1-2-brushless-high-torque-impact-w",
-    "title": "24V Max Kobalt 1/2\" Brushless High-Torque Impact Wrench w/ 4Ah Battery & Charger $149 + Free S&H",
-    "store": "Lowe's",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 149,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20546310-24v-kobalt-max-1-2-brushless-cordless-high-torque-impact-wrench-kit-w-4-0ah-battery-charger-149-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Lowe's [lowes.com] has *24V Kobalt Max 1/2\" Brushless Cordless High-Torque Impact Wrench Kit w/ 4.0Ah Battery & Charger* on sale for *$149*. *Shipping if free* Product Description from...",
-    "editorialNote": "Lowe's [lowes.com] has *24V Kobalt Max 1/2\" Brushless Cordless High-Torque Impact Wrench Kit w/ 4.0Ah Battery & Charger* on sale for *$149*. *Shipping if free* Product Description from...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "slickdeals-uniqlo-winter-essentials-sale-unisex-hybrid-d",
-    "title": "Uniqlo Winter Essentials Sale: Unisex Hybrid Down Parka, Men's Seamless Down Parka $130 & More + Free S&H",
-    "store": "Slickdeals",
+    "id": "amazon-national-geographic-light-up-dinosaur-terrarium-k",
+    "title": "National Geographic Light-Up Dinosaur Terrarium Kit w/ Real Plants & Gemstones $21",
+    "store": "Amazon",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
     "regions": [
@@ -165,11 +75,11 @@ window.DEALSNEST_DEALS = [
     ],
     "seasons": [
       "holiday",
-      "winter"
+      "summer"
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 130,
+    "priceNow": 21,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -177,18 +87,18 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20557272-uniqlo-winter-essentials-sale?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Men's Seamless Down Parka $50 Off $129.90 https://www.uniqlo.com/us/en/prod...m=20261218 Women's Seamless Down Parka | Pattern $129.90 https://www.uniqlo.com/us/en/prod...m=20261218",
-    "editorialNote": "Men's Seamless Down Parka $50 Off $129.90 https://www.uniqlo.com/us/en/prod...m=20261218 Women's Seamless Down Parka | Pattern $129.90 https://www.uniqlo.com/us/en/prod...m=20261218",
+    "affiliateUrl": "https://slickdeals.net/f/20541279-national-geographic-light-up-dinosaur-terrarium-kit-w-real-plants-gemstones-21?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Amazon [amazon.com] has *National Geographic Light-Up Dinosaur Terrarium Kit *for *$20.99*. *Shipping is free* with Prime or on $35+",
+    "editorialNote": "Amazon [amazon.com] has *National Geographic Light-Up Dinosaur Terrarium Kit *for *$20.99*. *Shipping is free* with Prime or on $35+",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "slickdeals-select-craftsman-items-2-pk-tape-measure-or-p",
-    "title": "Select Craftsman Items (2-Pk Tape Measure or Pliers, 8-Pc Screwdriver Set) 4 for $51 + Free S&H",
-    "store": "Slickdeals",
+    "id": "amazon-minthouz-men-s-women-s-rechargeable-heated-gloves",
+    "title": "Minthouz Men's & Women's Rechargeable Heated Gloves w/ Dual Batteries (Black) $27 + Free S&H",
+    "store": "Amazon",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
     "regions": [
@@ -199,25 +109,25 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 51,
+    "priceNow": 27,
     "priceOld": 0,
-    "discountPct": 0,
+    "discountPct": 25,
     "badge": "Daily Drop",
     "isSpotlight": false,
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20564112-lowes-bmsm-craftsman-25-ft-compact-easy-grip-red-tape-measure-2-pack-12-74?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "from lowes. double stack with BMSM (buy 3 with 4th free), bring it down to 12.74 for two pack. good price. https://www.lowes.com/pd/CRAFTSMA...5015427875 Other things you can add: screwdriver...",
-    "editorialNote": "from lowes. double stack with BMSM (buy 3 with 4th free), bring it down to 12.74 for two pack. good price. https://www.lowes.com/pd/CRAFTSMA...5015427875 Other things you can add: screwdriver...",
+    "affiliateUrl": "https://slickdeals.net/f/20536833-minthouz-men-s-women-s-rechargeable-heated-gloves-w-dual-batteries-black-2-sizes-26-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Minthouz Direct via Amazon [amazon.com] has *Minthouz Men's & Women's Rechargeable Heated Gloves w/ Dual Batteries (Black, 2 Sizes)* on sale for $59.99 - 25% off when you 'clip' the coupon on product...",
+    "editorialNote": "Minthouz Direct via Amazon [amazon.com] has *Minthouz Men's & Women's Rechargeable Heated Gloves w/ Dual Batteries (Black, 2 Sizes)* on sale for $59.99 - 25% off when you 'clip' the coupon on product...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "slickdeals-orient-contemporary-stretto-38mm-sapphire-cry",
-    "title": "Orient Contemporary Stretto 38mm Sapphire Crystal Automatic Watch (3 Colors) from $238 + Free S&H",
+    "id": "slickdeals-eco-worthy-2048wh-2400w-lifepo4-power-station",
+    "title": "ECO-WORTHY 2048Wh 2400W LiFePO4 Power Station w/ 195W Solar Panel $615.60 + Free S&H",
     "store": "Slickdeals",
     "network": "Daily Deal Feed",
     "category": "Software & SaaS",
@@ -229,28 +139,28 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 238,
+    "priceNow": 615.6,
     "priceOld": 0,
-    "discountPct": 15,
+    "discountPct": 0,
     "badge": "Daily Drop",
     "isSpotlight": false,
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20564844-orient-contemporary-stretto-38mm-sapphire-crystal-automatic-watch-3-colors-from-238-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Ashford has *Orient Contemporary Stretto 38mm Sapphire Crystal Sunburst Dial Automatic Watch* (3 styles) on sale from $279.99 - 15% off when you apply coupon code HOLIDAY15 in cart = *$238*....",
-    "editorialNote": "Ashford has *Orient Contemporary Stretto 38mm Sapphire Crystal Sunburst Dial Automatic Watch* (3 styles) on sale from $279.99 - 15% off when you apply coupon code HOLIDAY15 in cart = *$238*....",
+    "affiliateUrl": "https://slickdeals.net/f/20572989-eco-worthy-2400w-2048wh-lifepo4-power-station-w-195w-solar-panel-615-6-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "*ECO-WORTHY (Brand+) Store via* [aliexpress.com] has the* ECO-WORTHY PS 2400W Portable Power Station and 195W Solar Panel Bundle* on sale for *$615.60* when you* apply code **JJY58S** for $58 off* at...",
+    "editorialNote": "*ECO-WORTHY (Brand+) Store via* [aliexpress.com] has the* ECO-WORTHY PS 2400W Portable Power Station and 195W Solar Panel Bundle* on sale for *$615.60* when you* apply code **JJY58S** for $58 off* at...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "dealnews-kate-spade-outlet-handbags-accessories-clearanc",
-    "title": "Kate Spade Outlet Handbags & Accessories Clearance Sale: 25% + free shipping w/ $50",
-    "store": "Dealnews",
+    "id": "amazon-longbay-men-s-memory-foam-slippers-w-fleece-linin",
+    "title": "LongBay Men's Memory Foam Slippers w/ Fleece Lining $11",
+    "store": "Amazon",
     "network": "Daily Deal Feed",
-    "category": "Fashion & Beauty",
+    "category": "Software & SaaS",
     "regions": [
       "US"
     ],
@@ -258,26 +168,88 @@ window.DEALSNEST_DEALS = [
       "holiday"
     ],
     "currency": "$",
-    "image": "https://d.dlnws.com/64599/1797882323-product-trimmed.jpg?h=113&amp;w=250",
-    "priceNow": 50,
+    "image": "",
+    "priceNow": 11,
     "priceOld": 0,
-    "discountPct": 25,
+    "discountPct": 0,
     "badge": "Daily Drop",
     "isSpotlight": false,
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/Kate-Spade-Outlet-Handbags-Accessories-Clearance-Sale-25-free-shipping-w-50/22526679.html?iref=rss",
-    "summary": "Kate Spade Outlet has over clearance items across handbags, accessories, and clothing. Buying two or more styles takes an extra 25% off. We've pictured the Lenox Mini Crossbody Bag for $65. Orders over $50 ship free via ",
-    "editorialNote": "Kate Spade Outlet has over clearance items across handbags, accessories, and clothing. Buying two or more styles takes an extra 25% off. We've pictured the Lenox Mini Crossbody Bag for $65. Orders over $50 ship free via ground to the U.S. Order by 12/22 at 12pm EST Next-Day Shipping for arrival by Christmas. Shop Now at Kate Spade Outlet Features 939 clearance products across handbags, clothing, & accessories Lenox M",
+    "affiliateUrl": "https://slickdeals.net/f/20560476-longbay-men-s-indoor-outdoor-memory-foam-slippers-w-fleece-lining-8-14-various-colors-10-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Homeier Store via Amazon [amazon.com] has *LongBay Men's Indoor/Outdoor Memory Foam Slippers w/ Fleece Lining (8–14, Various Colors)* on sale for *$10.99* when you apply promo code 9105NEW1 at...",
+    "editorialNote": "Homeier Store via Amazon [amazon.com] has *LongBay Men's Indoor/Outdoor Memory Foam Slippers w/ Fleece Lining (8–14, Various Colors)* on sale for *$10.99* when you apply promo code 9105NEW1 at...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "dealnews-12v-2-000w-vertical-axis-wind-turbine-generator",
-    "title": "12V 2,000W Vertical Axis Wind Turbine Generator for $199 + free shipping",
+    "id": "amazon-prime-members-dbsono-g901-hybrid-anc-over-ear-blu",
+    "title": "Prime Members: dbsono G901 Hybrid ANC Over-Ear Bluetooth Headphones (Black) $16 + Free S&H",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday",
+      "summer"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 16,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20536464-prime-dbsono-g901-hybrid-anc-over-ear-headphones-w-90h-playtime-bluetooth-5-4-various-15-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "DBsono Store via Amazon [amazon.com] has for *Prime Members*: *dbsono G901 Hybrid ANC Over-Ear Headphones w/ 90H Playtime & Bluetooth 5.4 (Various)* on sale for *$15.99*. *Shipping is free*.",
+    "editorialNote": "DBsono Store via Amazon [amazon.com] has for *Prime Members*: *dbsono G901 Hybrid ANC Over-Ear Headphones w/ 90H Playtime & Bluetooth 5.4 (Various)* on sale for *$15.99*. *Shipping is free*.",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-converse-chuck-taylor-all-star-high-top-sneakers-",
+    "title": "Converse Chuck Taylor All Star High Top Sneakers (Pink) $20 + Free S&H w/ Amazon Prime",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Fashion & Beauty",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday",
+      "summer"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 20,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20570829-converse-chuck-taylor-all-star-high-top-sneakers-pink-19-99-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Woot! [woot.com] has *Converse Chuck Taylor All Star High Top Sneakers (Pink) *on sale for *$19.99*. Shipping is free w/ Prime (must be signed in) or is otherwise a flat $6 fee per order.",
+    "editorialNote": "Woot! [woot.com] has *Converse Chuck Taylor All Star High Top Sneakers (Pink) *on sale for *$19.99*. Shipping is free w/ Prime (must be signed in) or is otherwise a flat $6 fee per order.",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "dealnews-hoto-magdock-cordless-spin-scrubber-for-24-free",
+    "title": "Hoto Magdock Cordless Spin Scrubber for $24 + free shipping",
     "store": "Dealnews",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -288,8 +260,8 @@ window.DEALSNEST_DEALS = [
       "holiday"
     ],
     "currency": "$",
-    "image": "https://d.dlnws.com/64599/1797881741-product-trimmed.png?h=250&amp;w=160",
-    "priceNow": 199,
+    "image": "https://d.dlnws.com/64599/1797958777-4201036249-847-1.jpeg?h=250&amp;w=250",
+    "priceNow": 24,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -297,9 +269,39 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/12-V-2-000-W-Vertical-Axis-Wind-Turbine-Generator-for-199-free-shipping/22526678.html?iref=rss",
-    "summary": "With promo code \"28DEALUS\", this 2000W vertical axis wind turbine comes to $199 at AliExpress. That's down from the $519 regular price. It is CE certified, and sold as the turbine only. Shipping is free.&nbsp; Buy Now at",
-    "editorialNote": "With promo code \"28DEALUS\", this 2000W vertical axis wind turbine comes to $199 at AliExpress. That's down from the $519 regular price. It is CE certified, and sold as the turbine only. Shipping is free.&nbsp; Buy Now at AliExpress Features Rated at 2000W Available in 12V, 24V, and 48V versions Vertical axis design built to start in low wind speeds CE certified Sold as the turbine only, assembly required Free returns",
+    "affiliateUrl": "https://www.dealnews.com/products/Hoto/Hoto-Magdock-Cordless-Spin-Scrubber/575326.html?iref=rss",
+    "summary": "Costco offers the Hoto Magdock Cordless Spin Scrubber for $23.99 for a $6 savings.&nbsp; Shipping is free.&nbsp; Deal ends December 28th. Buy Now at Costco",
+    "editorialNote": "Costco offers the Hoto Magdock Cordless Spin Scrubber for $23.99 for a $6 savings.&nbsp; Shipping is free.&nbsp; Deal ends December 28th. Buy Now at Costco",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-lego-pok-mon-pikachu-pok-ball-building-kit-for-16",
+    "title": "LEGO Pokémon Pikachu & Poké Ball Building Kit for $160 + free shipping",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Software & SaaS",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "https://d.dlnws.com/64599/1797958787-81ti4djpbol.jpg?h=250&amp;w=250",
+    "priceNow": 160,
+    "priceOld": 0,
+    "discountPct": 20,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://www.dealnews.com/products/LEGO/LEGO-Pok-mon-Pikachu-Pok-Ball-Building-Kit/575327.html?iref=rss",
+    "summary": "At Amazon, this LEGO Pokémon Pikachu & Poké Ball set is 20% off. The $160 price is also its all-time low on Amazon, according to Keepa price history. The 2,050-piece set builds a posable Pikachu that stands over 13.5\" ta",
+    "editorialNote": "At Amazon, this LEGO Pokémon Pikachu & Poké Ball set is 20% off. The $160 price is also its all-time low on Amazon, according to Keepa price history. The 2,050-piece set builds a posable Pikachu that stands over 13.5\" tall, along with a Poké Ball and display base. Shipping is free. Buy Now at Amazon Features 2,050-piece building set for ages 18 & up Pikachu figure with posable ears & limbs Poké Ball replica that can ",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
