@@ -1,12 +1,12 @@
 /**
- * DealsNest Curated Deals Catalog (Auto-synced 2026-12-22)
+ * DealsNest Curated Deals Catalog (Auto-synced 2026-12-23)
  * ---------------------------------------------------------------------------
  * Managed via scripts/update-deals.mjs and .github/workflows/update-deals.yml
  */
 window.DEALSNEST_DEALS = [
   {
-    "id": "slickdeals-24-tubes-dazzle-bright-864-led-christmas-mete",
-    "title": "24-Tubes Dazzle Bright 864 LED Christmas Meteor Shower Outdoor Lights $12",
+    "id": "slickdeals-41mm-bulova-marine-star-automatic-blue-dial-m",
+    "title": "41mm Bulova Marine Star Automatic Blue Dial Men's Watch $305 + Free S&H",
     "store": "Slickdeals",
     "network": "Daily Deal Feed",
     "category": "Software & SaaS",
@@ -18,7 +18,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 12,
+    "priceNow": 305,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -26,18 +26,18 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20535960-dazzle-bright-864-led-christmas-meteor-shower-lights-outdoor-24-tubes-11-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "eCoupon at checkout: AQ9PIN92 Cheaper than the previous thumbed up deal. ​Note: Promo codes are typically for one-time use and don't always apply seamlessly. If you run into this issue, refresh...",
-    "editorialNote": "eCoupon at checkout: AQ9PIN92 Cheaper than the previous thumbed up deal. ​Note: Promo codes are typically for one-time use and don't always apply seamlessly. If you run into this issue, refresh...",
+    "affiliateUrl": "https://slickdeals.net/f/20564703-bulova-marine-star-automatic-sapphire-crystal-blue-dial-men-s-watch-item-no-98b466-305?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Jomashop has *41mm* *Bulova Marine Star Automatic Blue Dial Men's Watch* for $325 - $20 when you apply promo code HOLIDAY20 = *$305*. *Shipping is free*. Thanks Community Member *cvp33* for...",
+    "editorialNote": "Jomashop has *41mm* *Bulova Marine Star Automatic Blue Dial Men's Watch* for $325 - $20 when you apply promo code HOLIDAY20 = *$305*. *Shipping is free*. Thanks Community Member *cvp33* for...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-minthouz-3-in-1-usb-c-to-dual-hdmi-multiport-adap",
-    "title": "Minthouz 3-in-1 USB-C to Dual HDMI Multiport Adapter w/ 100W PD Charging $10.80",
-    "store": "Amazon",
+    "id": "slickdeals-walgreens-36-7-oz-gain-rinse-laundry-odor-rem",
+    "title": "Walgreens: 36.7-oz Gain Rinse Laundry Odor Remover (Original Scent) $4 + Free Pickup on $10+",
+    "store": "Slickdeals",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
     "regions": [
@@ -48,25 +48,25 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 10.8,
+    "priceNow": 4,
     "priceOld": 0,
-    "discountPct": 40,
-    "badge": "40% Off",
+    "discountPct": 0,
+    "badge": "Daily Drop",
     "isSpotlight": false,
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20536788-minthouz-3-in-1-usb-c-to-dual-hdmi-multiport-adapter-w-100w-pd-charging-4k-60hz-10-79-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Minthouz Direct via Amazon [amazon.com] has *Minthouz 3-in-1 USB-C to Dual HDMI Multiport Adapter w/ 100W PD Charging (4K@60Hz)* on sale for $26.99 - 40% off when you 'clip' the coupon on product...",
-    "editorialNote": "Minthouz Direct via Amazon [amazon.com] has *Minthouz 3-in-1 USB-C to Dual HDMI Multiport Adapter w/ 100W PD Charging (4K@60Hz)* on sale for $26.99 - 40% off when you 'clip' the coupon on product...",
+    "affiliateUrl": "https://slickdeals.net/f/20565189-gain-rinse-laundry-odor-remover-original-36-7-fl-oz-3-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Walgreens has Gain Rinse Laundry Odor Remover Original, 36.7 fl oz, on sale for $3.99 when you follow the instruction below:[list=1][*]Add the Gain Rinse Laundry Odor Remover Original, 36.7 fl oz...",
+    "editorialNote": "Walgreens has Gain Rinse Laundry Odor Remover Original, 36.7 fl oz, on sale for $3.99 when you follow the instruction below:[list=1][*]Add the Gain Rinse Laundry Odor Remover Original, 36.7 fl oz...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-national-geographic-light-up-dinosaur-terrarium-k",
-    "title": "National Geographic Light-Up Dinosaur Terrarium Kit w/ Real Plants & Gemstones $21",
+    "id": "amazon-anker-100w-3-port-gan-usb-c-charger-w-smart-displ",
+    "title": "Anker 100W 3-Port GaN USB-C Charger w/ Smart Display (2 Colors) $46 + Free S&H",
     "store": "Amazon",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -79,7 +79,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 21,
+    "priceNow": 46,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -87,107 +87,17 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20541279-national-geographic-light-up-dinosaur-terrarium-kit-w-real-plants-gemstones-21?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Amazon [amazon.com] has *National Geographic Light-Up Dinosaur Terrarium Kit *for *$20.99*. *Shipping is free* with Prime or on $35+",
-    "editorialNote": "Amazon [amazon.com] has *National Geographic Light-Up Dinosaur Terrarium Kit *for *$20.99*. *Shipping is free* with Prime or on $35+",
+    "affiliateUrl": "https://slickdeals.net/f/20566488-anker-100w-3-port-gan-usb-c-charger-various-colors-45-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "AnkerDirect via Amazon [amazon.com] has *Anker 100W 3-Port GaN USB-C Charger (Silver)* for *$45.99*. *Shipping is free* w/ Prime or on $35+ orders. That's about the same price as a recent...",
+    "editorialNote": "AnkerDirect via Amazon [amazon.com] has *Anker 100W 3-Port GaN USB-C Charger (Silver)* for *$45.99*. *Shipping is free* w/ Prime or on $35+ orders. That's about the same price as a recent...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-minthouz-men-s-women-s-rechargeable-heated-gloves",
-    "title": "Minthouz Men's & Women's Rechargeable Heated Gloves w/ Dual Batteries (Black) $27 + Free S&H",
-    "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 27,
-    "priceOld": 0,
-    "discountPct": 25,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20536833-minthouz-men-s-women-s-rechargeable-heated-gloves-w-dual-batteries-black-2-sizes-26-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Minthouz Direct via Amazon [amazon.com] has *Minthouz Men's & Women's Rechargeable Heated Gloves w/ Dual Batteries (Black, 2 Sizes)* on sale for $59.99 - 25% off when you 'clip' the coupon on product...",
-    "editorialNote": "Minthouz Direct via Amazon [amazon.com] has *Minthouz Men's & Women's Rechargeable Heated Gloves w/ Dual Batteries (Black, 2 Sizes)* on sale for $59.99 - 25% off when you 'clip' the coupon on product...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "slickdeals-eco-worthy-2048wh-2400w-lifepo4-power-station",
-    "title": "ECO-WORTHY 2048Wh 2400W LiFePO4 Power Station w/ 195W Solar Panel $615.60 + Free S&H",
-    "store": "Slickdeals",
-    "network": "Daily Deal Feed",
-    "category": "Software & SaaS",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 615.6,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20572989-eco-worthy-2400w-2048wh-lifepo4-power-station-w-195w-solar-panel-615-6-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "*ECO-WORTHY (Brand+) Store via* [aliexpress.com] has the* ECO-WORTHY PS 2400W Portable Power Station and 195W Solar Panel Bundle* on sale for *$615.60* when you* apply code **JJY58S** for $58 off* at...",
-    "editorialNote": "*ECO-WORTHY (Brand+) Store via* [aliexpress.com] has the* ECO-WORTHY PS 2400W Portable Power Station and 195W Solar Panel Bundle* on sale for *$615.60* when you* apply code **JJY58S** for $58 off* at...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-longbay-men-s-memory-foam-slippers-w-fleece-linin",
-    "title": "LongBay Men's Memory Foam Slippers w/ Fleece Lining $11",
-    "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Software & SaaS",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 11,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20560476-longbay-men-s-indoor-outdoor-memory-foam-slippers-w-fleece-lining-8-14-various-colors-10-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Homeier Store via Amazon [amazon.com] has *LongBay Men's Indoor/Outdoor Memory Foam Slippers w/ Fleece Lining (8–14, Various Colors)* on sale for *$10.99* when you apply promo code 9105NEW1 at...",
-    "editorialNote": "Homeier Store via Amazon [amazon.com] has *LongBay Men's Indoor/Outdoor Memory Foam Slippers w/ Fleece Lining (8–14, Various Colors)* on sale for *$10.99* when you apply promo code 9105NEW1 at...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-prime-members-dbsono-g901-hybrid-anc-over-ear-blu",
-    "title": "Prime Members: dbsono G901 Hybrid ANC Over-Ear Bluetooth Headphones (Black) $16 + Free S&H",
+    "id": "amazon-15-oz-summer-s-eve-daily-refreshing-all-over-femi",
+    "title": "15-Oz Summer's Eve Daily Refreshing All Over Feminine Body Wash $1.75 w/ S&S",
     "store": "Amazon",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -200,7 +110,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 16,
+    "priceNow": 1.75,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -208,30 +118,59 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20536464-prime-dbsono-g901-hybrid-anc-over-ear-headphones-w-90h-playtime-bluetooth-5-4-various-15-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "DBsono Store via Amazon [amazon.com] has for *Prime Members*: *dbsono G901 Hybrid ANC Over-Ear Headphones w/ 90H Playtime & Bluetooth 5.4 (Various)* on sale for *$15.99*. *Shipping is free*.",
-    "editorialNote": "DBsono Store via Amazon [amazon.com] has for *Prime Members*: *dbsono G901 Hybrid ANC Over-Ear Headphones w/ 90H Playtime & Bluetooth 5.4 (Various)* on sale for *$15.99*. *Shipping is free*.",
+    "affiliateUrl": "https://slickdeals.net/f/20572791-sns-ac-1-74-or-1-24-15-oz-summer-s-eve-daily-refreshing-all-over-feminine-body-wash-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Amazon [amazon.com] has *15-Oz Summer's Eve Daily Refreshing All Over Feminine Body Wash* for $4.98 - $2.99 when you 'clip' the coupon on product page - 5% when you check out via Subscribe & Save =...",
+    "editorialNote": "Amazon [amazon.com] has *15-Oz Summer's Eve Daily Refreshing All Over Feminine Body Wash* for $4.98 - $2.99 when you 'clip' the coupon on product page - 5% when you check out via Subscribe & Save =...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-converse-chuck-taylor-all-star-high-top-sneakers-",
-    "title": "Converse Chuck Taylor All Star High Top Sneakers (Pink) $20 + Free S&H w/ Amazon Prime",
+    "id": "amazon-lexivon-2-in-1-laser-tape-measure-tape-16-laser-1",
+    "title": "LEXIVON 2-IN-1 Laser & Tape Measure (Tape 16', Laser 130') $29.90 + Free S&H",
     "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Software & SaaS",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 29.9,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20544612-lexivon-2-in-1-digital-laser-tape-measure-w-130ft-laser-distance-meter-16ft-autolock-tape-lx-201-29-89-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "LEXIVON via Amazon [amazon.com] has *LEXIVON 2-in-1 Digital Laser Tape Measure w/ 130ft Laser Distance Meter & 16ft AutoLock Tape (LX-201)* on sale for $39.86 - $9.97 off when you apply promo code...",
+    "editorialNote": "LEXIVON via Amazon [amazon.com] has *LEXIVON 2-in-1 Digital Laser Tape Measure w/ 130ft Laser Distance Meter & 16ft AutoLock Tape (LX-201)* on sale for $39.86 - $9.97 off when you apply promo code...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "slickdeals-40mm-citizen-men-s-super-titanium-zenshin-wat",
+    "title": "40mm Citizen Men's Super Titanium Zenshin Watch (Orange Dial) $269 + Free S&H",
+    "store": "Slickdeals",
     "network": "Daily Deal Feed",
     "category": "Fashion & Beauty",
     "regions": [
       "US"
     ],
     "seasons": [
-      "holiday",
-      "summer"
+      "holiday"
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 20,
+    "priceNow": 269,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -239,29 +178,30 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20570829-converse-chuck-taylor-all-star-high-top-sneakers-pink-19-99-free-shipping-w-prime-or-6-fee-per-order?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Woot! [woot.com] has *Converse Chuck Taylor All Star High Top Sneakers (Pink) *on sale for *$19.99*. Shipping is free w/ Prime (must be signed in) or is otherwise a flat $6 fee per order.",
-    "editorialNote": "Woot! [woot.com] has *Converse Chuck Taylor All Star High Top Sneakers (Pink) *on sale for *$19.99*. Shipping is free w/ Prime (must be signed in) or is otherwise a flat $6 fee per order.",
+    "affiliateUrl": "https://slickdeals.net/f/20564661-citizen-zenshin-super-titanium-eco-drive-sapphire-crystal-item-no-aw0130-85z-269?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "JomaShop has *40mm Citizen Men's Super Titanium Zenshin Watch* (Orange Dial, AW0130-85Z) for $289 - $20 w/ coupon code HOLIDAY20 = *$269*. *Shipping is free*. Thanks to Community Member *cvp33*...",
+    "editorialNote": "JomaShop has *40mm Citizen Men's Super Titanium Zenshin Watch* (Orange Dial, AW0130-85Z) for $289 - $20 w/ coupon code HOLIDAY20 = *$269*. *Shipping is free*. Thanks to Community Member *cvp33*...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "dealnews-hoto-magdock-cordless-spin-scrubber-for-24-free",
-    "title": "Hoto Magdock Cordless Spin Scrubber for $24 + free shipping",
-    "store": "Dealnews",
+    "id": "amazon-2-pk-irwin-quick-lift-construction-jacks-w-10-lif",
+    "title": "2-Pk IRWIN Quick-Lift Construction Jacks w/ 10\" Lift & 330-lb Capacity $127.55 + Free S&H",
+    "store": "Amazon",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
     "regions": [
       "US"
     ],
     "seasons": [
-      "holiday"
+      "holiday",
+      "summer"
     ],
     "currency": "$",
-    "image": "https://d.dlnws.com/64599/1797958777-4201036249-847-1.jpeg?h=250&amp;w=250",
-    "priceNow": 24,
+    "image": "",
+    "priceNow": 127.55,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -269,18 +209,80 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/products/Hoto/Hoto-Magdock-Cordless-Spin-Scrubber/575326.html?iref=rss",
-    "summary": "Costco offers the Hoto Magdock Cordless Spin Scrubber for $23.99 for a $6 savings.&nbsp; Shipping is free.&nbsp; Deal ends December 28th. Buy Now at Costco",
-    "editorialNote": "Costco offers the Hoto Magdock Cordless Spin Scrubber for $23.99 for a $6 savings.&nbsp; Shipping is free.&nbsp; Deal ends December 28th. Buy Now at Costco",
+    "affiliateUrl": "https://slickdeals.net/f/20567448-2-pack-irwin-quick-lift-construction-jacks-127-57?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Amazon [amazon.com] has *2-Pack IRWIN Quick-Lift Construction Jacks* for *$127.57*. *Shipping is free* w/ Prime or on $35+ orders. That's about the same price as the Frontpage deal on this item...",
+    "editorialNote": "Amazon [amazon.com] has *2-Pack IRWIN Quick-Lift Construction Jacks* for *$127.57*. *Shipping is free* w/ Prime or on $35+ orders. That's about the same price as the Frontpage deal on this item...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-lego-pok-mon-pikachu-pok-ball-building-kit-for-16",
-    "title": "LEGO Pokémon Pikachu & Poké Ball Building Kit for $160 + free shipping",
+    "id": "amazon-3-pk-75-ct-clorox-disinfecting-wipes-lemon-fresh-",
+    "title": "3-Pk 75-Ct Clorox Disinfecting Wipes (Lemon + Fresh) $10.45 w/ S&S",
     "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday",
+      "summer"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 10.45,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20566926-3-pack-75-count-clorox-disinfecting-wipes-fresh-scent-crisp-lemon-10-43-w-s-s-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Amazon [amazon.com] has *3-Pack 75-Count Clorox Disinfecting Wipes *(Fresh Scent & Crisp Lemon) for $10.98 - 5% when you check out via Subscribe & Save = *$10.43*. *Shipping is free* with Prime or on...",
+    "editorialNote": "Amazon [amazon.com] has *3-Pack 75-Count Clorox Disinfecting Wipes *(Fresh Scent & Crisp Lemon) for $10.98 - 5% when you check out via Subscribe & Save = *$10.43*. *Shipping is free* with Prime or on...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-samsung-galaxy-buds-4-pro-ai-true-wireless-blueto",
+    "title": "Samsung Galaxy Buds 4 Pro AI True Wireless Bluetooth Noise Cancelling Earbuds for $170 + free shipping w/ Prime",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday",
+      "summer"
+    ],
+    "currency": "$",
+    "image": "https://d.dlnws.com/64599/1798047658-51qehqsjzpl.jpg?h=250&amp;w=250",
+    "priceNow": 170,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://www.dealnews.com/products/Samsung/Samsung-Galaxy-Buds-4-Pro-AI-True-Wireless-Bluetooth-Noise-Cancelling-Earbuds/575666.html?iref=rss",
+    "summary": "At Amazon, these Samsung Galaxy Buds 4 Pro earbuds are $80 off the regular price. The $170 price matches the all-time low tracked for this listing. They have active noise cancellation, an IP57 water and dust resistance r",
+    "editorialNote": "At Amazon, these Samsung Galaxy Buds 4 Pro earbuds are $80 off the regular price. The $170 price matches the all-time low tracked for this listing. They have active noise cancellation, an IP57 water and dust resistance rating, and 7 hours of battery life per charge. Shipping is free. Buy Now at Amazon Features Adaptive active noise cancellation IP57 water and dust resistance rating 7 hours of battery life per charge ",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "dealnews-urban-outfitters-women-s-flash-sale-up-to-50-of",
+    "title": "Urban Outfitters Women's Flash Sale: Up to 50% off + free shipping w/ $60",
+    "store": "Dealnews",
     "network": "Daily Deal Feed",
     "category": "Software & SaaS",
     "regions": [
@@ -290,18 +292,18 @@ window.DEALSNEST_DEALS = [
       "holiday"
     ],
     "currency": "$",
-    "image": "https://d.dlnws.com/64599/1797958787-81ti4djpbol.jpg?h=250&amp;w=250",
-    "priceNow": 160,
+    "image": "https://d.dlnws.com/64599/1798047437-product-trimmed.png?h=250&amp;w=167",
+    "priceNow": 60,
     "priceOld": 0,
-    "discountPct": 20,
-    "badge": "Daily Drop",
+    "discountPct": 50,
+    "badge": "50% Off",
     "isSpotlight": false,
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/products/LEGO/LEGO-Pok-mon-Pikachu-Pok-Ball-Building-Kit/575327.html?iref=rss",
-    "summary": "At Amazon, this LEGO Pokémon Pikachu & Poké Ball set is 20% off. The $160 price is also its all-time low on Amazon, according to Keepa price history. The 2,050-piece set builds a posable Pikachu that stands over 13.5\" ta",
-    "editorialNote": "At Amazon, this LEGO Pokémon Pikachu & Poké Ball set is 20% off. The $160 price is also its all-time low on Amazon, according to Keepa price history. The 2,050-piece set builds a posable Pikachu that stands over 13.5\" tall, along with a Poké Ball and display base. Shipping is free. Buy Now at Amazon Features 2,050-piece building set for ages 18 & up Pikachu figure with posable ears & limbs Poké Ball replica that can ",
+    "affiliateUrl": "https://www.dealnews.com/Urban-Outfitters-Womens-Flash-Sale-Up-to-50-off-free-shipping-w-60/22533094.html?iref=rss",
+    "summary": "Urban Outfitters take up to half off women's dresses, tops, denim, boots, bags, and cold weather accessories, with brands like BDG, Kimchi Blue, and True Religion in the mix. BDG Kimmy Ultra Low-Rise Bootcut Pants are $3",
+    "editorialNote": "Urban Outfitters take up to half off women's dresses, tops, denim, boots, bags, and cold weather accessories, with brands like BDG, Kimchi Blue, and True Religion in the mix. BDG Kimmy Ultra Low-Rise Bootcut Pants are $35, down from $69. Smaller items start lower, such as the Classic Opaque Tights at $9. Shipping is free with $60. Pickup may also be available. Sale ends January 4 at 2:00 AM ET. Shop Now at Urban Outf",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
