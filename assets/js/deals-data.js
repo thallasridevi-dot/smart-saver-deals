@@ -1,42 +1,12 @@
 /**
- * DealsNest Curated Deals Catalog (Auto-synced 2026-12-23)
+ * DealsNest Curated Deals Catalog (Auto-synced 2026-12-24)
  * ---------------------------------------------------------------------------
  * Managed via scripts/update-deals.mjs and .github/workflows/update-deals.yml
  */
 window.DEALSNEST_DEALS = [
   {
-    "id": "slickdeals-41mm-bulova-marine-star-automatic-blue-dial-m",
-    "title": "41mm Bulova Marine Star Automatic Blue Dial Men's Watch $305 + Free S&H",
-    "store": "Slickdeals",
-    "network": "Daily Deal Feed",
-    "category": "Software & SaaS",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 305,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20564703-bulova-marine-star-automatic-sapphire-crystal-blue-dial-men-s-watch-item-no-98b466-305?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Jomashop has *41mm* *Bulova Marine Star Automatic Blue Dial Men's Watch* for $325 - $20 when you apply promo code HOLIDAY20 = *$305*. *Shipping is free*. Thanks Community Member *cvp33* for...",
-    "editorialNote": "Jomashop has *41mm* *Bulova Marine Star Automatic Blue Dial Men's Watch* for $325 - $20 when you apply promo code HOLIDAY20 = *$305*. *Shipping is free*. Thanks Community Member *cvp33* for...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "slickdeals-walgreens-36-7-oz-gain-rinse-laundry-odor-rem",
-    "title": "Walgreens: 36.7-oz Gain Rinse Laundry Odor Remover (Original Scent) $4 + Free Pickup on $10+",
+    "id": "slickdeals-holiday-comforter-sets-3-piece-balsam-reversi",
+    "title": "Holiday Comforter Sets: 3-Piece Balsam Reversible Comforter Set (Twin) $15 & More + Free Pickup",
     "store": "Slickdeals",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -48,7 +18,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 4,
+    "priceNow": 15,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -56,17 +26,17 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20565189-gain-rinse-laundry-odor-remover-original-36-7-fl-oz-3-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Walgreens has Gain Rinse Laundry Odor Remover Original, 36.7 fl oz, on sale for $3.99 when you follow the instruction below:[list=1][*]Add the Gain Rinse Laundry Odor Remover Original, 36.7 fl oz...",
-    "editorialNote": "Walgreens has Gain Rinse Laundry Odor Remover Original, 36.7 fl oz, on sale for $3.99 when you follow the instruction below:[list=1][*]Add the Gain Rinse Laundry Odor Remover Original, 36.7 fl oz...",
+    "affiliateUrl": "https://slickdeals.net/f/20571675-macy-s-holiday-comforter-sets-12-99-balsam-reversible-3-piece-14-99-more-limited-time-special?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Limited-Time Special Search https://www.macys.com/shop/featur...er&ss=true Balsam Reversible 3-Piece Comforter Sets $14.99 https://www.macys.com/shop/produc...D=26726992 Poinsettia 3-Piece...",
+    "editorialNote": "Limited-Time Special Search https://www.macys.com/shop/featur...er&ss=true Balsam Reversible 3-Piece Comforter Sets $14.99 https://www.macys.com/shop/produc...D=26726992 Poinsettia 3-Piece...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-anker-100w-3-port-gan-usb-c-charger-w-smart-displ",
-    "title": "Anker 100W 3-Port GaN USB-C Charger w/ Smart Display (2 Colors) $46 + Free S&H",
+    "id": "amazon-metallica-master-of-puppets-remastered-cd-w-autor",
+    "title": "Metallica: Master Of Puppets Remastered (CD w/ AutoRip MP3) $5",
     "store": "Amazon",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -79,7 +49,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 46,
+    "priceNow": 5,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -87,17 +57,17 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20566488-anker-100w-3-port-gan-usb-c-charger-various-colors-45-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "AnkerDirect via Amazon [amazon.com] has *Anker 100W 3-Port GaN USB-C Charger (Silver)* for *$45.99*. *Shipping is free* w/ Prime or on $35+ orders. That's about the same price as a recent...",
-    "editorialNote": "AnkerDirect via Amazon [amazon.com] has *Anker 100W 3-Port GaN USB-C Charger (Silver)* for *$45.99*. *Shipping is free* w/ Prime or on $35+ orders. That's about the same price as a recent...",
+    "affiliateUrl": "https://slickdeals.net/f/20563164-metallica-master-of-puppets-remastered-cd-w-autorip-mp3-5-00-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Amazon [amazon.com] has *Metallica: Master Of Puppets Remastered (CD w/ AutoRip MP3)* for *$5.00*. Shipping is free w/ Prime or on $35+.",
+    "editorialNote": "Amazon [amazon.com] has *Metallica: Master Of Puppets Remastered (CD w/ AutoRip MP3)* for *$5.00*. Shipping is free w/ Prime or on $35+.",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-15-oz-summer-s-eve-daily-refreshing-all-over-femi",
-    "title": "15-Oz Summer's Eve Daily Refreshing All Over Feminine Body Wash $1.75 w/ S&S",
+    "id": "amazon-1-oz-amazon-grocery-onion-soup-dip-seasoning-mix-",
+    "title": "1-oz Amazon Grocery Onion Soup & Dip Seasoning Mix $0.50 w/ S&S",
     "store": "Amazon",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -110,37 +80,38 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 1.75,
+    "priceNow": 0.5,
     "priceOld": 0,
-    "discountPct": 0,
+    "discountPct": 5,
     "badge": "Daily Drop",
     "isSpotlight": false,
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20572791-sns-ac-1-74-or-1-24-15-oz-summer-s-eve-daily-refreshing-all-over-feminine-body-wash-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Amazon [amazon.com] has *15-Oz Summer's Eve Daily Refreshing All Over Feminine Body Wash* for $4.98 - $2.99 when you 'clip' the coupon on product page - 5% when you check out via Subscribe & Save =...",
-    "editorialNote": "Amazon [amazon.com] has *15-Oz Summer's Eve Daily Refreshing All Over Feminine Body Wash* for $4.98 - $2.99 when you 'clip' the coupon on product page - 5% when you check out via Subscribe & Save =...",
+    "affiliateUrl": "https://slickdeals.net/f/20581875-1-oz-amazon-grocery-onion-soup-dip-seasoning-mix-0-51-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Amazon [amazon.com] has *1-Oz Amazon Grocery Onion Soup & Dip Seasoning Mix* for $0.54 - 5% off when you checkout via Subscribe & Save = *$0.51*. Shipping is free w/ Prime or on orders $35+. Note:...",
+    "editorialNote": "Amazon [amazon.com] has *1-Oz Amazon Grocery Onion Soup & Dip Seasoning Mix* for $0.54 - 5% off when you checkout via Subscribe & Save = *$0.51*. Shipping is free w/ Prime or on orders $35+. Note:...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-lexivon-2-in-1-laser-tape-measure-tape-16-laser-1",
-    "title": "LEXIVON 2-IN-1 Laser & Tape Measure (Tape 16', Laser 130') $29.90 + Free S&H",
+    "id": "amazon-12-pk-4-oz-idahoan-mashed-potatoes-roasted-garlic",
+    "title": "12-Pk 4-Oz Idahoan Mashed Potatoes (Roasted Garlic) $6",
     "store": "Amazon",
     "network": "Daily Deal Feed",
-    "category": "Software & SaaS",
+    "category": "Tech & Electronics",
     "regions": [
       "US"
     ],
     "seasons": [
-      "holiday"
+      "holiday",
+      "summer"
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 29.9,
+    "priceNow": 6,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -148,17 +119,17 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20544612-lexivon-2-in-1-digital-laser-tape-measure-w-130ft-laser-distance-meter-16ft-autolock-tape-lx-201-29-89-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "LEXIVON via Amazon [amazon.com] has *LEXIVON 2-in-1 Digital Laser Tape Measure w/ 130ft Laser Distance Meter & 16ft AutoLock Tape (LX-201)* on sale for $39.86 - $9.97 off when you apply promo code...",
-    "editorialNote": "LEXIVON via Amazon [amazon.com] has *LEXIVON 2-in-1 Digital Laser Tape Measure w/ 130ft Laser Distance Meter & 16ft AutoLock Tape (LX-201)* on sale for $39.86 - $9.97 off when you apply promo code...",
+    "affiliateUrl": "https://slickdeals.net/f/20582946-6-or-5-70-12-pack-4-oz-idahoan-mashed-potatoes-roasted-garlic-at-amazon-50-each?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Amazon [amazon.com] has *12-Pack 4-Oz Idahoan Mashed Potatoes *(Roasted Garlic) for *$6*. *Shipping is free* with Prime or on $35+ orders. *Subscribe & Save* *0%*: $6 - 50￠/ea *5%*: $5.70 -...",
+    "editorialNote": "Amazon [amazon.com] has *12-Pack 4-Oz Idahoan Mashed Potatoes *(Roasted Garlic) for *$6*. *Shipping is free* with Prime or on $35+ orders. *Subscribe & Save* *0%*: $6 - 50￠/ea *5%*: $5.70 -...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "slickdeals-40mm-citizen-men-s-super-titanium-zenshin-wat",
-    "title": "40mm Citizen Men's Super Titanium Zenshin Watch (Orange Dial) $269 + Free S&H",
+    "id": "slickdeals-adidas-men-s-workout-essentials-feelready-t-s",
+    "title": "adidas Men's Workout Essentials Feelready T-Shirt (Preloved Ink) $8 + Free S&H",
     "store": "Slickdeals",
     "network": "Daily Deal Feed",
     "category": "Fashion & Beauty",
@@ -170,7 +141,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 269,
+    "priceNow": 8,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -178,17 +149,17 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20564661-citizen-zenshin-super-titanium-eco-drive-sapphire-crystal-item-no-aw0130-85z-269?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "JomaShop has *40mm Citizen Men's Super Titanium Zenshin Watch* (Orange Dial, AW0130-85Z) for $289 - $20 w/ coupon code HOLIDAY20 = *$269*. *Shipping is free*. Thanks to Community Member *cvp33*...",
-    "editorialNote": "JomaShop has *40mm Citizen Men's Super Titanium Zenshin Watch* (Orange Dial, AW0130-85Z) for $289 - $20 w/ coupon code HOLIDAY20 = *$269*. *Shipping is free*. Thanks to Community Member *cvp33*...",
+    "affiliateUrl": "https://slickdeals.net/f/20582259-adidas-men-workout-essentials-feelready-t-shirt-preloved-ink-8?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "adidas men WORKOUT ESSENTIALS FEELREADY T-Shirt (Preloved Ink) *$8.00* Free shipping. _Details_ * Regular fit * Main Material: 70% Polyester(100% Recycled) / 30% Cotton * Single jersey...",
+    "editorialNote": "adidas men WORKOUT ESSENTIALS FEELREADY T-Shirt (Preloved Ink) *$8.00* Free shipping. _Details_ * Regular fit * Main Material: 70% Polyester(100% Recycled) / 30% Cotton * Single jersey...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-2-pk-irwin-quick-lift-construction-jacks-w-10-lif",
-    "title": "2-Pk IRWIN Quick-Lift Construction Jacks w/ 10\" Lift & 330-lb Capacity $127.55 + Free S&H",
+    "id": "amazon-athmile-men-s-moccasin-memory-foam-slippers-10",
+    "title": "ATHMILE Men's Moccasin Memory Foam Slippers $10",
     "store": "Amazon",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -201,7 +172,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 127.55,
+    "priceNow": 10,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -209,17 +180,17 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20567448-2-pack-irwin-quick-lift-construction-jacks-127-57?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Amazon [amazon.com] has *2-Pack IRWIN Quick-Lift Construction Jacks* for *$127.57*. *Shipping is free* w/ Prime or on $35+ orders. That's about the same price as the Frontpage deal on this item...",
-    "editorialNote": "Amazon [amazon.com] has *2-Pack IRWIN Quick-Lift Construction Jacks* for *$127.57*. *Shipping is free* w/ Prime or on $35+ orders. That's about the same price as the Frontpage deal on this item...",
+    "affiliateUrl": "https://slickdeals.net/f/20544702-athmile-men-s-memory-foam-moccasin-slippers-size-7-14-3-colors-9-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "xiangganghengji via Amazon [amazon.com] has *ATHMILE Men's Moccasin Memory Foam Slippers* (3 colors) on sale for *$9.99*. Shipping is free w/ Prime or on orders $35+. Available sizes:[LIST][*]7-8...",
+    "editorialNote": "xiangganghengji via Amazon [amazon.com] has *ATHMILE Men's Moccasin Memory Foam Slippers* (3 colors) on sale for *$9.99*. Shipping is free w/ Prime or on orders $35+. Available sizes:[LIST][*]7-8...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-3-pk-75-ct-clorox-disinfecting-wipes-lemon-fresh-",
-    "title": "3-Pk 75-Ct Clorox Disinfecting Wipes (Lemon + Fresh) $10.45 w/ S&S",
+    "id": "amazon-1-kg-3dhojor-pla-3d-printing-filament-transparent",
+    "title": "1-Kg 3DHoJor PLA 3D Printing Filament (Transparent Rainbow/ Blue / White) $10",
     "store": "Amazon",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -232,7 +203,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 10.45,
+    "priceNow": 10,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -240,17 +211,17 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20566926-3-pack-75-count-clorox-disinfecting-wipes-fresh-scent-crisp-lemon-10-43-w-s-s-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Amazon [amazon.com] has *3-Pack 75-Count Clorox Disinfecting Wipes *(Fresh Scent & Crisp Lemon) for $10.98 - 5% when you check out via Subscribe & Save = *$10.43*. *Shipping is free* with Prime or on...",
-    "editorialNote": "Amazon [amazon.com] has *3-Pack 75-Count Clorox Disinfecting Wipes *(Fresh Scent & Crisp Lemon) for $10.98 - 5% when you check out via Subscribe & Save = *$10.43*. *Shipping is free* with Prime or on...",
+    "affiliateUrl": "https://slickdeals.net/f/20582349-1-kg-3dhojor-transparent-rainbow-pla-3d-printing-filament-crystalrainbow-transparent-blue-white-9-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "3DHoJor via Amazon [amazon.com] has *1-Kg 3DHoJor Transparent Rainbow PLA 3D Printing Filament (Crystalrainbow:transparent Blue / White)* for *$9.99*. *Shipping is free* w/ Prime or on $35+ orders. ...",
+    "editorialNote": "3DHoJor via Amazon [amazon.com] has *1-Kg 3DHoJor Transparent Rainbow PLA 3D Printing Filament (Crystalrainbow:transparent Blue / White)* for *$9.99*. *Shipping is free* w/ Prime or on $35+ orders. ...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-samsung-galaxy-buds-4-pro-ai-true-wireless-blueto",
-    "title": "Samsung Galaxy Buds 4 Pro AI True Wireless Bluetooth Noise Cancelling Earbuds for $170 + free shipping w/ Prime",
+    "id": "amazon-6-pk-15oz-sprayway-streak-free-shine-foaming-glas",
+    "title": "6-Pk 15oz. Sprayway Streak-Free Shine Foaming Glass Cleaner (Fresh Scent) $12.25",
     "store": "Amazon",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -262,8 +233,8 @@ window.DEALSNEST_DEALS = [
       "summer"
     ],
     "currency": "$",
-    "image": "https://d.dlnws.com/64599/1798047658-51qehqsjzpl.jpg?h=250&amp;w=250",
-    "priceNow": 170,
+    "image": "",
+    "priceNow": 12.25,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -271,20 +242,20 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/products/Samsung/Samsung-Galaxy-Buds-4-Pro-AI-True-Wireless-Bluetooth-Noise-Cancelling-Earbuds/575666.html?iref=rss",
-    "summary": "At Amazon, these Samsung Galaxy Buds 4 Pro earbuds are $80 off the regular price. The $170 price matches the all-time low tracked for this listing. They have active noise cancellation, an IP57 water and dust resistance r",
-    "editorialNote": "At Amazon, these Samsung Galaxy Buds 4 Pro earbuds are $80 off the regular price. The $170 price matches the all-time low tracked for this listing. They have active noise cancellation, an IP57 water and dust resistance rating, and 7 hours of battery life per charge. Shipping is free. Buy Now at Amazon Features Adaptive active noise cancellation IP57 water and dust resistance rating 7 hours of battery life per charge ",
+    "affiliateUrl": "https://slickdeals.net/f/20582808-new-12-27-or-11-66-sprayway-foaming-glass-cleaner-fresh-scent-15-oz-pack-of-6-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Amazon [amazon.com] has *Sprayway Foaming Glass Cleaner | Fresh Scent | 15 oz. | Pack of 6* for *$12.27*. *Shipping is free* with Prime or on $35+ orders. *Subscribe & Save* *0%*: $12.27 *5%*:...",
+    "editorialNote": "Amazon [amazon.com] has *Sprayway Foaming Glass Cleaner | Fresh Scent | 15 oz. | Pack of 6* for *$12.27*. *Shipping is free* with Prime or on $35+ orders. *Subscribe & Save* *0%*: $12.27 *5%*:...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "dealnews-urban-outfitters-women-s-flash-sale-up-to-50-of",
-    "title": "Urban Outfitters Women's Flash Sale: Up to 50% off + free shipping w/ $60",
-    "store": "Dealnews",
+    "id": "walmart-reebok-women-s-dynamic-lightweight-low-cut-socks",
+    "title": "Reebok Women's Dynamic Lightweight Low Cut Socks, 6-Pack for $6.00 + free shipping w/ $35",
+    "store": "Walmart",
     "network": "Daily Deal Feed",
-    "category": "Software & SaaS",
+    "category": "Tech & Electronics",
     "regions": [
       "US"
     ],
@@ -292,18 +263,48 @@ window.DEALSNEST_DEALS = [
       "holiday"
     ],
     "currency": "$",
-    "image": "https://d.dlnws.com/64599/1798047437-product-trimmed.png?h=250&amp;w=167",
-    "priceNow": 60,
+    "image": "https://d.dlnws.com/64599/1798133330-reebok-women-s-dynamic-lightweight-low-cut-socks-6-pack_09d7dbf2-870f-4a11-aca3-f4ef09fe9a14.avif?h=250&amp;w=250",
+    "priceNow": 6,
     "priceOld": 0,
-    "discountPct": 50,
-    "badge": "50% Off",
+    "discountPct": 0,
+    "badge": "Daily Drop",
     "isSpotlight": false,
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/Urban-Outfitters-Womens-Flash-Sale-Up-to-50-off-free-shipping-w-60/22533094.html?iref=rss",
-    "summary": "Urban Outfitters take up to half off women's dresses, tops, denim, boots, bags, and cold weather accessories, with brands like BDG, Kimchi Blue, and True Religion in the mix. BDG Kimmy Ultra Low-Rise Bootcut Pants are $3",
-    "editorialNote": "Urban Outfitters take up to half off women's dresses, tops, denim, boots, bags, and cold weather accessories, with brands like BDG, Kimchi Blue, and True Religion in the mix. BDG Kimmy Ultra Low-Rise Bootcut Pants are $35, down from $69. Smaller items start lower, such as the Classic Opaque Tights at $9. Shipping is free with $60. Pickup may also be available. Sale ends January 4 at 2:00 AM ET. Shop Now at Urban Outf",
+    "affiliateUrl": "https://www.dealnews.com/Reebok-Womens-Dynamic-Lightweight-Low-Cut-Socks-6-Pack-for-6-00-free-shipping-w-35/22535579.html?iref=rss",
+    "summary": "At Walmart, these Reebok Women's Dynamic Lightweight low cut socks are $4 off. The 6-pack has moisture-wicking fabric, arch support, and mesh panels, and it is machine washable. The pricing shown is for the white pair in",
+    "editorialNote": "At Walmart, these Reebok Women's Dynamic Lightweight low cut socks are $4 off. The 6-pack has moisture-wicking fabric, arch support, and mesh panels, and it is machine washable. The pricing shown is for the white pair in sizes 4-9. Shipping adds $6.99 or is free over $35. Buy Now at Walmart Features 6 pairs of low cut socks per pack Made from 72% nylon, 25% polyester, and 3% spandex Moisture-wicking, anti-odor fabric",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "dealnews-st-john-s-bay-men-s-pajama-pants-deals-at-jcpen",
+    "title": "St. John's Bay Men's Pajama Pants Deals at JCPenney for $7 + free shipping w/ $49",
+    "store": "Dealnews",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "https://d.dlnws.com/64599/1798133294-dp70330881-20260806181421m.avif?h=250&amp;w=250",
+    "priceNow": 7,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://www.dealnews.com/St-Johns-Bay-Mens-Pajama-Pants-Deals-at-JCPenney-for-7-free-shipping-w-49/22535578.html?iref=rss",
+    "summary": "JCPenney has St. John's Bay men's flannel and microfleece pajama pants at $7, down from $29. Big & tall versions in both fabrics are also $7, down from $34. Spend $49 for free shipping, or choose pickup to avoid the $8.9",
+    "editorialNote": "JCPenney has St. John's Bay men's flannel and microfleece pajama pants at $7, down from $29. Big & tall versions in both fabrics are also $7, down from $34. Spend $49 for free shipping, or choose pickup to avoid the $8.95 shipping fee. Offer ends December 25.&nbsp; Buy Now at JCPenney",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
