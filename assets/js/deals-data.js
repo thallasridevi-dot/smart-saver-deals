@@ -1,12 +1,12 @@
 /**
- * DealsNest Curated Deals Catalog (Auto-synced 2026-12-24)
+ * DealsNest Curated Deals Catalog (Auto-synced 2026-12-25)
  * ---------------------------------------------------------------------------
  * Managed via scripts/update-deals.mjs and .github/workflows/update-deals.yml
  */
 window.DEALSNEST_DEALS = [
   {
-    "id": "slickdeals-holiday-comforter-sets-3-piece-balsam-reversi",
-    "title": "Holiday Comforter Sets: 3-Piece Balsam Reversible Comforter Set (Twin) $15 & More + Free Pickup",
+    "id": "slickdeals-hp-omnibook-x-flip-2-in-1-laptop-ryzen-ai9-46",
+    "title": "HP OmniBook X Flip 2-in-1 Laptop: Ryzen AI9 465, 16\" OLED Touch, 32GB, 512GB $1050 + Free S&H",
     "store": "Slickdeals",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -18,7 +18,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 15,
+    "priceNow": 1050,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -26,113 +26,20 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20571675-macy-s-holiday-comforter-sets-12-99-balsam-reversible-3-piece-14-99-more-limited-time-special?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Limited-Time Special Search https://www.macys.com/shop/featur...er&ss=true Balsam Reversible 3-Piece Comforter Sets $14.99 https://www.macys.com/shop/produc...D=26726992 Poinsettia 3-Piece...",
-    "editorialNote": "Limited-Time Special Search https://www.macys.com/shop/featur...er&ss=true Balsam Reversible 3-Piece Comforter Sets $14.99 https://www.macys.com/shop/produc...D=26726992 Poinsettia 3-Piece...",
+    "affiliateUrl": "https://slickdeals.net/f/20586381-hp-omnibook-x-flip-2-in-1-2026-16-fhd-oled-touch-ryzen-ai-9-465-32gb-lpddr5-512gb-ssd-1049-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Open Boxes [bestbuy.com] (YMMV) are also available: * Excellent - *$863.99* * Good - *$842.99* * Fair - *$819.99* *SPECS:*[list][*]AMD Ryzen AI 9 465 (10-core / 20-thread, up to 5 GHz boost)...",
+    "editorialNote": "Open Boxes [bestbuy.com] (YMMV) are also available: * Excellent - *$863.99* * Good - *$842.99* * Fair - *$819.99* *SPECS:*[list][*]AMD Ryzen AI 9 465 (10-core / 20-thread, up to 5 GHz boost)...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-metallica-master-of-puppets-remastered-cd-w-autor",
-    "title": "Metallica: Master Of Puppets Remastered (CD w/ AutoRip MP3) $5",
-    "store": "Amazon",
+    "id": "lenovo-lenovo-yoga-7i-2-in-1-laptop-core-ultra-5-226v-16",
+    "title": "Lenovo Yoga 7i 2-in-1 Laptop: Core Ultra 5 226V, 16\" 1200p Touch, 16GB DDR5, 512GB $650 + Free S&H",
+    "store": "Lenovo",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday",
-      "summer"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 5,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20563164-metallica-master-of-puppets-remastered-cd-w-autorip-mp3-5-00-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Amazon [amazon.com] has *Metallica: Master Of Puppets Remastered (CD w/ AutoRip MP3)* for *$5.00*. Shipping is free w/ Prime or on $35+.",
-    "editorialNote": "Amazon [amazon.com] has *Metallica: Master Of Puppets Remastered (CD w/ AutoRip MP3)* for *$5.00*. Shipping is free w/ Prime or on $35+.",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-1-oz-amazon-grocery-onion-soup-dip-seasoning-mix-",
-    "title": "1-oz Amazon Grocery Onion Soup & Dip Seasoning Mix $0.50 w/ S&S",
-    "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday",
-      "summer"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 0.5,
-    "priceOld": 0,
-    "discountPct": 5,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20581875-1-oz-amazon-grocery-onion-soup-dip-seasoning-mix-0-51-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Amazon [amazon.com] has *1-Oz Amazon Grocery Onion Soup & Dip Seasoning Mix* for $0.54 - 5% off when you checkout via Subscribe & Save = *$0.51*. Shipping is free w/ Prime or on orders $35+. Note:...",
-    "editorialNote": "Amazon [amazon.com] has *1-Oz Amazon Grocery Onion Soup & Dip Seasoning Mix* for $0.54 - 5% off when you checkout via Subscribe & Save = *$0.51*. Shipping is free w/ Prime or on orders $35+. Note:...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-12-pk-4-oz-idahoan-mashed-potatoes-roasted-garlic",
-    "title": "12-Pk 4-Oz Idahoan Mashed Potatoes (Roasted Garlic) $6",
-    "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday",
-      "summer"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 6,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20582946-6-or-5-70-12-pack-4-oz-idahoan-mashed-potatoes-roasted-garlic-at-amazon-50-each?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Amazon [amazon.com] has *12-Pack 4-Oz Idahoan Mashed Potatoes *(Roasted Garlic) for *$6*. *Shipping is free* with Prime or on $35+ orders. *Subscribe & Save* *0%*: $6 - 50￠/ea *5%*: $5.70 -...",
-    "editorialNote": "Amazon [amazon.com] has *12-Pack 4-Oz Idahoan Mashed Potatoes *(Roasted Garlic) for *$6*. *Shipping is free* with Prime or on $35+ orders. *Subscribe & Save* *0%*: $6 - 50￠/ea *5%*: $5.70 -...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "slickdeals-adidas-men-s-workout-essentials-feelready-t-s",
-    "title": "adidas Men's Workout Essentials Feelready T-Shirt (Preloved Ink) $8 + Free S&H",
-    "store": "Slickdeals",
-    "network": "Daily Deal Feed",
-    "category": "Fashion & Beauty",
     "regions": [
       "US"
     ],
@@ -141,7 +48,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 8,
+    "priceNow": 650,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -149,17 +56,17 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20582259-adidas-men-workout-essentials-feelready-t-shirt-preloved-ink-8?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "adidas men WORKOUT ESSENTIALS FEELREADY T-Shirt (Preloved Ink) *$8.00* Free shipping. _Details_ * Regular fit * Main Material: 70% Polyester(100% Recycled) / 30% Cotton * Single jersey...",
-    "editorialNote": "adidas men WORKOUT ESSENTIALS FEELREADY T-Shirt (Preloved Ink) *$8.00* Free shipping. _Details_ * Regular fit * Main Material: 70% Polyester(100% Recycled) / 30% Cotton * Single jersey...",
+    "affiliateUrl": "https://slickdeals.net/f/20587020-649-99-lenovo-yoga-7i-2-in-1-16-2k-touchscreen-laptop-intel-core-ultra-5-226v-16gb-ram-512gb-ssd-backlit-keyoard-copilot-pc-luna-grey?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "https://www.bestbuy.com/product/l...JJGSHC4F9F",
+    "editorialNote": "https://www.bestbuy.com/product/l...JJGSHC4F9F",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-athmile-men-s-moccasin-memory-foam-slippers-10",
-    "title": "ATHMILE Men's Moccasin Memory Foam Slippers $10",
+    "id": "amazon-breville-barista-express-espresso-machine-stainle",
+    "title": "Breville Barista Express Espresso Machine (Stainless Steel) $470 + Free S&H",
     "store": "Amazon",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -167,12 +74,11 @@ window.DEALSNEST_DEALS = [
       "US"
     ],
     "seasons": [
-      "holiday",
-      "summer"
+      "holiday"
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 10,
+    "priceNow": 470,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -180,17 +86,77 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20544702-athmile-men-s-memory-foam-moccasin-slippers-size-7-14-3-colors-9-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "xiangganghengji via Amazon [amazon.com] has *ATHMILE Men's Moccasin Memory Foam Slippers* (3 colors) on sale for *$9.99*. Shipping is free w/ Prime or on orders $35+. Available sizes:[LIST][*]7-8...",
-    "editorialNote": "xiangganghengji via Amazon [amazon.com] has *ATHMILE Men's Moccasin Memory Foam Slippers* (3 colors) on sale for *$9.99*. Shipping is free w/ Prime or on orders $35+. Available sizes:[LIST][*]7-8...",
+    "affiliateUrl": "https://slickdeals.net/f/20571948-breville-barista-express-espresso-machine-w-built-in-burr-grinder-brushed-stainless-steel-469-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Amazon [amazon.com] has *Breville Barista Express BES870XL Espresso Machine w/ Built-In Burr Grinder (Brushed Stainless Steel)* on sale for *$469.99*. *Shipping is free*. *Compiled From Merchant's...",
+    "editorialNote": "Amazon [amazon.com] has *Breville Barista Express BES870XL Espresso Machine w/ Built-In Burr Grinder (Brushed Stainless Steel)* on sale for *$469.99*. *Shipping is free*. *Compiled From Merchant's...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-1-kg-3dhojor-pla-3d-printing-filament-transparent",
-    "title": "1-Kg 3DHoJor PLA 3D Printing Filament (Transparent Rainbow/ Blue / White) $10",
+    "id": "slickdeals-costco-members-10-pc-tramontina-stainless-ste",
+    "title": "Costco Members: 10-Pc. Tramontina Stainless Steel Mixing Bowl Set $27 + Free S&H",
+    "store": "Slickdeals",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 27,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20587185-tramontina-10-piece-stainless-steel-mixing-bowl-set-26-99-free-shipping-costco-com?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "https://www.costco.com/p/-/tramon...4000449523 $7 OFF $7 manufacturer's savings is valid 12/25/26. While supplies last. Limit 5 per member. Stainless Steel Construction Non-Slip Silicone...",
+    "editorialNote": "https://www.costco.com/p/-/tramon...4000449523 $7 OFF $7 manufacturer's savings is valid 12/25/26. While supplies last. Limit 5 per member. Stainless Steel Construction Non-Slip Silicone...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "slickdeals-242-pc-craftsman-versastack-sae-metric-mechan",
+    "title": "242-Pc CRAFTSMAN VERSASTACK SAE & Metric Mechanics Tool Set w/ Case $99 + Free S&H",
+    "store": "Slickdeals",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 99,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20586597-craftsman-versastack-242-piece-metric-and-standard-sae-mechanics-tool-set-with-hard-case-cmmt45242-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Available for pickup and free fast delivery. Deal ends January 6. Overview Whether you’re changing the oil, replacing brake calipers, or tackling a full frame-off restoration, automotive...",
+    "editorialNote": "Available for pickup and free fast delivery. Deal ends January 6. Overview Whether you’re changing the oil, replacing brake calipers, or tackling a full frame-off restoration, automotive...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-wolfbox-32amp-portable-level-2-ev-charger-j1772-o",
+    "title": "WOLFBOX 32Amp Portable Level 2 EV Charger (J1772 or NACS EVSE) $168 + Free S&H",
     "store": "Amazon",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -198,12 +164,11 @@ window.DEALSNEST_DEALS = [
       "US"
     ],
     "seasons": [
-      "holiday",
-      "summer"
+      "holiday"
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 10,
+    "priceNow": 168,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -211,30 +176,59 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20582349-1-kg-3dhojor-transparent-rainbow-pla-3d-printing-filament-crystalrainbow-transparent-blue-white-9-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "3DHoJor via Amazon [amazon.com] has *1-Kg 3DHoJor Transparent Rainbow PLA 3D Printing Filament (Crystalrainbow:transparent Blue / White)* for *$9.99*. *Shipping is free* w/ Prime or on $35+ orders. ...",
-    "editorialNote": "3DHoJor via Amazon [amazon.com] has *1-Kg 3DHoJor Transparent Rainbow PLA 3D Printing Filament (Crystalrainbow:transparent Blue / White)* for *$9.99*. *Shipping is free* w/ Prime or on $35+ orders. ...",
+    "affiliateUrl": "https://slickdeals.net/f/20587194-wolfbox-32amp-portable-level-2-ev-charger-for-j1772-or-nacs-evse-168-each-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "* WOLFBOX 32Amp Portable Level 2 EV Charger for J1772 EVSE [amazon.com] *$168* * w/ code *PE32WB* * WOLFBOX 32Amp Portable Level 2 EV Charger for NACS EVSE [amazon.com] *$168* * w/ code...",
+    "editorialNote": "* WOLFBOX 32Amp Portable Level 2 EV Charger for J1772 EVSE [amazon.com] *$168* * w/ code *PE32WB* * WOLFBOX 32Amp Portable Level 2 EV Charger for NACS EVSE [amazon.com] *$168* * w/ code...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-6-pk-15oz-sprayway-streak-free-shine-foaming-glas",
-    "title": "6-Pk 15oz. Sprayway Streak-Free Shine Foaming Glass Cleaner (Fresh Scent) $12.25",
-    "store": "Amazon",
+    "id": "target-clive-barker-s-hellraiser-revival-ps5-or-xbox-x-3",
+    "title": "Clive Barker's Hellraiser: Revival (PS5 or Xbox X) $30",
+    "store": "Target",
+    "network": "Daily Deal Feed",
+    "category": "Gaming",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 30,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20583210-30-amazon-clive-barker-s-hellraiser-revival-ps5-or-xbox-x-or-target-xbox-x?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "https://www.amazon.com/dp/B0H78C37LG?lv=sh Target below https://www.target.com/p/clive-ba...871?clkid=",
+    "editorialNote": "https://www.amazon.com/dp/B0H78C37LG?lv=sh Target below https://www.target.com/p/clive-ba...871?clkid=",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "slickdeals-costco-members-3-pc-pyrex-durable-tempered-gl",
+    "title": "Costco Members: 3-Pc Pyrex Durable Tempered Glass Measuring Cup Set $14 + Free S&H",
+    "store": "Slickdeals",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
     "regions": [
       "US"
     ],
     "seasons": [
-      "holiday",
-      "summer"
+      "holiday"
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 12.25,
+    "priceNow": 14,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -242,20 +236,20 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20582808-new-12-27-or-11-66-sprayway-foaming-glass-cleaner-fresh-scent-15-oz-pack-of-6-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Amazon [amazon.com] has *Sprayway Foaming Glass Cleaner | Fresh Scent | 15 oz. | Pack of 6* for *$12.27*. *Shipping is free* with Prime or on $35+ orders. *Subscribe & Save* *0%*: $12.27 *5%*:...",
-    "editorialNote": "Amazon [amazon.com] has *Sprayway Foaming Glass Cleaner | Fresh Scent | 15 oz. | Pack of 6* for *$12.27*. *Shipping is free* with Prime or on $35+ orders. *Subscribe & Save* *0%*: $12.27 *5%*:...",
+    "affiliateUrl": "https://slickdeals.net/f/20587167-pyrex-3-piece-measuring-cup-set-13-99-free-shipping-costco-com?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "https://www.costco.com/p/-/pyrex-.../100844444 $6 OFF $6 manufacturer's savings is valid 12/25/26. While supplies last. Limit 5 per member. Durable, Premium Tempered Glass Easy-to-Read...",
+    "editorialNote": "https://www.costco.com/p/-/pyrex-.../100844444 $6 OFF $6 manufacturer's savings is valid 12/25/26. While supplies last. Limit 5 per member. Durable, Premium Tempered Glass Easy-to-Read...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "walmart-reebok-women-s-dynamic-lightweight-low-cut-socks",
-    "title": "Reebok Women's Dynamic Lightweight Low Cut Socks, 6-Pack for $6.00 + free shipping w/ $35",
+    "id": "walmart-stanley-quencher-2-0-30-oz-insulated-tumbler-for",
+    "title": "Stanley Quencher 2.0 30-oz. Insulated Tumbler for $20 + free shipping w/ $35",
     "store": "Walmart",
     "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
+    "category": "Home & Kitchen",
     "regions": [
       "US"
     ],
@@ -263,8 +257,8 @@ window.DEALSNEST_DEALS = [
       "holiday"
     ],
     "currency": "$",
-    "image": "https://d.dlnws.com/64599/1798133330-reebok-women-s-dynamic-lightweight-low-cut-socks-6-pack_09d7dbf2-870f-4a11-aca3-f4ef09fe9a14.avif?h=250&amp;w=250",
-    "priceNow": 6,
+    "image": "https://d.dlnws.com/64599/1798218998-stanley-the-quencher-h2-o-flowstate-30oz-twilight-tumbler-10-12551-425_af0ef64d-42a8-4995-a728-feb31.avif?h=250&amp;w=210",
+    "priceNow": 20,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -272,17 +266,17 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/Reebok-Womens-Dynamic-Lightweight-Low-Cut-Socks-6-Pack-for-6-00-free-shipping-w-35/22535579.html?iref=rss",
-    "summary": "At Walmart, these Reebok Women's Dynamic Lightweight low cut socks are $4 off. The 6-pack has moisture-wicking fabric, arch support, and mesh panels, and it is machine washable. The pricing shown is for the white pair in",
-    "editorialNote": "At Walmart, these Reebok Women's Dynamic Lightweight low cut socks are $4 off. The 6-pack has moisture-wicking fabric, arch support, and mesh panels, and it is machine washable. The pricing shown is for the white pair in sizes 4-9. Shipping adds $6.99 or is free over $35. Buy Now at Walmart Features 6 pairs of low cut socks per pack Made from 72% nylon, 25% polyester, and 3% spandex Moisture-wicking, anti-odor fabric",
+    "affiliateUrl": "https://www.dealnews.com/Stanley-Quencher-2-0-30-oz-Insulated-Tumbler-for-20-free-shipping-w-35/22537915.html?iref=rss",
+    "summary": "Walmart has this Stanley Quencher 2.0 30-oz. tumbler for $20, down from $40. That's the all-time low at Amazon. It has double-wall vacuum insulation and a 3-position lid with a reusable straw, and it's dishwasher safe. S",
+    "editorialNote": "Walmart has this Stanley Quencher 2.0 30-oz. tumbler for $20, down from $40. That's the all-time low at Amazon. It has double-wall vacuum insulation and a 3-position lid with a reusable straw, and it's dishwasher safe. Shipping adds $6.99 or is free over $35. Buy Now at Walmart Features Holds 30 fl. oz. Double-wall vacuum insulation Made from recycled 18/8 stainless steel 3-position lid with rotating cover Includes a",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "dealnews-st-john-s-bay-men-s-pajama-pants-deals-at-jcpen",
-    "title": "St. John's Bay Men's Pajama Pants Deals at JCPenney for $7 + free shipping w/ $49",
+    "id": "dealnews-the-cellar-flur-23-3-oz-red-wine-glasses-set-of",
+    "title": "The Cellar Flur 23.3-oz. Red Wine Glasses, Set of 4 for $25 + free shipping w/ $39",
     "store": "Dealnews",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -293,18 +287,18 @@ window.DEALSNEST_DEALS = [
       "holiday"
     ],
     "currency": "$",
-    "image": "https://d.dlnws.com/64599/1798133294-dp70330881-20260806181421m.avif?h=250&amp;w=250",
-    "priceNow": 7,
+    "image": "https://d.dlnws.com/64599/1798218991-29186217_fpx.jpeg?h=250&amp;w=205",
+    "priceNow": 25,
     "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
+    "discountPct": 50,
+    "badge": "50% Off",
     "isSpotlight": false,
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/St-Johns-Bay-Mens-Pajama-Pants-Deals-at-JCPenney-for-7-free-shipping-w-49/22535578.html?iref=rss",
-    "summary": "JCPenney has St. John's Bay men's flannel and microfleece pajama pants at $7, down from $29. Big & tall versions in both fabrics are also $7, down from $34. Spend $49 for free shipping, or choose pickup to avoid the $8.9",
-    "editorialNote": "JCPenney has St. John's Bay men's flannel and microfleece pajama pants at $7, down from $29. Big & tall versions in both fabrics are also $7, down from $34. Spend $49 for free shipping, or choose pickup to avoid the $8.95 shipping fee. Offer ends December 25.&nbsp; Buy Now at JCPenney",
+    "affiliateUrl": "https://www.dealnews.com/The-Cellar-Flur-23-3-oz-Red-Wine-Glasses-Set-of-4-for-25-free-shipping-w-39/22537914.html?iref=rss",
+    "summary": "This set of four The Cellar Flur red wine glasses is 50% off at Macy's, where it is sold as an exclusive. The crystal glasses are made in Germany, dishwasher safe, and hold 23.3 oz. each. Star Rewards members get free sh",
+    "editorialNote": "This set of four The Cellar Flur red wine glasses is 50% off at Macy's, where it is sold as an exclusive. The crystal glasses are made in Germany, dishwasher safe, and hold 23.3 oz. each. Star Rewards members get free shipping over $39 (it's free to join). Buy Now at Macy's Features Set of four stemmed Burgundy wine glasses Each glass holds 23.3 oz. Measures 8.7\"H x 3.4\" dia. Crystal glass, described as break resista",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
