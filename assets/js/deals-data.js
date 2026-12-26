@@ -1,72 +1,12 @@
 /**
- * DealsNest Curated Deals Catalog (Auto-synced 2026-12-25)
+ * DealsNest Curated Deals Catalog (Auto-synced 2026-12-26)
  * ---------------------------------------------------------------------------
  * Managed via scripts/update-deals.mjs and .github/workflows/update-deals.yml
  */
 window.DEALSNEST_DEALS = [
   {
-    "id": "slickdeals-hp-omnibook-x-flip-2-in-1-laptop-ryzen-ai9-46",
-    "title": "HP OmniBook X Flip 2-in-1 Laptop: Ryzen AI9 465, 16\" OLED Touch, 32GB, 512GB $1050 + Free S&H",
-    "store": "Slickdeals",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 1050,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20586381-hp-omnibook-x-flip-2-in-1-2026-16-fhd-oled-touch-ryzen-ai-9-465-32gb-lpddr5-512gb-ssd-1049-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Open Boxes [bestbuy.com] (YMMV) are also available: * Excellent - *$863.99* * Good - *$842.99* * Fair - *$819.99* *SPECS:*[list][*]AMD Ryzen AI 9 465 (10-core / 20-thread, up to 5 GHz boost)...",
-    "editorialNote": "Open Boxes [bestbuy.com] (YMMV) are also available: * Excellent - *$863.99* * Good - *$842.99* * Fair - *$819.99* *SPECS:*[list][*]AMD Ryzen AI 9 465 (10-core / 20-thread, up to 5 GHz boost)...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "lenovo-lenovo-yoga-7i-2-in-1-laptop-core-ultra-5-226v-16",
-    "title": "Lenovo Yoga 7i 2-in-1 Laptop: Core Ultra 5 226V, 16\" 1200p Touch, 16GB DDR5, 512GB $650 + Free S&H",
-    "store": "Lenovo",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 650,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20587020-649-99-lenovo-yoga-7i-2-in-1-16-2k-touchscreen-laptop-intel-core-ultra-5-226v-16gb-ram-512gb-ssd-backlit-keyoard-copilot-pc-luna-grey?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "https://www.bestbuy.com/product/l...JJGSHC4F9F",
-    "editorialNote": "https://www.bestbuy.com/product/l...JJGSHC4F9F",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-breville-barista-express-espresso-machine-stainle",
-    "title": "Breville Barista Express Espresso Machine (Stainless Steel) $470 + Free S&H",
+    "id": "amazon-select-accts-12-pk-16-oz-c4-performance-zero-suga",
+    "title": "Select Accts: 12-Pk 16-Oz C4 Performance Zero Sugar Energy Drinks (Various) from $13.40 w/ S&S",
     "store": "Amazon",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -78,25 +18,25 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 470,
+    "priceNow": 13.4,
     "priceOld": 0,
-    "discountPct": 0,
+    "discountPct": 35,
     "badge": "Daily Drop",
     "isSpotlight": false,
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20571948-breville-barista-express-espresso-machine-w-built-in-burr-grinder-brushed-stainless-steel-469-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Amazon [amazon.com] has *Breville Barista Express BES870XL Espresso Machine w/ Built-In Burr Grinder (Brushed Stainless Steel)* on sale for *$469.99*. *Shipping is free*. *Compiled From Merchant's...",
-    "editorialNote": "Amazon [amazon.com] has *Breville Barista Express BES870XL Espresso Machine w/ Built-In Burr Grinder (Brushed Stainless Steel)* on sale for *$469.99*. *Shipping is free*. *Compiled From Merchant's...",
+    "affiliateUrl": "https://slickdeals.net/f/20563950-select-accts-12-pk-16-oz-c4-performance-zero-sugar-energy-drinks-various-from-13-40-w-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Amazon [amazon.com] has *12-Pack 16-Oz C4 Performance 200Mg Caffeine Zero Sugar Energy Drinks (Various)* on sale for $23.49 - 35% off when you 'clip' the coupon on product page [amazon.com] - 5% off...",
+    "editorialNote": "Amazon [amazon.com] has *12-Pack 16-Oz C4 Performance 200Mg Caffeine Zero Sugar Energy Drinks (Various)* on sale for $23.49 - 35% off when you 'clip' the coupon on product page [amazon.com] - 5% off...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "slickdeals-costco-members-10-pc-tramontina-stainless-ste",
-    "title": "Costco Members: 10-Pc. Tramontina Stainless Steel Mixing Bowl Set $27 + Free S&H",
+    "id": "slickdeals-gillette-venus-razor-holiday-gift-sets-from-5",
+    "title": "Gillette/Venus Razor Holiday Gift Sets from $5 Free pickup ($10 minimum)",
     "store": "Slickdeals",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -108,7 +48,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 27,
+    "priceNow": 5,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -116,50 +56,20 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20587185-tramontina-10-piece-stainless-steel-mixing-bowl-set-26-99-free-shipping-costco-com?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "https://www.costco.com/p/-/tramon...4000449523 $7 OFF $7 manufacturer's savings is valid 12/25/26. While supplies last. Limit 5 per member. Stainless Steel Construction Non-Slip Silicone...",
-    "editorialNote": "https://www.costco.com/p/-/tramon...4000449523 $7 OFF $7 manufacturer's savings is valid 12/25/26. While supplies last. Limit 5 per member. Stainless Steel Construction Non-Slip Silicone...",
+    "affiliateUrl": "https://slickdeals.net/f/20590674-50-off-gillette-venus-razor-holiday-gift-sets-from-4-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Walgreens has *select Gillette/Venus Razor Holiday Gift Sets* on sale as listed below from *$4.99*. Choose free store pickup where stock permits ($10+ order required for pickup), otherwise *shipping...",
+    "editorialNote": "Walgreens has *select Gillette/Venus Razor Holiday Gift Sets* on sale as listed below from *$4.99*. Choose free store pickup where stock permits ($10+ order required for pickup), otherwise *shipping...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "slickdeals-242-pc-craftsman-versastack-sae-metric-mechan",
-    "title": "242-Pc CRAFTSMAN VERSASTACK SAE & Metric Mechanics Tool Set w/ Case $99 + Free S&H",
-    "store": "Slickdeals",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 99,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20586597-craftsman-versastack-242-piece-metric-and-standard-sae-mechanics-tool-set-with-hard-case-cmmt45242-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Available for pickup and free fast delivery. Deal ends January 6. Overview Whether you’re changing the oil, replacing brake calipers, or tackling a full frame-off restoration, automotive...",
-    "editorialNote": "Available for pickup and free fast delivery. Deal ends January 6. Overview Whether you’re changing the oil, replacing brake calipers, or tackling a full frame-off restoration, automotive...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-wolfbox-32amp-portable-level-2-ev-charger-j1772-o",
-    "title": "WOLFBOX 32Amp Portable Level 2 EV Charger (J1772 or NACS EVSE) $168 + Free S&H",
+    "id": "amazon-22-worcest-stainless-steel-freestanding-single-bo",
+    "title": "22\" Worcest Stainless Steel Freestanding Single Bowl Garage Sink $160 + Free S&H",
     "store": "Amazon",
     "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
+    "category": "Software & SaaS",
     "regions": [
       "US"
     ],
@@ -168,7 +78,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 168,
+    "priceNow": 160,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -176,78 +86,18 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20587194-wolfbox-32amp-portable-level-2-ev-charger-for-j1772-or-nacs-evse-168-each-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "* WOLFBOX 32Amp Portable Level 2 EV Charger for J1772 EVSE [amazon.com] *$168* * w/ code *PE32WB* * WOLFBOX 32Amp Portable Level 2 EV Charger for NACS EVSE [amazon.com] *$168* * w/ code...",
-    "editorialNote": "* WOLFBOX 32Amp Portable Level 2 EV Charger for J1772 EVSE [amazon.com] *$168* * w/ code *PE32WB* * WOLFBOX 32Amp Portable Level 2 EV Charger for NACS EVSE [amazon.com] *$168* * w/ code...",
+    "affiliateUrl": "https://slickdeals.net/f/20570757-22-worcest-freestanding-stainless-steel-utility-sink-159-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Update: This popular deal is still available. Worcest-US via Amazon has *22\" Worcest Stainless Steel Freestanding Single Bowl Garage Sink* for $199.99 - $40 when you apply promo code 3SNZP8K3 at...",
+    "editorialNote": "Update: This popular deal is still available. Worcest-US via Amazon has *22\" Worcest Stainless Steel Freestanding Single Bowl Garage Sink* for $199.99 - $40 when you apply promo code 3SNZP8K3 at...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "target-clive-barker-s-hellraiser-revival-ps5-or-xbox-x-3",
-    "title": "Clive Barker's Hellraiser: Revival (PS5 or Xbox X) $30",
-    "store": "Target",
-    "network": "Daily Deal Feed",
-    "category": "Gaming",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 30,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20583210-30-amazon-clive-barker-s-hellraiser-revival-ps5-or-xbox-x-or-target-xbox-x?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "https://www.amazon.com/dp/B0H78C37LG?lv=sh Target below https://www.target.com/p/clive-ba...871?clkid=",
-    "editorialNote": "https://www.amazon.com/dp/B0H78C37LG?lv=sh Target below https://www.target.com/p/clive-ba...871?clkid=",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "slickdeals-costco-members-3-pc-pyrex-durable-tempered-gl",
-    "title": "Costco Members: 3-Pc Pyrex Durable Tempered Glass Measuring Cup Set $14 + Free S&H",
-    "store": "Slickdeals",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 14,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20587167-pyrex-3-piece-measuring-cup-set-13-99-free-shipping-costco-com?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "https://www.costco.com/p/-/pyrex-.../100844444 $6 OFF $6 manufacturer's savings is valid 12/25/26. While supplies last. Limit 5 per member. Durable, Premium Tempered Glass Easy-to-Read...",
-    "editorialNote": "https://www.costco.com/p/-/pyrex-.../100844444 $6 OFF $6 manufacturer's savings is valid 12/25/26. While supplies last. Limit 5 per member. Durable, Premium Tempered Glass Easy-to-Read...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "walmart-stanley-quencher-2-0-30-oz-insulated-tumbler-for",
-    "title": "Stanley Quencher 2.0 30-oz. Insulated Tumbler for $20 + free shipping w/ $35",
-    "store": "Walmart",
+    "id": "amazon-120-ct-bestpresso-for-nespresso-original-coffee-p",
+    "title": "120-Ct Bestpresso for Nespresso Original Coffee Pods (Variety Pack) $15.95 & More w/ S&S",
+    "store": "Amazon",
     "network": "Daily Deal Feed",
     "category": "Home & Kitchen",
     "regions": [
@@ -257,8 +107,8 @@ window.DEALSNEST_DEALS = [
       "holiday"
     ],
     "currency": "$",
-    "image": "https://d.dlnws.com/64599/1798218998-stanley-the-quencher-h2-o-flowstate-30oz-twilight-tumbler-10-12551-425_af0ef64d-42a8-4995-a728-feb31.avif?h=250&amp;w=210",
-    "priceNow": 20,
+    "image": "",
+    "priceNow": 15.95,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -266,18 +116,48 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/Stanley-Quencher-2-0-30-oz-Insulated-Tumbler-for-20-free-shipping-w-35/22537915.html?iref=rss",
-    "summary": "Walmart has this Stanley Quencher 2.0 30-oz. tumbler for $20, down from $40. That's the all-time low at Amazon. It has double-wall vacuum insulation and a 3-position lid with a reusable straw, and it's dishwasher safe. S",
-    "editorialNote": "Walmart has this Stanley Quencher 2.0 30-oz. tumbler for $20, down from $40. That's the all-time low at Amazon. It has double-wall vacuum insulation and a 3-position lid with a reusable straw, and it's dishwasher safe. Shipping adds $6.99 or is free over $35. Buy Now at Walmart Features Holds 30 fl. oz. Double-wall vacuum insulation Made from recycled 18/8 stainless steel 3-position lid with rotating cover Includes a",
+    "affiliateUrl": "https://slickdeals.net/f/20572431-120-count-bestpresso-coffee-pods-for-nespresso-original-machines-various-flavors-15-96-w-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Update: This popular deal is still available. Bestpresso Store via Amazon has *120-Count Bestpresso for Nespresso Original Coffee Pods* (Variety Pack) on sale for $29.02 - $10.16 when you 'clip'...",
+    "editorialNote": "Update: This popular deal is still available. Bestpresso Store via Amazon has *120-Count Bestpresso for Nespresso Original Coffee Pods* (Variety Pack) on sale for $29.02 - $10.16 when you 'clip'...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "dealnews-the-cellar-flur-23-3-oz-red-wine-glasses-set-of",
-    "title": "The Cellar Flur 23.3-oz. Red Wine Glasses, Set of 4 for $25 + free shipping w/ $39",
-    "store": "Dealnews",
+    "id": "slickdeals-lefant-m5-pro-robot-self-emptying-23-000pa-va",
+    "title": "Lefant M5 Pro Robot Self Emptying 23,000Pa Vacuum & Mop Combo $260 + Free S&H",
+    "store": "Slickdeals",
+    "network": "Daily Deal Feed",
+    "category": "Software & SaaS",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 260,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20586366-lefant-m5-pro-robot-vacuum-mop-combo-23000pa-lidar-120-day-self-emptying-auto-mop-washing-station-259-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Lefant M5 Pro Robot Vacuum Mop Combo, 23000Pa, LiDAR, 120-Day Self-Emptying | Auto Mop Washing Station, Dual-Band WiFi, Robot Vacuum for Pet Hair, Robot Vacuum for Carpet, PSD 2.0 Avoidance, App...",
+    "editorialNote": "Lefant M5 Pro Robot Vacuum Mop Combo, 23000Pa, LiDAR, 120-Day Self-Emptying | Auto Mop Washing Station, Dual-Band WiFi, Robot Vacuum for Pet Hair, Robot Vacuum for Carpet, PSD 2.0 Avoidance, App...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-funwater-10-8-inflatable-stand-up-paddle-board-w-",
+    "title": "FunWater 10'8\" Inflatable Stand-Up Paddle Board w/ Accessories (2 Colors) $76 + Free S&H",
+    "store": "Amazon",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
     "regions": [
@@ -287,18 +167,138 @@ window.DEALSNEST_DEALS = [
       "holiday"
     ],
     "currency": "$",
-    "image": "https://d.dlnws.com/64599/1798218991-29186217_fpx.jpeg?h=250&amp;w=205",
-    "priceNow": 25,
+    "image": "",
+    "priceNow": 76,
     "priceOld": 0,
-    "discountPct": 50,
-    "badge": "50% Off",
+    "discountPct": 0,
+    "badge": "Daily Drop",
     "isSpotlight": false,
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/The-Cellar-Flur-23-3-oz-Red-Wine-Glasses-Set-of-4-for-25-free-shipping-w-39/22537914.html?iref=rss",
-    "summary": "This set of four The Cellar Flur red wine glasses is 50% off at Macy's, where it is sold as an exclusive. The crystal glasses are made in Germany, dishwasher safe, and hold 23.3 oz. each. Star Rewards members get free sh",
-    "editorialNote": "This set of four The Cellar Flur red wine glasses is 50% off at Macy's, where it is sold as an exclusive. The crystal glasses are made in Germany, dishwasher safe, and hold 23.3 oz. each. Star Rewards members get free shipping over $39 (it's free to join). Buy Now at Macy's Features Set of four stemmed Burgundy wine glasses Each glass holds 23.3 oz. Measures 8.7\"H x 3.4\" dia. Crystal glass, described as break resista",
+    "affiliateUrl": "https://slickdeals.net/f/20568117-funwater-10-8-inflatable-stand-up-paddle-board-w-accessories-various-75-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Update: This popular deal is still available. Toppaddleboard via Amazon has *FunWater 10'8\" Inflatable Stand-Up Paddle Board w/ Accessories* (2 Colors) on sale for $249.95 -$173.96 off when you...",
+    "editorialNote": "Update: This popular deal is still available. Toppaddleboard via Amazon has *FunWater 10'8\" Inflatable Stand-Up Paddle Board w/ Accessories* (2 Colors) on sale for $249.95 -$173.96 off when you...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "slickdeals-compustar-2-way-remote-car-starter-kit-w-smar",
+    "title": "Compustar 2-Way Remote Car Starter Kit w/ Smartphone Control $400 + Free S&H & Install",
+    "store": "Slickdeals",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 400,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20590245-compustar-csx5305s-kit-2-way-remote-starter-3-000-ft-range-smartphone-control-dronemobile-installation-included-black-399-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "https://www.bestbuy.com/product/c...ku/6613589",
+    "editorialNote": "https://www.bestbuy.com/product/c...ku/6613589",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-6-pk-dntorx-heavy-duty-double-wall-coat-hooks-2-c",
+    "title": "6-Pk Dntorx Heavy Duty Double Wall Coat Hooks (2 Colors) from $6",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Software & SaaS",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 6,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20580777-6-pack-dntorx-heavy-duty-double-wall-coat-hooks-black-7-01-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Sold by Dntorx via Amazon [amazon.com] has *6-Pack Dntorx Heavy Duty Double Wall Coat Hooks (Black)* on sale for $11.69 - $4.68 off when you apply promo code 4F6TRC48 at checkout = *$7.01*. Shipping...",
+    "editorialNote": "Sold by Dntorx via Amazon [amazon.com] has *6-Pack Dntorx Heavy Duty Double Wall Coat Hooks (Black)* on sale for $11.69 - $4.68 off when you apply promo code 4F6TRC48 at checkout = *$7.01*. Shipping...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-hell-s-kitchen-9-5-forged-steel-pfas-free-ceramic",
+    "title": "Hell's Kitchen 9.5\" Forged Steel PFAS-Free Ceramic Nonstick Frying Pan for $59 + free shipping",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Home & Kitchen",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "https://d.dlnws.com/64599/1798303390-514cjvbe8bl.jpg?h=250&amp;w=250",
+    "priceNow": 59,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://www.dealnews.com/Hells-Kitchen-9-5-Forged-Steel-PFAS-Free-Ceramic-Nonstick-Frying-Pan-for-59-free-shipping/22540196.html?iref=rss",
+    "summary": "At Amazon, this Hell's Kitchen 9.5\" frying pan is $59, down from $70. Price tracking shows $59 is $10 below the lowest new price on record. The pan has a forged steel body with a PFAS-free ceramic nonstick surface and is",
+    "editorialNote": "At Amazon, this Hell's Kitchen 9.5\" frying pan is $59, down from $70. Price tracking shows $59 is $10 below the lowest new price on record. The pan has a forged steel body with a PFAS-free ceramic nonstick surface and is oven safe to 500°F. Shipping is free. Buy Now at Amazon Features 9.5\" round frying pan with a 2.25-quart capacity Forged steel body with enamel fused on and a PFAS-free ceramic nonstick coating Oven ",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "home-depot-milwaukee-m18-fuel-gen-2-18v-mid-torque-brush",
+    "title": "Milwaukee M18 FUEL GEN-2 18V Mid-Torque Brushless Cordless 3/8\" Impact Wrench w/ Friction Ring & 5.0Ah Battery for $189 + free shipping",
+    "store": "Home Depot",
+    "network": "Daily Deal Feed",
+    "category": "Home & Kitchen",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "https://d.dlnws.com/64599/1798303220-milwaukee-impact-wrenches-2960-20-48-59-1850-64_1000.avif?h=250&amp;w=250",
+    "priceNow": 189,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://www.dealnews.com/Milwaukee-M18-FUEL-GEN-2-18-V-Mid-Torque-Brushless-Cordless-3-8-Impact-Wrench-w-Friction-Ring-5-0-Ah-Battery-for-189-free-shipping/22540195.html?iref=rss",
+    "summary": "This Milwaukee M18 FUEL Gen-2 mid-torque impact wrench with a 5.0Ah battery is $189 at Home Depot, down from $489. It's a Daily Deal, limited to three per order. The brushless 18V wrench has a 3/8\" drive, a friction ring",
+    "editorialNote": "This Milwaukee M18 FUEL Gen-2 mid-torque impact wrench with a 5.0Ah battery is $189 at Home Depot, down from $489. It's a Daily Deal, limited to three per order. The brushless 18V wrench has a 3/8\" drive, a friction ring, and 600 ft.-lbs. of torque. Buy Now at Home Depot Features 18V brushless cordless motor 3/8\" drive Up to 600 ft.-lbs. of torque Friction ring for holding sockets in place Includes a 5.0Ah battery",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
