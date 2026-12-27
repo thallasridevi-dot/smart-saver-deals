@@ -1,42 +1,12 @@
 /**
- * DealsNest Curated Deals Catalog (Auto-synced 2026-12-26)
+ * DealsNest Curated Deals Catalog (Auto-synced 2026-12-27)
  * ---------------------------------------------------------------------------
  * Managed via scripts/update-deals.mjs and .github/workflows/update-deals.yml
  */
 window.DEALSNEST_DEALS = [
   {
-    "id": "amazon-select-accts-12-pk-16-oz-c4-performance-zero-suga",
-    "title": "Select Accts: 12-Pk 16-Oz C4 Performance Zero Sugar Energy Drinks (Various) from $13.40 w/ S&S",
-    "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 13.4,
-    "priceOld": 0,
-    "discountPct": 35,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20563950-select-accts-12-pk-16-oz-c4-performance-zero-sugar-energy-drinks-various-from-13-40-w-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Amazon [amazon.com] has *12-Pack 16-Oz C4 Performance 200Mg Caffeine Zero Sugar Energy Drinks (Various)* on sale for $23.49 - 35% off when you 'clip' the coupon on product page [amazon.com] - 5% off...",
-    "editorialNote": "Amazon [amazon.com] has *12-Pack 16-Oz C4 Performance 200Mg Caffeine Zero Sugar Energy Drinks (Various)* on sale for $23.49 - 35% off when you 'clip' the coupon on product page [amazon.com] - 5% off...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "slickdeals-gillette-venus-razor-holiday-gift-sets-from-5",
-    "title": "Gillette/Venus Razor Holiday Gift Sets from $5 Free pickup ($10 minimum)",
+    "id": "slickdeals-walgreens-pickup-12-oz-thayers-witch-hazel-fa",
+    "title": "Walgreens Pickup: 12-Oz Thayers Witch Hazel Facial Toner w/ Aloe 2 for $1.60 (or Less) + Free Store Pickup on $10+",
     "store": "Slickdeals",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -48,7 +18,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 5,
+    "priceNow": 1.6,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -56,107 +26,17 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20590674-50-off-gillette-venus-razor-holiday-gift-sets-from-4-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Walgreens has *select Gillette/Venus Razor Holiday Gift Sets* on sale as listed below from *$4.99*. Choose free store pickup where stock permits ($10+ order required for pickup), otherwise *shipping...",
-    "editorialNote": "Walgreens has *select Gillette/Venus Razor Holiday Gift Sets* on sale as listed below from *$4.99*. Choose free store pickup where stock permits ($10+ order required for pickup), otherwise *shipping...",
+    "affiliateUrl": "https://slickdeals.net/f/20594493-thayers-witch-hazel-facial-toner-with-aloe-original-12-0-fl-oz-2-for-1-42-0-71-each?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "[list=1][*]Add two (2), Thayers Witch Hazel Facial Toner With Aloe Original, 12.0 fl oz [walgreens.com], priced at $6.79[*]Clip the $6 off 2 manufacturer's coupon[*]Clip the $3 off 1 monthly coupon...",
+    "editorialNote": "[list=1][*]Add two (2), Thayers Witch Hazel Facial Toner With Aloe Original, 12.0 fl oz [walgreens.com], priced at $6.79[*]Clip the $6 off 2 manufacturer's coupon[*]Clip the $3 off 1 monthly coupon...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-22-worcest-stainless-steel-freestanding-single-bo",
-    "title": "22\" Worcest Stainless Steel Freestanding Single Bowl Garage Sink $160 + Free S&H",
-    "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Software & SaaS",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 160,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20570757-22-worcest-freestanding-stainless-steel-utility-sink-159-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Update: This popular deal is still available. Worcest-US via Amazon has *22\" Worcest Stainless Steel Freestanding Single Bowl Garage Sink* for $199.99 - $40 when you apply promo code 3SNZP8K3 at...",
-    "editorialNote": "Update: This popular deal is still available. Worcest-US via Amazon has *22\" Worcest Stainless Steel Freestanding Single Bowl Garage Sink* for $199.99 - $40 when you apply promo code 3SNZP8K3 at...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-120-ct-bestpresso-for-nespresso-original-coffee-p",
-    "title": "120-Ct Bestpresso for Nespresso Original Coffee Pods (Variety Pack) $15.95 & More w/ S&S",
-    "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Home & Kitchen",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 15.95,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20572431-120-count-bestpresso-coffee-pods-for-nespresso-original-machines-various-flavors-15-96-w-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Update: This popular deal is still available. Bestpresso Store via Amazon has *120-Count Bestpresso for Nespresso Original Coffee Pods* (Variety Pack) on sale for $29.02 - $10.16 when you 'clip'...",
-    "editorialNote": "Update: This popular deal is still available. Bestpresso Store via Amazon has *120-Count Bestpresso for Nespresso Original Coffee Pods* (Variety Pack) on sale for $29.02 - $10.16 when you 'clip'...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "slickdeals-lefant-m5-pro-robot-self-emptying-23-000pa-va",
-    "title": "Lefant M5 Pro Robot Self Emptying 23,000Pa Vacuum & Mop Combo $260 + Free S&H",
-    "store": "Slickdeals",
-    "network": "Daily Deal Feed",
-    "category": "Software & SaaS",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 260,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20586366-lefant-m5-pro-robot-vacuum-mop-combo-23000pa-lidar-120-day-self-emptying-auto-mop-washing-station-259-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Lefant M5 Pro Robot Vacuum Mop Combo, 23000Pa, LiDAR, 120-Day Self-Emptying | Auto Mop Washing Station, Dual-Band WiFi, Robot Vacuum for Pet Hair, Robot Vacuum for Carpet, PSD 2.0 Avoidance, App...",
-    "editorialNote": "Lefant M5 Pro Robot Vacuum Mop Combo, 23000Pa, LiDAR, 120-Day Self-Emptying | Auto Mop Washing Station, Dual-Band WiFi, Robot Vacuum for Pet Hair, Robot Vacuum for Carpet, PSD 2.0 Avoidance, App...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-funwater-10-8-inflatable-stand-up-paddle-board-w-",
-    "title": "FunWater 10'8\" Inflatable Stand-Up Paddle Board w/ Accessories (2 Colors) $76 + Free S&H",
+    "id": "amazon-wolfbox-50a-j1772-hardwired-level-2-ev-charger-w-",
+    "title": "WOLFBOX 50A J1772 Hardwired Level 2 EV Charger w/ NEMA 14-50 Plug $249.40 + Free S&H",
     "store": "Amazon",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -168,7 +48,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 76,
+    "priceNow": 249.4,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -176,18 +56,18 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20568117-funwater-10-8-inflatable-stand-up-paddle-board-w-accessories-various-75-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Update: This popular deal is still available. Toppaddleboard via Amazon has *FunWater 10'8\" Inflatable Stand-Up Paddle Board w/ Accessories* (2 Colors) on sale for $249.95 -$173.96 off when you...",
-    "editorialNote": "Update: This popular deal is still available. Toppaddleboard via Amazon has *FunWater 10'8\" Inflatable Stand-Up Paddle Board w/ Accessories* (2 Colors) on sale for $249.95 -$173.96 off when you...",
+    "affiliateUrl": "https://slickdeals.net/f/20547972-prime-members-wolfbox-50a-j1772-hardwired-level-2-ev-charger-w-nema-14-50-plug-249-40-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "deal [amazon.com] *$249.40 + Free S/H* w/ code *WOLFBOX42*",
+    "editorialNote": "deal [amazon.com] *$249.40 + Free S/H* w/ code *WOLFBOX42*",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "slickdeals-compustar-2-way-remote-car-starter-kit-w-smar",
-    "title": "Compustar 2-Way Remote Car Starter Kit w/ Smartphone Control $400 + Free S&H & Install",
-    "store": "Slickdeals",
+    "id": "amazon-select-accounts-47-ct-cascade-free-clear-dishwash",
+    "title": "Select Accounts: 47-Ct Cascade Free & Clear Dishwasher Pods (Lemon Essence) $8.55 w/ S&S",
+    "store": "Amazon",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
     "regions": [
@@ -198,7 +78,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 400,
+    "priceNow": 8.55,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -206,17 +86,137 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20590245-compustar-csx5305s-kit-2-way-remote-starter-3-000-ft-range-smartphone-control-dronemobile-installation-included-black-399-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "https://www.bestbuy.com/product/c...ku/6613589",
-    "editorialNote": "https://www.bestbuy.com/product/c...ku/6613589",
+    "affiliateUrl": "https://slickdeals.net/f/20594373-47-count-cascade-free-clear-dishwasher-pods-lemon-essence-8-52-w-coupon-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Amazon has for *Select Accounts*: *47-Count Cascade Free & Clear Dishwasher Pods* (Lemon Essence, P_15220) on sale for $14.23 - $5 off when you 'clip' the coupon on the product page - $0.71 (5%) off...",
+    "editorialNote": "Amazon has for *Select Accounts*: *47-Count Cascade Free & Clear Dishwasher Pods* (Lemon Essence, P_15220) on sale for $14.23 - $5 off when you 'clip' the coupon on the product page - $0.71 (5%) off...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-6-pk-dntorx-heavy-duty-double-wall-coat-hooks-2-c",
-    "title": "6-Pk Dntorx Heavy Duty Double Wall Coat Hooks (2 Colors) from $6",
+    "id": "walmart-8-pc-hyper-tough-heavy-duty-t-handle-hex-key-set",
+    "title": "8-Pc Hyper Tough Heavy-Duty T-Handle Hex Key Set $23.75",
+    "store": "Walmart",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 23.75,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20593281-hyper-tough-8-piece-heavy-duty-t-handle-hex-key-set-23-74-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Walmart [walmart.com] has *Hyper Tough 8-Piece Heavy-Duty T-Handle Hex Key Set (HT59)* on sale for *$23.74*. Shipping is free w/ Walmart+ ($1 trial available [walmart.com]) or on orders $35+. ...",
+    "editorialNote": "Walmart [walmart.com] has *Hyper Tough 8-Piece Heavy-Duty T-Handle Hex Key Set (HT59)* on sale for *$23.74*. Shipping is free w/ Walmart+ ($1 trial available [walmart.com]) or on orders $35+. ...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-coostar-men-s-slip-on-canvas-loafers-3-colors-26",
+    "title": "Coostar Men's Slip On Canvas Loafers (3 colors) $26",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Fashion & Beauty",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 26,
+    "priceOld": 0,
+    "discountPct": 48,
+    "badge": "48% Off",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20579781-men-s-slip-on-canvas-loafers-arch-support-walking-orthopedic-shoes-w-promo-code-25-99-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "*Coostar Mens Slip On Canvas Loafers Arch Support Walking Orthopedic Shoes* [amazon.com] *Promo Code:* HBBJKGVO (48% off) *List Price:* $49.99 *Expires:* 2026-12-29 11:59 PM PST *Features:*...",
+    "editorialNote": "*Coostar Mens Slip On Canvas Loafers Arch Support Walking Orthopedic Shoes* [amazon.com] *Promo Code:* HBBJKGVO (48% off) *List Price:* $49.99 *Expires:* 2026-12-29 11:59 PM PST *Features:*...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "slickdeals-ono-hawaiian-bbq-restaurants-ca-az-pick-one-c",
+    "title": "Ono Hawaiian BBQ Restaurants (CA/AZ): 'Pick One' Chicken Aloha Plate $7 + Free Pickup",
+    "store": "Slickdeals",
+    "network": "Daily Deal Feed",
+    "category": "Software & SaaS",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 7,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20592573-ono-hawaiian-bbq-ca-az-pick-one-aloha-plates-7-free-pickup-valid-thru-01-10-27?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Ono Hawaiian BBQ (Restaurant Locator) is offering select *'Pick One' Chicken Aloha Plates* for *$7* when you apply online code HNY2027 during checkout. Select free pickup where available, otherwise...",
+    "editorialNote": "Ono Hawaiian BBQ (Restaurant Locator) is offering select *'Pick One' Chicken Aloha Plates* for *$7* when you apply online code HNY2027 during checkout. Select free pickup where available, otherwise...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-select-accts-12-pk-12-oz-mac-energy-proper-punch-",
+    "title": "Select Accts: 12-Pk 12-Oz MAC Energy Proper Punch Zero Sugar Energy Drink $8 w/ S&S",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 8,
+    "priceOld": 0,
+    "discountPct": 50,
+    "badge": "50% Off",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20585319-12-pack-12-oz-mac-energy-zero-sugar-energy-drinks-0-67-per-can-proper-punch-7-99-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Mac energy via Amazon [amazon.com] has *12-Pack 12-Oz Mac Energy Zero Sugar Energy Drinks ($0.67 per can, Proper Punch)* on sale for $19.99 - 50% off when you 'clip' the coupon on product page...",
+    "editorialNote": "Mac energy via Amazon [amazon.com] has *12-Pack 12-Oz Mac Energy Zero Sugar Energy Drinks ($0.67 per can, Proper Punch)* on sale for $19.99 - 50% off when you 'clip' the coupon on product page...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-3-port-wegear-100w-usb-c-foldable-gan-wall-charge",
+    "title": "3-Port wegear 100W USB-C Foldable GaN Wall Charger Block (2x USB-C, 1x USB-A) $16",
     "store": "Amazon",
     "network": "Daily Deal Feed",
     "category": "Software & SaaS",
@@ -228,7 +228,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 6,
+    "priceNow": 16,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -236,29 +236,30 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20580777-6-pack-dntorx-heavy-duty-double-wall-coat-hooks-black-7-01-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Sold by Dntorx via Amazon [amazon.com] has *6-Pack Dntorx Heavy Duty Double Wall Coat Hooks (Black)* on sale for $11.69 - $4.68 off when you apply promo code 4F6TRC48 at checkout = *$7.01*. Shipping...",
-    "editorialNote": "Sold by Dntorx via Amazon [amazon.com] has *6-Pack Dntorx Heavy Duty Double Wall Coat Hooks (Black)* on sale for $11.69 - $4.68 off when you apply promo code 4F6TRC48 at checkout = *$7.01*. Shipping...",
+    "affiliateUrl": "https://slickdeals.net/f/20491995-3-port-wegear-100w-usb-c-foldable-gan-wall-charger-block-2x-usb-c-1x-usb-a-16-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Lenovo Product Marketplace, Inc. via Amazon [amazon.com] has *wegear 100W 3-Port GaN USB-C Wall Charger* on sale for *$15.99 *when you apply promo code M4TUT0KW at checkout. *Shipping is free w/...",
+    "editorialNote": "Lenovo Product Marketplace, Inc. via Amazon [amazon.com] has *wegear 100W 3-Port GaN USB-C Wall Charger* on sale for *$15.99 *when you apply promo code M4TUT0KW at checkout. *Shipping is free w/...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-hell-s-kitchen-9-5-forged-steel-pfas-free-ceramic",
-    "title": "Hell's Kitchen 9.5\" Forged Steel PFAS-Free Ceramic Nonstick Frying Pan for $59 + free shipping",
+    "id": "amazon-handy-laundry-christmas-tree-storage-bag-for-10-f",
+    "title": "Handy Laundry Christmas Tree Storage Bag for $10 + free shipping w/ Prime",
     "store": "Amazon",
     "network": "Daily Deal Feed",
-    "category": "Home & Kitchen",
+    "category": "Fashion & Beauty",
     "regions": [
       "US"
     ],
     "seasons": [
-      "holiday"
+      "holiday",
+      "summer"
     ],
     "currency": "$",
-    "image": "https://d.dlnws.com/64599/1798303390-514cjvbe8bl.jpg?h=250&amp;w=250",
-    "priceNow": 59,
+    "image": "https://d.dlnws.com/64599/1798391669-9178qde98al.jpg?h=174&amp;w=250",
+    "priceNow": 10,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -266,29 +267,31 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/Hells-Kitchen-9-5-Forged-Steel-PFAS-Free-Ceramic-Nonstick-Frying-Pan-for-59-free-shipping/22540196.html?iref=rss",
-    "summary": "At Amazon, this Hell's Kitchen 9.5\" frying pan is $59, down from $70. Price tracking shows $59 is $10 below the lowest new price on record. The pan has a forged steel body with a PFAS-free ceramic nonstick surface and is",
-    "editorialNote": "At Amazon, this Hell's Kitchen 9.5\" frying pan is $59, down from $70. Price tracking shows $59 is $10 below the lowest new price on record. The pan has a forged steel body with a PFAS-free ceramic nonstick surface and is oven safe to 500°F. Shipping is free. Buy Now at Amazon Features 9.5\" round frying pan with a 2.25-quart capacity Forged steel body with enamel fused on and a PFAS-free ceramic nonstick coating Oven ",
+    "affiliateUrl": "https://www.dealnews.com/Handy-Laundry-Christmas-Tree-Storage-Bag-for-10-free-shipping-w-Prime/22542597.html?iref=rss",
+    "summary": "At Amazon, this Handy Laundry Christmas tree storage bag is $10, down from $16. That is $4 below the 90-day average tracked by Keepa. Shipping is free for Prime members. Buy Now at Amazon Features Fits artificial trees u",
+    "editorialNote": "At Amazon, this Handy Laundry Christmas tree storage bag is $10, down from $16. That is $4 below the 90-day average tracked by Keepa. Shipping is free for Prime members. Buy Now at Amazon Features Fits artificial trees up to 7.5 ft. Double-pull zipper for opening and loading Multiple handles for carrying or pulling Tarp-like material that holds its shape when filled Protects against dust, moisture, and pests Leaves r",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "home-depot-milwaukee-m18-fuel-gen-2-18v-mid-torque-brush",
-    "title": "Milwaukee M18 FUEL GEN-2 18V Mid-Torque Brushless Cordless 3/8\" Impact Wrench w/ Friction Ring & 5.0Ah Battery for $189 + free shipping",
-    "store": "Home Depot",
+    "id": "amazon-2500a-12v-portable-jump-starter-for-up-to-8l-gas-",
+    "title": "2500A 12V Portable Jump Starter for up to 8L Gas or 6L Diesel Engines for $24 + free shipping w/ Prime",
+    "store": "Amazon",
     "network": "Daily Deal Feed",
-    "category": "Home & Kitchen",
+    "category": "Software & SaaS",
     "regions": [
       "US"
     ],
     "seasons": [
-      "holiday"
+      "holiday",
+      "summer",
+      "winter"
     ],
     "currency": "$",
-    "image": "https://d.dlnws.com/64599/1798303220-milwaukee-impact-wrenches-2960-20-48-59-1850-64_1000.avif?h=250&amp;w=250",
-    "priceNow": 189,
+    "image": "https://d.dlnws.com/64599/1798122861-71qvdfy2i0l-ac_sl1500-1.avif?h=249&amp;w=250",
+    "priceNow": 24,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -296,9 +299,9 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/Milwaukee-M18-FUEL-GEN-2-18-V-Mid-Torque-Brushless-Cordless-3-8-Impact-Wrench-w-Friction-Ring-5-0-Ah-Battery-for-189-free-shipping/22540195.html?iref=rss",
-    "summary": "This Milwaukee M18 FUEL Gen-2 mid-torque impact wrench with a 5.0Ah battery is $189 at Home Depot, down from $489. It's a Daily Deal, limited to three per order. The brushless 18V wrench has a 3/8\" drive, a friction ring",
-    "editorialNote": "This Milwaukee M18 FUEL Gen-2 mid-torque impact wrench with a 5.0Ah battery is $189 at Home Depot, down from $489. It's a Daily Deal, limited to three per order. The brushless 18V wrench has a 3/8\" drive, a friction ring, and 600 ft.-lbs. of torque. Buy Now at Home Depot Features 18V brushless cordless motor 3/8\" drive Up to 600 ft.-lbs. of torque Friction ring for holding sockets in place Includes a 5.0Ah battery",
+    "affiliateUrl": "https://www.dealnews.com/2500-A-12-V-Portable-Jump-Starter-for-up-to-8-L-Gas-or-6-L-Diesel-Engines-for-24-free-shipping-w-Prime/22535382.html?iref=rss",
+    "summary": "Handy for anyone who's dealt with a dead battery in winter, this jump starter handles gas engines up to 8.0L or diesel up to 6.0L, so it covers most cars and trucks. At $23.77, that's $26.18 (about 52%) off the $49.95 li",
+    "editorialNote": "Handy for anyone who's dealt with a dead battery in winter, this jump starter handles gas engines up to 8.0L or diesel up to 6.0L, so it covers most cars and trucks. At $23.77, that's $26.18 (about 52%) off the $49.95 list price. Apply coupon code \"JGK15P2611\" for a savings of $26.18. Buy Now at Amazon",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
