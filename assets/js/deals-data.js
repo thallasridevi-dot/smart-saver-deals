@@ -1,84 +1,56 @@
 /**
- * DealsNest Curated Deals Catalog (Auto-synced 2026-12-27)
+ * DealsNest Curated Deals Catalog (Auto-synced 2026-12-28)
  * ---------------------------------------------------------------------------
  * Managed via scripts/update-deals.mjs and .github/workflows/update-deals.yml
  */
 window.DEALSNEST_DEALS = [
   {
-    "id": "slickdeals-walgreens-pickup-12-oz-thayers-witch-hazel-fa",
-    "title": "Walgreens Pickup: 12-Oz Thayers Witch Hazel Facial Toner w/ Aloe 2 for $1.60 (or Less) + Free Store Pickup on $10+",
-    "store": "Slickdeals",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 1.6,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20594493-thayers-witch-hazel-facial-toner-with-aloe-original-12-0-fl-oz-2-for-1-42-0-71-each?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "[list=1][*]Add two (2), Thayers Witch Hazel Facial Toner With Aloe Original, 12.0 fl oz [walgreens.com], priced at $6.79[*]Clip the $6 off 2 manufacturer's coupon[*]Clip the $3 off 1 monthly coupon...",
-    "editorialNote": "[list=1][*]Add two (2), Thayers Witch Hazel Facial Toner With Aloe Original, 12.0 fl oz [walgreens.com], priced at $6.79[*]Clip the $6 off 2 manufacturer's coupon[*]Clip the $3 off 1 monthly coupon...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-wolfbox-50a-j1772-hardwired-level-2-ev-charger-w-",
-    "title": "WOLFBOX 50A J1772 Hardwired Level 2 EV Charger w/ NEMA 14-50 Plug $249.40 + Free S&H",
+    "id": "amazon-yorwhin-desktop-punching-bag-various-7-50",
+    "title": "YORWHIN Desktop Punching Bag (Various) $7.50",
     "store": "Amazon",
     "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
+    "category": "Software & SaaS",
     "regions": [
       "US"
     ],
     "seasons": [
-      "holiday"
+      "holiday",
+      "summer"
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 249.4,
+    "priceNow": 7.5,
     "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
+    "discountPct": 50,
+    "badge": "50% Off",
     "isSpotlight": false,
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20547972-prime-members-wolfbox-50a-j1772-hardwired-level-2-ev-charger-w-nema-14-50-plug-249-40-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "deal [amazon.com] *$249.40 + Free S/H* w/ code *WOLFBOX42*",
-    "editorialNote": "deal [amazon.com] *$249.40 + Free S/H* w/ code *WOLFBOX42*",
+    "affiliateUrl": "https://slickdeals.net/f/20588406-yorwhin-desktop-punching-bag-various-7-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "nicetiming via Amazon [amazon.com] has *YORWHIN Desktop Punching Bag* on sale for $14.98 - *50% off* when you apply promo code TJ6RIX9M at checkout = *$7.49*. Shipping is free w/ Prime or on orders...",
+    "editorialNote": "nicetiming via Amazon [amazon.com] has *YORWHIN Desktop Punching Bag* on sale for $14.98 - *50% off* when you apply promo code TJ6RIX9M at checkout = *$7.49*. Shipping is free w/ Prime or on orders...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-select-accounts-47-ct-cascade-free-clear-dishwash",
-    "title": "Select Accounts: 47-Ct Cascade Free & Clear Dishwasher Pods (Lemon Essence) $8.55 w/ S&S",
+    "id": "amazon-prime-ivanky-8-in-1-4k-144hz-docking-station-for-",
+    "title": "Prime: iVANKY 8-in-1 4K@144Hz Docking Station for ROG Ally X/Legion Go/MSI Claw $30 + Free S&H",
     "store": "Amazon",
     "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
+    "category": "Gaming",
     "regions": [
       "US"
     ],
     "seasons": [
-      "holiday"
+      "holiday",
+      "summer"
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 8.55,
+    "priceNow": 30,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -86,80 +58,50 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20594373-47-count-cascade-free-clear-dishwasher-pods-lemon-essence-8-52-w-coupon-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Amazon has for *Select Accounts*: *47-Count Cascade Free & Clear Dishwasher Pods* (Lemon Essence, P_15220) on sale for $14.23 - $5 off when you 'clip' the coupon on the product page - $0.71 (5%) off...",
-    "editorialNote": "Amazon has for *Select Accounts*: *47-Count Cascade Free & Clear Dishwasher Pods* (Lemon Essence, P_15220) on sale for $14.23 - $5 off when you 'clip' the coupon on the product page - $0.71 (5%) off...",
+    "affiliateUrl": "https://slickdeals.net/f/20569728-ivanky-4k-144hz-steam-deck-dock-w-65w-adapter-asus-rog-ally-x-legion-go-msi-claw-30-free-shipping-w-prime-or-orders-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "iVANKY Technologies via Amazon [amazon.com] has iVANKY 4K@144Hz Steam Deck Dock w/ 65W Adapter ( ASUS ROG Ally X/Legion Go/MSI Claw) on sale for $29.99 w/ code *E7M853EZ* at checkout. Shipping is...",
+    "editorialNote": "iVANKY Technologies via Amazon [amazon.com] has iVANKY 4K@144Hz Steam Deck Dock w/ 65W Adapter ( ASUS ROG Ally X/Legion Go/MSI Claw) on sale for $29.99 w/ code *E7M853EZ* at checkout. Shipping is...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "walmart-8-pc-hyper-tough-heavy-duty-t-handle-hex-key-set",
-    "title": "8-Pc Hyper Tough Heavy-Duty T-Handle Hex Key Set $23.75",
-    "store": "Walmart",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 23.75,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20593281-hyper-tough-8-piece-heavy-duty-t-handle-hex-key-set-23-74-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Walmart [walmart.com] has *Hyper Tough 8-Piece Heavy-Duty T-Handle Hex Key Set (HT59)* on sale for *$23.74*. Shipping is free w/ Walmart+ ($1 trial available [walmart.com]) or on orders $35+. ...",
-    "editorialNote": "Walmart [walmart.com] has *Hyper Tough 8-Piece Heavy-Duty T-Handle Hex Key Set (HT59)* on sale for *$23.74*. Shipping is free w/ Walmart+ ($1 trial available [walmart.com]) or on orders $35+. ...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-coostar-men-s-slip-on-canvas-loafers-3-colors-26",
-    "title": "Coostar Men's Slip On Canvas Loafers (3 colors) $26",
-    "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Fashion & Beauty",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 26,
-    "priceOld": 0,
-    "discountPct": 48,
-    "badge": "48% Off",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20579781-men-s-slip-on-canvas-loafers-arch-support-walking-orthopedic-shoes-w-promo-code-25-99-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "*Coostar Mens Slip On Canvas Loafers Arch Support Walking Orthopedic Shoes* [amazon.com] *Promo Code:* HBBJKGVO (48% off) *List Price:* $49.99 *Expires:* 2026-12-29 11:59 PM PST *Features:*...",
-    "editorialNote": "*Coostar Mens Slip On Canvas Loafers Arch Support Walking Orthopedic Shoes* [amazon.com] *Promo Code:* HBBJKGVO (48% off) *List Price:* $49.99 *Expires:* 2026-12-29 11:59 PM PST *Features:*...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "slickdeals-ono-hawaiian-bbq-restaurants-ca-az-pick-one-c",
-    "title": "Ono Hawaiian BBQ Restaurants (CA/AZ): 'Pick One' Chicken Aloha Plate $7 + Free Pickup",
+    "id": "slickdeals-pit-viper-polarized-non-polarized-sunglasses-",
+    "title": "Pit Viper Polarized & Non Polarized Sunglasses (Various Styles) from $39 + Free S&H",
     "store": "Slickdeals",
     "network": "Daily Deal Feed",
     "category": "Software & SaaS",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 39,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20568261-pit-viper-polarized-non-polarized-sunglasses-from-39-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Eyedictive [eyedictive.com] has Pit Viper Polarized & Non Polarized Sunglasses on sale from $39 when you apply coupon code *FR37CCB20* at checkout. *Shipping is free.* *Available*[LIST][*]Pit...",
+    "editorialNote": "Eyedictive [eyedictive.com] has Pit Viper Polarized & Non Polarized Sunglasses on sale from $39 when you apply coupon code *FR37CCB20* at checkout. *Shipping is free.* *Available*[LIST][*]Pit...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-lifewit-food-contanier-lid-kitchen-cabinet-organi",
+    "title": "Lifewit Food Contanier Lid Kitchen Cabinet Organizer w/ Adjustable Dividers (Medium) $7",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Home & Kitchen",
     "regions": [
       "US"
     ],
@@ -176,17 +118,47 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20592573-ono-hawaiian-bbq-ca-az-pick-one-aloha-plates-7-free-pickup-valid-thru-01-10-27?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Ono Hawaiian BBQ (Restaurant Locator) is offering select *'Pick One' Chicken Aloha Plates* for *$7* when you apply online code HNY2027 during checkout. Select free pickup where available, otherwise...",
-    "editorialNote": "Ono Hawaiian BBQ (Restaurant Locator) is offering select *'Pick One' Chicken Aloha Plates* for *$7* when you apply online code HNY2027 during checkout. Select free pickup where available, otherwise...",
+    "affiliateUrl": "https://slickdeals.net/f/20599350-lifewit-food-contanier-lid-kitchen-cabinet-organizer-7-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "deal [amazon.com] *$7 @ Amazon* w/ code *KWCBB4F6*",
+    "editorialNote": "deal [amazon.com] *$7 @ Amazon* w/ code *KWCBB4F6*",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-select-accts-12-pk-12-oz-mac-energy-proper-punch-",
-    "title": "Select Accts: 12-Pk 12-Oz MAC Energy Proper Punch Zero Sugar Energy Drink $8 w/ S&S",
+    "id": "slickdeals-merrell-sale-select-shoes-apparel-up-to-50-of",
+    "title": "Merrell Sale: Select Shoes & Apparel Up to 50% Off + 40% Off + Free S&H on $75+",
+    "store": "Slickdeals",
+    "network": "Daily Deal Feed",
+    "category": "Software & SaaS",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 75,
+    "priceOld": 0,
+    "discountPct": 50,
+    "badge": "50% Off",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20588826-merrell-sale-select-shoes-apparel-up-to-50-off-40-off-free-s-h-on-75?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Up to 50% Off + Extra 40% Off: Merrell End-of-Season Sale Apply code *EXTRA40* at checkout to get extra 40% off. Use the filter above to select your size. Shipping is free on $75+ orders. ...",
+    "editorialNote": "Up to 50% Off + Extra 40% Off: Merrell End-of-Season Sale Apply code *EXTRA40* at checkout to get extra 40% off. Use the filter above to select your size. Shipping is free on $75+ orders. ...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-select-accs-10-pk-5-oz-sweetarts-original-candy-t",
+    "title": "Select Accs: 10-Pk 5-Oz SweeTARTS Original Candy Theater Boxes $7.50 w/ S&S",
     "store": "Amazon",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -198,58 +170,28 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 8,
+    "priceNow": 7.5,
     "priceOld": 0,
-    "discountPct": 50,
-    "badge": "50% Off",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20585319-12-pack-12-oz-mac-energy-zero-sugar-energy-drinks-0-67-per-can-proper-punch-7-99-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Mac energy via Amazon [amazon.com] has *12-Pack 12-Oz Mac Energy Zero Sugar Energy Drinks ($0.67 per can, Proper Punch)* on sale for $19.99 - 50% off when you 'clip' the coupon on product page...",
-    "editorialNote": "Mac energy via Amazon [amazon.com] has *12-Pack 12-Oz Mac Energy Zero Sugar Energy Drinks ($0.67 per can, Proper Punch)* on sale for $19.99 - 50% off when you 'clip' the coupon on product page...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-3-port-wegear-100w-usb-c-foldable-gan-wall-charge",
-    "title": "3-Port wegear 100W USB-C Foldable GaN Wall Charger Block (2x USB-C, 1x USB-A) $16",
-    "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Software & SaaS",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 16,
-    "priceOld": 0,
-    "discountPct": 0,
+    "discountPct": 20,
     "badge": "Daily Drop",
     "isSpotlight": false,
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20491995-3-port-wegear-100w-usb-c-foldable-gan-wall-charger-block-2x-usb-c-1x-usb-a-16-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Lenovo Product Marketplace, Inc. via Amazon [amazon.com] has *wegear 100W 3-Port GaN USB-C Wall Charger* on sale for *$15.99 *when you apply promo code M4TUT0KW at checkout. *Shipping is free w/...",
-    "editorialNote": "Lenovo Product Marketplace, Inc. via Amazon [amazon.com] has *wegear 100W 3-Port GaN USB-C Wall Charger* on sale for *$15.99 *when you apply promo code M4TUT0KW at checkout. *Shipping is free w/...",
+    "affiliateUrl": "https://slickdeals.net/f/20598390-10-pack-5-oz-sweetarts-original-candy-theater-boxes-7-50-w-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Amazon [amazon.com] has *10-Pack 5-Oz SweeTARTS Original Candy Theater Boxes* on sale for $10.00 - $2.00 when you 'clip' the 20% off Subscribe & Save coupon [amazon.com] on the product page - $0.50...",
+    "editorialNote": "Amazon [amazon.com] has *10-Pack 5-Oz SweeTARTS Original Candy Theater Boxes* on sale for $10.00 - $2.00 when you 'clip' the 20% off Subscribe & Save coupon [amazon.com] on the product page - $0.50...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-handy-laundry-christmas-tree-storage-bag-for-10-f",
-    "title": "Handy Laundry Christmas Tree Storage Bag for $10 + free shipping w/ Prime",
+    "id": "amazon-veracosy-men-s-memory-foam-slippers-gray-blue-siz",
+    "title": "VeraCosy Men's Memory Foam Slippers (Gray/Blue): Size 9-10.5 $14, Size 11-12 $11.45",
     "store": "Amazon",
     "network": "Daily Deal Feed",
-    "category": "Fashion & Beauty",
+    "category": "Tech & Electronics",
     "regions": [
       "US"
     ],
@@ -258,8 +200,8 @@ window.DEALSNEST_DEALS = [
       "summer"
     ],
     "currency": "$",
-    "image": "https://d.dlnws.com/64599/1798391669-9178qde98al.jpg?h=174&amp;w=250",
-    "priceNow": 10,
+    "image": "",
+    "priceNow": 14,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -267,17 +209,48 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/Handy-Laundry-Christmas-Tree-Storage-Bag-for-10-free-shipping-w-Prime/22542597.html?iref=rss",
-    "summary": "At Amazon, this Handy Laundry Christmas tree storage bag is $10, down from $16. That is $4 below the 90-day average tracked by Keepa. Shipping is free for Prime members. Buy Now at Amazon Features Fits artificial trees u",
-    "editorialNote": "At Amazon, this Handy Laundry Christmas tree storage bag is $10, down from $16. That is $4 below the 90-day average tracked by Keepa. Shipping is free for Prime members. Buy Now at Amazon Features Fits artificial trees up to 7.5 ft. Double-pull zipper for opening and loading Multiple handles for carrying or pulling Tarp-like material that holds its shape when filled Protects against dust, moisture, and pests Leaves r",
+    "affiliateUrl": "https://slickdeals.net/f/20576085-veracosy-men-s-memory-foam-slippers-gray-blue-size-9-10-5-14-size-11-12-11-45?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Cumulus Clogs via Amazon has *VeraCosy Men's Two-Tone Memory Foam House Slippers* (Limited Sizes, Dark Gray/Blue) on sale *from $11.46*. *Shipping is free* with Prime or on $35+ orders. Thanks to...",
+    "editorialNote": "Cumulus Clogs via Amazon has *VeraCosy Men's Two-Tone Memory Foam House Slippers* (Limited Sizes, Dark Gray/Blue) on sale *from $11.46*. *Shipping is free* with Prime or on $35+ orders. Thanks to...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-2500a-12v-portable-jump-starter-for-up-to-8l-gas-",
-    "title": "2500A 12V Portable Jump Starter for up to 8L Gas or 6L Diesel Engines for $24 + free shipping w/ Prime",
+    "id": "slickdeals-merrell-men-s-winter-moc-3-slip-on-shoes-vari",
+    "title": "Merrell Men's Winter Moc 3 Slip-On Shoes (Various) $43.20 + Free S&H on $75+",
+    "store": "Slickdeals",
+    "network": "Daily Deal Feed",
+    "category": "Software & SaaS",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday",
+      "winter"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 43.2,
+    "priceOld": 0,
+    "discountPct": 40,
+    "badge": "40% Off",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20570301-merrell-men-s-winter-moc-3-slip-on-shoes-gunsmoke-43-19-free-shipping-75?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Merrell [merrell.com] has *Merrell Men's Winter Moc 3 Slip-On Shoes (Gunsmoke)* on sale for $71.99 - 40% off when you apply promo code *EXTRA40* at checkout = *$43.19*. Shipping is free on $75+.",
+    "editorialNote": "Merrell [merrell.com] has *Merrell Men's Winter Moc 3 Slip-On Shoes (Gunsmoke)* on sale for $71.99 - 40% off when you apply promo code *EXTRA40* at checkout = *$43.19*. Shipping is free on $75+.",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-wolfbox-hyperflow19-cordless-tire-inflator-and-ai",
+    "title": "Wolfbox HyperFlow19 Cordless Tire Inflator and Air Compressor for $30 + free shipping w/ Prime",
     "store": "Amazon",
     "network": "Daily Deal Feed",
     "category": "Software & SaaS",
@@ -286,12 +259,11 @@ window.DEALSNEST_DEALS = [
     ],
     "seasons": [
       "holiday",
-      "summer",
-      "winter"
+      "summer"
     ],
     "currency": "$",
-    "image": "https://d.dlnws.com/64599/1798122861-71qvdfy2i0l-ac_sl1500-1.avif?h=249&amp;w=250",
-    "priceNow": 24,
+    "image": "https://d.dlnws.com/64599/1788508682-draftworks_img_3b7h7c653bcm1afkoem.jpeg?h=250&amp;w=250",
+    "priceNow": 30,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -299,9 +271,39 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/2500-A-12-V-Portable-Jump-Starter-for-up-to-8-L-Gas-or-6-L-Diesel-Engines-for-24-free-shipping-w-Prime/22535382.html?iref=rss",
-    "summary": "Handy for anyone who's dealt with a dead battery in winter, this jump starter handles gas engines up to 8.0L or diesel up to 6.0L, so it covers most cars and trucks. At $23.77, that's $26.18 (about 52%) off the $49.95 li",
-    "editorialNote": "Handy for anyone who's dealt with a dead battery in winter, this jump starter handles gas engines up to 8.0L or diesel up to 6.0L, so it covers most cars and trucks. At $23.77, that's $26.18 (about 52%) off the $49.95 list price. Apply coupon code \"JGK15P2611\" for a savings of $26.18. Buy Now at Amazon",
+    "affiliateUrl": "https://www.dealnews.com/products/Wolfbox/Wolfbox-Hyper-Flow19-Cordless-Tire-Inflator-Portable-Air-Compressor/530572.html?iref=rss",
+    "summary": "Handy for keeping in your trunk or garage for quick tire top-offs without hunting for an outlet, since it runs cordless and shuts off automatically at your set PSI, and it's $39.90 off the $69.99 list price right now. Ap",
+    "editorialNote": "Handy for keeping in your trunk or garage for quick tire top-offs without hunting for an outlet, since it runs cordless and shuts off automatically at your set PSI, and it's $39.90 off the $69.99 list price right now. Apply coupon code \"MXBJT25H\" for a savings of $39.90. Buy Now at Amazon Features Inflates tire in 60 seconds Precision pressure accuracy within 1 PSI Inflates 9 tires per single charge Automatic shutoff",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "dealnews-milwaukee-ream-punch-10-forged-alloy-steel-hex-",
+    "title": "Milwaukee Ream & Punch 10\" Forged Alloy Steel Hex Jaw Pliers for $17 + free shipping w/ $50",
+    "store": "Dealnews",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "https://d.dlnws.com/64599/1798492207-product-trimmed.jpg?h=59&amp;w=250",
+    "priceNow": 17,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://www.dealnews.com/Milwaukee-Ream-Punch-10-Forged-Alloy-Steel-Hex-Jaw-Pliers-for-17-free-shipping-w-50/22545955.html?iref=rss",
+    "summary": "Ace Rewards members pay $16.99 for these Milwaukee Ream & Punch pliers.&nbsp; Plus, members get free shipping with orders of $50 or more (it's free to join).&nbsp; You'd pay $21 elsewhere.&nbsp; Pickup may also be availa",
+    "editorialNote": "Ace Rewards members pay $16.99 for these Milwaukee Ream & Punch pliers.&nbsp; Plus, members get free shipping with orders of $50 or more (it's free to join).&nbsp; You'd pay $21 elsewhere.&nbsp; Pickup may also be available.&nbsp;&nbsp; Buy Now at Ace Hardware",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
