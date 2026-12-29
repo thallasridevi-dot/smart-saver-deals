@@ -1,56 +1,24 @@
 /**
- * DealsNest Curated Deals Catalog (Auto-synced 2026-12-28)
+ * DealsNest Curated Deals Catalog (Auto-synced 2026-12-29)
  * ---------------------------------------------------------------------------
  * Managed via scripts/update-deals.mjs and .github/workflows/update-deals.yml
  */
 window.DEALSNEST_DEALS = [
   {
-    "id": "amazon-yorwhin-desktop-punching-bag-various-7-50",
-    "title": "YORWHIN Desktop Punching Bag (Various) $7.50",
-    "store": "Amazon",
+    "id": "slickdeals-dyson-v8-cyclone-cordless-vacuum-w-car-cleani",
+    "title": "Dyson V8 Cyclone Cordless Vacuum w/ Car Cleaning Kit + Dyson Cool CF1 Fan $300 + Free S&H",
+    "store": "Slickdeals",
     "network": "Daily Deal Feed",
-    "category": "Software & SaaS",
+    "category": "Home & Kitchen",
     "regions": [
       "US"
     ],
     "seasons": [
-      "holiday",
-      "summer"
+      "holiday"
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 7.5,
-    "priceOld": 0,
-    "discountPct": 50,
-    "badge": "50% Off",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20588406-yorwhin-desktop-punching-bag-various-7-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "nicetiming via Amazon [amazon.com] has *YORWHIN Desktop Punching Bag* on sale for $14.98 - *50% off* when you apply promo code TJ6RIX9M at checkout = *$7.49*. Shipping is free w/ Prime or on orders...",
-    "editorialNote": "nicetiming via Amazon [amazon.com] has *YORWHIN Desktop Punching Bag* on sale for $14.98 - *50% off* when you apply promo code TJ6RIX9M at checkout = *$7.49*. Shipping is free w/ Prime or on orders...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-prime-ivanky-8-in-1-4k-144hz-docking-station-for-",
-    "title": "Prime: iVANKY 8-in-1 4K@144Hz Docking Station for ROG Ally X/Legion Go/MSI Claw $30 + Free S&H",
-    "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Gaming",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday",
-      "summer"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 30,
+    "priceNow": 300,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -58,18 +26,18 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20569728-ivanky-4k-144hz-steam-deck-dock-w-65w-adapter-asus-rog-ally-x-legion-go-msi-claw-30-free-shipping-w-prime-or-orders-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "iVANKY Technologies via Amazon [amazon.com] has iVANKY 4K@144Hz Steam Deck Dock w/ 65W Adapter ( ASUS ROG Ally X/Legion Go/MSI Claw) on sale for $29.99 w/ code *E7M853EZ* at checkout. Shipping is...",
-    "editorialNote": "iVANKY Technologies via Amazon [amazon.com] has iVANKY 4K@144Hz Steam Deck Dock w/ 65W Adapter ( ASUS ROG Ally X/Legion Go/MSI Claw) on sale for $29.99 w/ code *E7M853EZ* at checkout. Shipping is...",
+    "affiliateUrl": "https://slickdeals.net/f/20602680-free-receive-dyson-cool-cf1-fan-with-purchase-of-dyson-v8-cyclone-car-cleaning-kit-cordless-vacuum-299?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Dyson V8 Cyclone with Car Cleaning Kit for $299.99 and add the Dyson Cool CF1 Fan as your FREE gift in your basket! https://www.dyson.com/vacuum-clea...nblocked_1",
+    "editorialNote": "Dyson V8 Cyclone with Car Cleaning Kit for $299.99 and add the Dyson Cool CF1 Fan as your FREE gift in your basket! https://www.dyson.com/vacuum-clea...nblocked_1",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "slickdeals-pit-viper-polarized-non-polarized-sunglasses-",
-    "title": "Pit Viper Polarized & Non Polarized Sunglasses (Various Styles) from $39 + Free S&H",
-    "store": "Slickdeals",
+    "id": "newegg-100-microsoft-xbox-egift-card-email-delivery-85",
+    "title": "$100 Microsoft Xbox eGift Card (Email Delivery) $85",
+    "store": "Newegg",
     "network": "Daily Deal Feed",
     "category": "Software & SaaS",
     "regions": [
@@ -80,7 +48,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 39,
+    "priceNow": 100,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -88,17 +56,168 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20568261-pit-viper-polarized-non-polarized-sunglasses-from-39-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Eyedictive [eyedictive.com] has Pit Viper Polarized & Non Polarized Sunglasses on sale from $39 when you apply coupon code *FR37CCB20* at checkout. *Shipping is free.* *Available*[LIST][*]Pit...",
-    "editorialNote": "Eyedictive [eyedictive.com] has Pit Viper Polarized & Non Polarized Sunglasses on sale from $39 when you apply coupon code *FR37CCB20* at checkout. *Shipping is free.* *Available*[LIST][*]Pit...",
+    "affiliateUrl": "https://slickdeals.net/f/20602959-85-xbox-100-gift-card-email-delivery-newegg?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Newegg has *$100 Microsoft Xbox eGift Card* (Email Delivery) on sale for $100 - Extra $15 Off (discount will automatically apply in cart) = *$85*. Thanks to community member *tunabreath* for...",
+    "editorialNote": "Newegg has *$100 Microsoft Xbox eGift Card* (Email Delivery) on sale for $100 - Extra $15 Off (discount will automatically apply in cart) = *$85*. Thanks to community member *tunabreath* for...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-lifewit-food-contanier-lid-kitchen-cabinet-organi",
-    "title": "Lifewit Food Contanier Lid Kitchen Cabinet Organizer w/ Adjustable Dividers (Medium) $7",
+    "id": "slickdeals-select-home-kitchen-products-oou-manual-stain",
+    "title": "Select Home & Kitchen Products: OOU Manual Stainless Steel Can Opener $8 & More + Free S/H for Prime Members",
+    "store": "Slickdeals",
+    "network": "Daily Deal Feed",
+    "category": "Home & Kitchen",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday",
+      "summer"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 8,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20597499-woot-hexclad-kitchenaid-more-kitchen-items-starting-from-7-99-f-s-with-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Woot [woot.com] has *Woot! HexClad, KitchenAid & More Kitchen Items: Starting from $7.99.* Log in with your Prime account to receive free shipping; otherwise, it is a $6 flat fee. *Example Deals:...",
+    "editorialNote": "Woot [woot.com] has *Woot! HexClad, KitchenAid & More Kitchen Items: Starting from $7.99.* Log in with your Prime account to receive free shipping; otherwise, it is a $6 flat fee. *Example Deals:...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-anker-universal-100w-gan-usb-c-travel-charger-w-s",
+    "title": "Anker Universal 100W GaN USB-C Travel Charger w/ Smart Display (No AC Outlet) $60 + Free S&H",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Travel",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 60,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20598075-59-99-anker-universal-charger-100w-gan-usb-c-travel-fast-charging-no-ac-outlet-no-au-plug-1-pack-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "AnkerDirect via Amazon has *Anker 4-Port Universal 100W GaN USB-C Travel Fast Charger w/ Smart Display* (No AC Outlet, A140A) for *$59.99*. *Shipping is free*. Thanks to community member...",
+    "editorialNote": "AnkerDirect via Amazon has *Anker 4-Port Universal 100W GaN USB-C Travel Fast Charger w/ Smart Display* (No AC Outlet, A140A) for *$59.99*. *Shipping is free*. Thanks to community member...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "walmart-men-s-men-s-big-tall-nba-fleece-jogger-pants-var",
+    "title": "Men's & Men's Big & Tall NBA Fleece Jogger Pants (various) from $9.90",
+    "store": "Walmart",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 9.9,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20594703-as-low-as-9-88-wm-nba-men-s-and-big-and-tall-fleece-jogger-pants-bulls-celtics-warriors-and-more?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Walmart has NBA Men's and Big and Tall Fleece Jogger Pants for as low as $9.88. Shipping is free with WM+ or on orders $35+. *Example deals, sizes and prices may vary based on selection:* *...",
+    "editorialNote": "Walmart has NBA Men's and Big and Tall Fleece Jogger Pants for as low as $9.88. Shipping is free with WM+ or on orders $35+. *Example deals, sizes and prices may vary based on selection:* *...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-hanes-men-s-ecosmart-fleece-pullover-hoodie-deep-",
+    "title": "Hanes Men's EcoSmart Fleece Pullover Hoodie (Deep Forest) $6.70",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 6.7,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20603781-hanes-men-s-pullover-ecosmart-hooded-sweatshirt-6-71?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Amazon has Hanes Men's Hoodie - EcoSmart Fleece Hooded Sweatshirt for Men & Women - Midweight Fleece - Big & Tall Available for $6.71 with code *HHGSTOCKUP * https://www.amazon.com/dp/B00JUM3XM6?",
+    "editorialNote": "Amazon has Hanes Men's Hoodie - EcoSmart Fleece Hooded Sweatshirt for Men & Women - Midweight Fleece - Big & Tall Available for $6.71 with code *HHGSTOCKUP * https://www.amazon.com/dp/B00JUM3XM6?",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "walmart-select-stores-17-4-oz-elf-cereal-vanilla-corn-pu",
+    "title": "Select Stores: 17.4-Oz Elf Cereal (Vanilla Corn Puffs w/ Holiday Marshmallows) from $1 + Free Pickup",
+    "store": "Walmart",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 1,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20592288-ymmv-elf-cereal-vanilla-corn-puffs-with-elf-inspired-holiday-marshmallows-17-4-oz-2?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Available for pickup and shipping. May not be available at every location. https://www.walmart.com/ip/Elf-Ce...om=/search",
+    "editorialNote": "Available for pickup and shipping. May not be available at every location. https://www.walmart.com/ip/Elf-Ce...om=/search",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-select-accts-120-ct-bestpresso-for-nespresso-orig",
+    "title": "Select Accts: 120-Ct Bestpresso for Nespresso Original Coffee Pods (Variety Pack) $15.95 & More w/ S&S",
     "store": "Amazon",
     "network": "Daily Deal Feed",
     "category": "Home & Kitchen",
@@ -110,85 +229,25 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 7,
+    "priceNow": 15.95,
     "priceOld": 0,
-    "discountPct": 0,
+    "discountPct": 35,
     "badge": "Daily Drop",
     "isSpotlight": false,
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20599350-lifewit-food-contanier-lid-kitchen-cabinet-organizer-7-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "deal [amazon.com] *$7 @ Amazon* w/ code *KWCBB4F6*",
-    "editorialNote": "deal [amazon.com] *$7 @ Amazon* w/ code *KWCBB4F6*",
+    "affiliateUrl": "https://slickdeals.net/f/20572431-120-count-bestpresso-coffee-pods-for-nespresso-original-machines-various-flavors-15-96-w-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Bestpresso Store via Amazon [amazon.com] has *120-Count Bestpresso Coffee Pods for Nespresso Original Machines (Variety Pack)* on sale for $29.02 - $10.16 when you 'clip' the 35% off Subscribe & Save...",
+    "editorialNote": "Bestpresso Store via Amazon [amazon.com] has *120-Count Bestpresso Coffee Pods for Nespresso Original Machines (Variety Pack)* on sale for $29.02 - $10.16 when you 'clip' the 35% off Subscribe & Save...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "slickdeals-merrell-sale-select-shoes-apparel-up-to-50-of",
-    "title": "Merrell Sale: Select Shoes & Apparel Up to 50% Off + 40% Off + Free S&H on $75+",
-    "store": "Slickdeals",
-    "network": "Daily Deal Feed",
-    "category": "Software & SaaS",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 75,
-    "priceOld": 0,
-    "discountPct": 50,
-    "badge": "50% Off",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20588826-merrell-sale-select-shoes-apparel-up-to-50-off-40-off-free-s-h-on-75?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Up to 50% Off + Extra 40% Off: Merrell End-of-Season Sale Apply code *EXTRA40* at checkout to get extra 40% off. Use the filter above to select your size. Shipping is free on $75+ orders. ...",
-    "editorialNote": "Up to 50% Off + Extra 40% Off: Merrell End-of-Season Sale Apply code *EXTRA40* at checkout to get extra 40% off. Use the filter above to select your size. Shipping is free on $75+ orders. ...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-select-accs-10-pk-5-oz-sweetarts-original-candy-t",
-    "title": "Select Accs: 10-Pk 5-Oz SweeTARTS Original Candy Theater Boxes $7.50 w/ S&S",
-    "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 7.5,
-    "priceOld": 0,
-    "discountPct": 20,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20598390-10-pack-5-oz-sweetarts-original-candy-theater-boxes-7-50-w-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Amazon [amazon.com] has *10-Pack 5-Oz SweeTARTS Original Candy Theater Boxes* on sale for $10.00 - $2.00 when you 'clip' the 20% off Subscribe & Save coupon [amazon.com] on the product page - $0.50...",
-    "editorialNote": "Amazon [amazon.com] has *10-Pack 5-Oz SweeTARTS Original Candy Theater Boxes* on sale for $10.00 - $2.00 when you 'clip' the 20% off Subscribe & Save coupon [amazon.com] on the product page - $0.50...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-veracosy-men-s-memory-foam-slippers-gray-blue-siz",
-    "title": "VeraCosy Men's Memory Foam Slippers (Gray/Blue): Size 9-10.5 $14, Size 11-12 $11.45",
+    "id": "amazon-klein-tools-rt210-gfci-standard-ac-outlet-tester-",
+    "title": "Klein Tools RT210 GFCI & Standard AC Outlet Tester for $11 + free shipping w/ Prime",
     "store": "Amazon",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -200,8 +259,8 @@ window.DEALSNEST_DEALS = [
       "summer"
     ],
     "currency": "$",
-    "image": "",
-    "priceNow": 14,
+    "image": "https://d.dlnws.com/64599/1798568837-5143f577xkl.jpg?h=250&amp;w=250",
+    "priceNow": 11,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -209,48 +268,17 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20576085-veracosy-men-s-memory-foam-slippers-gray-blue-size-9-10-5-14-size-11-12-11-45?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Cumulus Clogs via Amazon has *VeraCosy Men's Two-Tone Memory Foam House Slippers* (Limited Sizes, Dark Gray/Blue) on sale *from $11.46*. *Shipping is free* with Prime or on $35+ orders. Thanks to...",
-    "editorialNote": "Cumulus Clogs via Amazon has *VeraCosy Men's Two-Tone Memory Foam House Slippers* (Limited Sizes, Dark Gray/Blue) on sale *from $11.46*. *Shipping is free* with Prime or on $35+ orders. Thanks to...",
+    "affiliateUrl": "https://www.dealnews.com/Klein-Tools-RT210-GFCI-Standard-AC-Outlet-Tester-for-11-free-shipping-w-Prime/22548831.html?iref=rss",
+    "summary": "The Klein Tools RT210 outlet tester is down to $11. That's the lowest price at Amazon in the past year. It spots common wiring problems in standard outlets and shock-protecting GFCI outlets, and it's built to withstand d",
+    "editorialNote": "The Klein Tools RT210 outlet tester is down to $11. That's the lowest price at Amazon in the past year. It spots common wiring problems in standard outlets and shock-protecting GFCI outlets, and it's built to withstand drops of up to 6.6 feet. Shipping is free for Prime members. Buy Now at Amazon Features Detects common wiring problems in standard and GFCI outlets Checks that GFCI shock protection works properly Buil",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "slickdeals-merrell-men-s-winter-moc-3-slip-on-shoes-vari",
-    "title": "Merrell Men's Winter Moc 3 Slip-On Shoes (Various) $43.20 + Free S&H on $75+",
-    "store": "Slickdeals",
-    "network": "Daily Deal Feed",
-    "category": "Software & SaaS",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday",
-      "winter"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 43.2,
-    "priceOld": 0,
-    "discountPct": 40,
-    "badge": "40% Off",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20570301-merrell-men-s-winter-moc-3-slip-on-shoes-gunsmoke-43-19-free-shipping-75?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Merrell [merrell.com] has *Merrell Men's Winter Moc 3 Slip-On Shoes (Gunsmoke)* on sale for $71.99 - 40% off when you apply promo code *EXTRA40* at checkout = *$43.19*. Shipping is free on $75+.",
-    "editorialNote": "Merrell [merrell.com] has *Merrell Men's Winter Moc 3 Slip-On Shoes (Gunsmoke)* on sale for $71.99 - 40% off when you apply promo code *EXTRA40* at checkout = *$43.19*. Shipping is free on $75+.",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-wolfbox-hyperflow19-cordless-tire-inflator-and-ai",
-    "title": "Wolfbox HyperFlow19 Cordless Tire Inflator and Air Compressor for $30 + free shipping w/ Prime",
+    "id": "amazon-senserobot-ai-chess-robot-for-629-free-shipping",
+    "title": "SenseRobot AI Chess Robot for $629 + free shipping",
     "store": "Amazon",
     "network": "Daily Deal Feed",
     "category": "Software & SaaS",
@@ -258,42 +286,11 @@ window.DEALSNEST_DEALS = [
       "US"
     ],
     "seasons": [
-      "holiday",
-      "summer"
-    ],
-    "currency": "$",
-    "image": "https://d.dlnws.com/64599/1788508682-draftworks_img_3b7h7c653bcm1afkoem.jpeg?h=250&amp;w=250",
-    "priceNow": 30,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/products/Wolfbox/Wolfbox-Hyper-Flow19-Cordless-Tire-Inflator-Portable-Air-Compressor/530572.html?iref=rss",
-    "summary": "Handy for keeping in your trunk or garage for quick tire top-offs without hunting for an outlet, since it runs cordless and shuts off automatically at your set PSI, and it's $39.90 off the $69.99 list price right now. Ap",
-    "editorialNote": "Handy for keeping in your trunk or garage for quick tire top-offs without hunting for an outlet, since it runs cordless and shuts off automatically at your set PSI, and it's $39.90 off the $69.99 list price right now. Apply coupon code \"MXBJT25H\" for a savings of $39.90. Buy Now at Amazon Features Inflates tire in 60 seconds Precision pressure accuracy within 1 PSI Inflates 9 tires per single charge Automatic shutoff",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "dealnews-milwaukee-ream-punch-10-forged-alloy-steel-hex-",
-    "title": "Milwaukee Ream & Punch 10\" Forged Alloy Steel Hex Jaw Pliers for $17 + free shipping w/ $50",
-    "store": "Dealnews",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
       "holiday"
     ],
     "currency": "$",
-    "image": "https://d.dlnws.com/64599/1798492207-product-trimmed.jpg?h=59&amp;w=250",
-    "priceNow": 17,
+    "image": "https://d.dlnws.com/64599/1795797913-draftworks_img_94v1flkd3mkh2nffimf.jpeg?h=250&amp;w=250",
+    "priceNow": 629,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -301,9 +298,9 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/Milwaukee-Ream-Punch-10-Forged-Alloy-Steel-Hex-Jaw-Pliers-for-17-free-shipping-w-50/22545955.html?iref=rss",
-    "summary": "Ace Rewards members pay $16.99 for these Milwaukee Ream & Punch pliers.&nbsp; Plus, members get free shipping with orders of $50 or more (it's free to join).&nbsp; You'd pay $21 elsewhere.&nbsp; Pickup may also be availa",
-    "editorialNote": "Ace Rewards members pay $16.99 for these Milwaukee Ream & Punch pliers.&nbsp; Plus, members get free shipping with orders of $50 or more (it's free to join).&nbsp; You'd pay $21 elsewhere.&nbsp; Pickup may also be available.&nbsp;&nbsp; Buy Now at Ace Hardware",
+    "affiliateUrl": "https://www.dealnews.com/Sense-Robot-AI-Chess-Robot-for-629-free-shipping/22437811.html?iref=rss",
+    "summary": "Handy for chess players who want a physical board that moves its own pieces and adjusts difficulty as you improve, rather than practicing against a screen; it's currently $271 off the $900 list price at Amazon. Apply cou",
+    "editorialNote": "Handy for chess players who want a physical board that moves its own pieces and adjusts difficulty as you improve, rather than practicing against a screen; it's currently $271 off the $900 list price at Amazon. Apply coupon code \"SENSEROBOTDN\" for a savings of $270. Buy Now at Amazon Features Robotic arm moves real chess pieces 25 AI difficulty levels for all skill stages 1600 interactive exercises and endgame traini",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
