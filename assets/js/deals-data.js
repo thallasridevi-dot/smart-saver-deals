@@ -1,24 +1,25 @@
 /**
- * DealsNest Curated Deals Catalog (Auto-synced 2026-12-29)
+ * DealsNest Curated Deals Catalog (Auto-synced 2026-12-30)
  * ---------------------------------------------------------------------------
  * Managed via scripts/update-deals.mjs and .github/workflows/update-deals.yml
  */
 window.DEALSNEST_DEALS = [
   {
-    "id": "slickdeals-dyson-v8-cyclone-cordless-vacuum-w-car-cleani",
-    "title": "Dyson V8 Cyclone Cordless Vacuum w/ Car Cleaning Kit + Dyson Cool CF1 Fan $300 + Free S&H",
+    "id": "slickdeals-2-pk-3-3-amasuki-magnetic-fast-chargers-for-a",
+    "title": "2-Pk 3.3' Amasuki Magnetic Fast Chargers for Apple Watch $5 + Free S&H w/ Prime",
     "store": "Slickdeals",
     "network": "Daily Deal Feed",
-    "category": "Home & Kitchen",
+    "category": "Software & SaaS",
     "regions": [
       "US"
     ],
     "seasons": [
-      "holiday"
+      "holiday",
+      "summer"
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 300,
+    "priceNow": 5,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -26,18 +27,18 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20602680-free-receive-dyson-cool-cf1-fan-with-purchase-of-dyson-v8-cyclone-car-cleaning-kit-cordless-vacuum-299?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Dyson V8 Cyclone with Car Cleaning Kit for $299.99 and add the Dyson Cool CF1 Fan as your FREE gift in your basket! https://www.dyson.com/vacuum-clea...nblocked_1",
-    "editorialNote": "Dyson V8 Cyclone with Car Cleaning Kit for $299.99 and add the Dyson Cool CF1 Fan as your FREE gift in your basket! https://www.dyson.com/vacuum-clea...nblocked_1",
+    "affiliateUrl": "https://slickdeals.net/f/20607438-4-99-amasuki-2-pack-magnetic-fast-chargers-for-apple-watch-3-3ft-usb-charging-cables-at-woot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Woot! has Amasuki 2Pack Upgraded for Apple Watch Charger USB Magnetic Wireless Fast iWatch Charger Portable Compatible with iWatch Ultra/Series 11/10/9/8/7/6/SE/SE2/5/4/3/2/1-[3.3FT] for $4.99....",
+    "editorialNote": "Woot! has Amasuki 2Pack Upgraded for Apple Watch Charger USB Magnetic Wireless Fast iWatch Charger Portable Compatible with iWatch Ultra/Series 11/10/9/8/7/6/SE/SE2/5/4/3/2/1-[3.3FT] for $4.99....",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "newegg-100-microsoft-xbox-egift-card-email-delivery-85",
-    "title": "$100 Microsoft Xbox eGift Card (Email Delivery) $85",
-    "store": "Newegg",
+    "id": "best-buy-nikon-nikkor-z-24-70mm-f-2-8-s-optical-zoom-len",
+    "title": "Nikon NIKKOR Z 24-70mm f/2.8 S Optical Zoom Lens (Nikon Z Mount) $1148 + Free S&H",
+    "store": "Best Buy",
     "network": "Daily Deal Feed",
     "category": "Software & SaaS",
     "regions": [
@@ -48,6 +49,217 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
+    "priceNow": 1148,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20608500-nikon-z-24-70mm-f-2-8-s-i-at-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Best Buy has the older Nikon Z 24-70mm S I on clearance (with the newer S II now out). Price has apparently dropped from $1700 a month ago to $1148 now. ...",
+    "editorialNote": "Best Buy has the older Nikon Z 24-70mm S I on clearance (with the newer S II now out). Price has apparently dropped from $1700 a month ago to $1148 now. ...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "slickdeals-scarlet-darkness-women-s-mesh-maxi-dress-w-ru",
+    "title": "Scarlet Darkness Women's Mesh Maxi Dress w/ Ruched Waist $16 + Free S&H",
+    "store": "Slickdeals",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 16,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20563344-scarlet-darkness-women-s-mesh-maxi-dress-ruched-waist-wedding-guest-dresses-15-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Check coupon box on product page plus use promocode 220QLA1E at checkout for additional discount. Code should work with all options. Mesh Maxi Dress with Lining, Tie Bust & Ruched Stretch Waist...",
+    "editorialNote": "Check coupon box on product page plus use promocode 220QLA1E at checkout for additional discount. Code should work with all options. Mesh Maxi Dress with Lining, Tie Bust & Ruched Stretch Waist...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-baseus-picogo-20000mah-45w-portable-power-bank-w-",
+    "title": "Baseus Picogo 20000mAh 45W Portable Power Bank w/ Built-in 45W USB-C Cable $21 & More",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Software & SaaS",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 21,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20608173-baseus-picogo-20000mah-45w-portable-power-bank-w-built-in-45w-usb-c-cable-21-more-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Baseus Brand Store via Amazon [amazon.com] has *Baseus Picogo 20000mAh 45W Portable Power Bank w/ Built-in 45W USB-C Cable* on sale for *$20.99* when you apply promo code BGHXGHW0 at checkout....",
+    "editorialNote": "Baseus Brand Store via Amazon [amazon.com] has *Baseus Picogo 20000mAh 45W Portable Power Bank w/ Built-in 45W USB-C Cable* on sale for *$20.99* when you apply promo code BGHXGHW0 at checkout....",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-carhartt-insulated-lunch-cooler-brown-or-gravel-1",
+    "title": "Carhartt Insulated Lunch Cooler (Brown or Gravel) $18.25",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday",
+      "summer"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 18.25,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20608362-carhartt-insulated-lunch-cooler-brown-or-gravel-18-26-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Amazon has *Carhartt Insulated Lunch Cooler* (Carhartt Brown or Gravel) on sale for *$18.26*. *Shipping is free* w/ Prime or on orders $35+. Thanks to Deal Hunter *Eragorn* for finding this deal ...",
+    "editorialNote": "Amazon has *Carhartt Insulated Lunch Cooler* (Carhartt Brown or Gravel) on sale for *$18.26*. *Shipping is free* w/ Prime or on orders $35+. Thanks to Deal Hunter *Eragorn* for finding this deal ...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-select-accts-nutricost-micronized-creatine-monohy",
+    "title": "Select Accts: Nutricost Micronized Creatine Monohydrate Powder: 500g $12.10, 1kg $23.60 w/ S&S",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 12.1,
+    "priceOld": 0,
+    "discountPct": 15,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20602860-1-kg-nutricost-creatine-monohydrate-powder-various-sizes-23-59-w-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "eSupplements via Amazon [amazon.com] has *1-KG Nutricost Creatine Monohydrate Powder (Unflavored)* on sale for $31.46 - $4.72 when you 'clip' the 15% off Subscribe & Save coupon [amazon.com] on the...",
+    "editorialNote": "eSupplements via Amazon [amazon.com] has *1-KG Nutricost Creatine Monohydrate Powder (Unflavored)* on sale for $31.46 - $4.72 when you 'clip' the 15% off Subscribe & Save coupon [amazon.com] on the...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-mixxidea-double-chamber-cedar-wood-outdoor-bat-ho",
+    "title": "MIXXIDEA Double Chamber Cedar Wood Outdoor Bat House (11\" x 3.5\" x 15\", Black) $13.50",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 13.5,
+    "priceOld": 0,
+    "discountPct": 50,
+    "badge": "50% Off",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20605725-bat-house-bat-box-double-chamber-outdoor-nursery-w-promo-code-13-49-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "*Bat House Bat Box Double Chamber Outdoor Nursery* [amazon.com] *Price:* $13.49 (reg. $26.99) with promo code Promo code: 61VOO5ES (50% off, ends Jan 13, 2027) *Features:* * Double-chamber...",
+    "editorialNote": "*Bat House Bat Box Double Chamber Outdoor Nursery* [amazon.com] *Price:* $13.49 (reg. $26.99) with promo code Promo code: 61VOO5ES (50% off, ends Jan 13, 2027) *Features:* * Double-chamber...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "walmart-10-ainfox-offset-cantilever-patio-umbrella-w-cro",
+    "title": "10' Ainfox Offset Cantilever Patio Umbrella w/ Cross Base & w/ 360° Rotation $75 + Free S&H",
+    "store": "Walmart",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 75,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20608758-ainfox-10-offset-cantilever-patio-umbrella-w-360-rotation-5-level-tilt-upf-50-canopy-khaki-75-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Ainfox LLC via Walmart [walmart.com] has *Ainfox 10' Offset Cantilever Patio Umbrella w/ 360° Rotation, 5-Level Tilt, UPF 50+ Canopy (Khaki)* on sale for *$75*. *Shipping is free*. ...",
+    "editorialNote": "Ainfox LLC via Walmart [walmart.com] has *Ainfox 10' Offset Cantilever Patio Umbrella w/ 360° Rotation, 5-Level Tilt, UPF 50+ Canopy (Khaki)* on sale for *$75*. *Shipping is free*. ...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-sandisk-512gb-microsd-express-card-for-100-free-s",
+    "title": "SanDisk 512GB microSD Express Card for $100 + free shipping",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Gaming",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "https://d.dlnws.com/64599/1798670538-715_geitlol.jpg?h=250&amp;w=250",
     "priceNow": 100,
     "priceOld": 0,
     "discountPct": 0,
@@ -56,20 +268,20 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20602959-85-xbox-100-gift-card-email-delivery-newegg?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Newegg has *$100 Microsoft Xbox eGift Card* (Email Delivery) on sale for $100 - Extra $15 Off (discount will automatically apply in cart) = *$85*. Thanks to community member *tunabreath* for...",
-    "editorialNote": "Newegg has *$100 Microsoft Xbox eGift Card* (Email Delivery) on sale for $100 - Extra $15 Off (discount will automatically apply in cart) = *$85*. Thanks to community member *tunabreath* for...",
+    "affiliateUrl": "https://www.dealnews.com/San-Disk-512-GB-micro-SD-Express-Card-for-100-free-shipping/22551670.html?iref=rss",
+    "summary": "At Amazon, this SanDisk 512GB microSD Express card is $24 below its 90-day average Amazon price. It works with the Nintendo Switch 2, and it also fits older microSD devices, though it runs at slower speeds in them. Shipp",
+    "editorialNote": "At Amazon, this SanDisk 512GB microSD Express card is $24 below its 90-day average Amazon price. It works with the Nintendo Switch 2, and it also fits older microSD devices, though it runs at slower speeds in them. Shipping is free. Buy Now at Amazon Features 512GB storage capacity Works with Nintendo Switch 2 Also works in older microSD devices at slower speeds Waterproof, drop-proof, shock-proof, and X-ray proof He",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "slickdeals-select-home-kitchen-products-oou-manual-stain",
-    "title": "Select Home & Kitchen Products: OOU Manual Stainless Steel Can Opener $8 & More + Free S/H for Prime Members",
-    "store": "Slickdeals",
+    "id": "amazon-calvin-klein-men-s-haffen-sneakers-for-from-45-fr",
+    "title": "Calvin Klein Men's Haffen Sneakers for From $45 + free shipping w/ Prime",
+    "store": "Amazon",
     "network": "Daily Deal Feed",
-    "category": "Home & Kitchen",
+    "category": "Fashion & Beauty",
     "regions": [
       "US"
     ],
@@ -78,8 +290,8 @@ window.DEALSNEST_DEALS = [
       "summer"
     ],
     "currency": "$",
-    "image": "",
-    "priceNow": 8,
+    "image": "https://d.dlnws.com/64599/1798670217-product-trimmed.jpg?h=176&amp;w=250",
+    "priceNow": 45,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -87,220 +299,9 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20597499-woot-hexclad-kitchenaid-more-kitchen-items-starting-from-7-99-f-s-with-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Woot [woot.com] has *Woot! HexClad, KitchenAid & More Kitchen Items: Starting from $7.99.* Log in with your Prime account to receive free shipping; otherwise, it is a $6 flat fee. *Example Deals:...",
-    "editorialNote": "Woot [woot.com] has *Woot! HexClad, KitchenAid & More Kitchen Items: Starting from $7.99.* Log in with your Prime account to receive free shipping; otherwise, it is a $6 flat fee. *Example Deals:...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-anker-universal-100w-gan-usb-c-travel-charger-w-s",
-    "title": "Anker Universal 100W GaN USB-C Travel Charger w/ Smart Display (No AC Outlet) $60 + Free S&H",
-    "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Travel",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 60,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20598075-59-99-anker-universal-charger-100w-gan-usb-c-travel-fast-charging-no-ac-outlet-no-au-plug-1-pack-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "AnkerDirect via Amazon has *Anker 4-Port Universal 100W GaN USB-C Travel Fast Charger w/ Smart Display* (No AC Outlet, A140A) for *$59.99*. *Shipping is free*. Thanks to community member...",
-    "editorialNote": "AnkerDirect via Amazon has *Anker 4-Port Universal 100W GaN USB-C Travel Fast Charger w/ Smart Display* (No AC Outlet, A140A) for *$59.99*. *Shipping is free*. Thanks to community member...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "walmart-men-s-men-s-big-tall-nba-fleece-jogger-pants-var",
-    "title": "Men's & Men's Big & Tall NBA Fleece Jogger Pants (various) from $9.90",
-    "store": "Walmart",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 9.9,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20594703-as-low-as-9-88-wm-nba-men-s-and-big-and-tall-fleece-jogger-pants-bulls-celtics-warriors-and-more?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Walmart has NBA Men's and Big and Tall Fleece Jogger Pants for as low as $9.88. Shipping is free with WM+ or on orders $35+. *Example deals, sizes and prices may vary based on selection:* *...",
-    "editorialNote": "Walmart has NBA Men's and Big and Tall Fleece Jogger Pants for as low as $9.88. Shipping is free with WM+ or on orders $35+. *Example deals, sizes and prices may vary based on selection:* *...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-hanes-men-s-ecosmart-fleece-pullover-hoodie-deep-",
-    "title": "Hanes Men's EcoSmart Fleece Pullover Hoodie (Deep Forest) $6.70",
-    "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 6.7,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20603781-hanes-men-s-pullover-ecosmart-hooded-sweatshirt-6-71?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Amazon has Hanes Men's Hoodie - EcoSmart Fleece Hooded Sweatshirt for Men & Women - Midweight Fleece - Big & Tall Available for $6.71 with code *HHGSTOCKUP * https://www.amazon.com/dp/B00JUM3XM6?",
-    "editorialNote": "Amazon has Hanes Men's Hoodie - EcoSmart Fleece Hooded Sweatshirt for Men & Women - Midweight Fleece - Big & Tall Available for $6.71 with code *HHGSTOCKUP * https://www.amazon.com/dp/B00JUM3XM6?",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "walmart-select-stores-17-4-oz-elf-cereal-vanilla-corn-pu",
-    "title": "Select Stores: 17.4-Oz Elf Cereal (Vanilla Corn Puffs w/ Holiday Marshmallows) from $1 + Free Pickup",
-    "store": "Walmart",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 1,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20592288-ymmv-elf-cereal-vanilla-corn-puffs-with-elf-inspired-holiday-marshmallows-17-4-oz-2?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Available for pickup and shipping. May not be available at every location. https://www.walmart.com/ip/Elf-Ce...om=/search",
-    "editorialNote": "Available for pickup and shipping. May not be available at every location. https://www.walmart.com/ip/Elf-Ce...om=/search",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-select-accts-120-ct-bestpresso-for-nespresso-orig",
-    "title": "Select Accts: 120-Ct Bestpresso for Nespresso Original Coffee Pods (Variety Pack) $15.95 & More w/ S&S",
-    "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Home & Kitchen",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 15.95,
-    "priceOld": 0,
-    "discountPct": 35,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20572431-120-count-bestpresso-coffee-pods-for-nespresso-original-machines-various-flavors-15-96-w-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Bestpresso Store via Amazon [amazon.com] has *120-Count Bestpresso Coffee Pods for Nespresso Original Machines (Variety Pack)* on sale for $29.02 - $10.16 when you 'clip' the 35% off Subscribe & Save...",
-    "editorialNote": "Bestpresso Store via Amazon [amazon.com] has *120-Count Bestpresso Coffee Pods for Nespresso Original Machines (Variety Pack)* on sale for $29.02 - $10.16 when you 'clip' the 35% off Subscribe & Save...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-klein-tools-rt210-gfci-standard-ac-outlet-tester-",
-    "title": "Klein Tools RT210 GFCI & Standard AC Outlet Tester for $11 + free shipping w/ Prime",
-    "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday",
-      "summer"
-    ],
-    "currency": "$",
-    "image": "https://d.dlnws.com/64599/1798568837-5143f577xkl.jpg?h=250&amp;w=250",
-    "priceNow": 11,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/Klein-Tools-RT210-GFCI-Standard-AC-Outlet-Tester-for-11-free-shipping-w-Prime/22548831.html?iref=rss",
-    "summary": "The Klein Tools RT210 outlet tester is down to $11. That's the lowest price at Amazon in the past year. It spots common wiring problems in standard outlets and shock-protecting GFCI outlets, and it's built to withstand d",
-    "editorialNote": "The Klein Tools RT210 outlet tester is down to $11. That's the lowest price at Amazon in the past year. It spots common wiring problems in standard outlets and shock-protecting GFCI outlets, and it's built to withstand drops of up to 6.6 feet. Shipping is free for Prime members. Buy Now at Amazon Features Detects common wiring problems in standard and GFCI outlets Checks that GFCI shock protection works properly Buil",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-senserobot-ai-chess-robot-for-629-free-shipping",
-    "title": "SenseRobot AI Chess Robot for $629 + free shipping",
-    "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Software & SaaS",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "https://d.dlnws.com/64599/1795797913-draftworks_img_94v1flkd3mkh2nffimf.jpeg?h=250&amp;w=250",
-    "priceNow": 629,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/Sense-Robot-AI-Chess-Robot-for-629-free-shipping/22437811.html?iref=rss",
-    "summary": "Handy for chess players who want a physical board that moves its own pieces and adjusts difficulty as you improve, rather than practicing against a screen; it's currently $271 off the $900 list price at Amazon. Apply cou",
-    "editorialNote": "Handy for chess players who want a physical board that moves its own pieces and adjusts difficulty as you improve, rather than practicing against a screen; it's currently $271 off the $900 list price at Amazon. Apply coupon code \"SENSEROBOTDN\" for a savings of $270. Buy Now at Amazon Features Robotic arm moves real chess pieces 25 AI difficulty levels for all skill stages 1600 interactive exercises and endgame traini",
+    "affiliateUrl": "https://www.dealnews.com/Calvin-Klein-Mens-Haffen-Sneakers-for-From-45-free-shipping-w-Prime/22551669.html?iref=rss",
+    "summary": "At Amazon, these Calvin Klein Haffen men's sneakers drop to as low as $45 via the clippable coupon on the Amazon product page, down from $109. That undercuts the previous all-time low for Amazon's own price by $6. Shippi",
+    "editorialNote": "At Amazon, these Calvin Klein Haffen men's sneakers drop to as low as $45 via the clippable coupon on the Amazon product page, down from $109. That undercuts the previous all-time low for Amazon's own price by $6. Shipping is free for Prime members. Buy Now at Amazon Features Lace-up closure Flat heel Men's sizes 6 to 13, with half sizes up to 11.5 European size equivalents of 39 to 46 Black color",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
