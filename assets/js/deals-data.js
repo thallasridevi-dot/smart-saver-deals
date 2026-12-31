@@ -1,133 +1,12 @@
 /**
- * DealsNest Curated Deals Catalog (Auto-synced 2026-12-30)
+ * DealsNest Curated Deals Catalog (Auto-synced 2026-12-31)
  * ---------------------------------------------------------------------------
  * Managed via scripts/update-deals.mjs and .github/workflows/update-deals.yml
  */
 window.DEALSNEST_DEALS = [
   {
-    "id": "slickdeals-2-pk-3-3-amasuki-magnetic-fast-chargers-for-a",
-    "title": "2-Pk 3.3' Amasuki Magnetic Fast Chargers for Apple Watch $5 + Free S&H w/ Prime",
-    "store": "Slickdeals",
-    "network": "Daily Deal Feed",
-    "category": "Software & SaaS",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday",
-      "summer"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 5,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20607438-4-99-amasuki-2-pack-magnetic-fast-chargers-for-apple-watch-3-3ft-usb-charging-cables-at-woot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Woot! has Amasuki 2Pack Upgraded for Apple Watch Charger USB Magnetic Wireless Fast iWatch Charger Portable Compatible with iWatch Ultra/Series 11/10/9/8/7/6/SE/SE2/5/4/3/2/1-[3.3FT] for $4.99....",
-    "editorialNote": "Woot! has Amasuki 2Pack Upgraded for Apple Watch Charger USB Magnetic Wireless Fast iWatch Charger Portable Compatible with iWatch Ultra/Series 11/10/9/8/7/6/SE/SE2/5/4/3/2/1-[3.3FT] for $4.99....",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "best-buy-nikon-nikkor-z-24-70mm-f-2-8-s-optical-zoom-len",
-    "title": "Nikon NIKKOR Z 24-70mm f/2.8 S Optical Zoom Lens (Nikon Z Mount) $1148 + Free S&H",
-    "store": "Best Buy",
-    "network": "Daily Deal Feed",
-    "category": "Software & SaaS",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 1148,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20608500-nikon-z-24-70mm-f-2-8-s-i-at-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Best Buy has the older Nikon Z 24-70mm S I on clearance (with the newer S II now out). Price has apparently dropped from $1700 a month ago to $1148 now. ...",
-    "editorialNote": "Best Buy has the older Nikon Z 24-70mm S I on clearance (with the newer S II now out). Price has apparently dropped from $1700 a month ago to $1148 now. ...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "slickdeals-scarlet-darkness-women-s-mesh-maxi-dress-w-ru",
-    "title": "Scarlet Darkness Women's Mesh Maxi Dress w/ Ruched Waist $16 + Free S&H",
-    "store": "Slickdeals",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 16,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20563344-scarlet-darkness-women-s-mesh-maxi-dress-ruched-waist-wedding-guest-dresses-15-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Check coupon box on product page plus use promocode 220QLA1E at checkout for additional discount. Code should work with all options. Mesh Maxi Dress with Lining, Tie Bust & Ruched Stretch Waist...",
-    "editorialNote": "Check coupon box on product page plus use promocode 220QLA1E at checkout for additional discount. Code should work with all options. Mesh Maxi Dress with Lining, Tie Bust & Ruched Stretch Waist...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-baseus-picogo-20000mah-45w-portable-power-bank-w-",
-    "title": "Baseus Picogo 20000mAh 45W Portable Power Bank w/ Built-in 45W USB-C Cable $21 & More",
-    "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Software & SaaS",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 21,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20608173-baseus-picogo-20000mah-45w-portable-power-bank-w-built-in-45w-usb-c-cable-21-more-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Baseus Brand Store via Amazon [amazon.com] has *Baseus Picogo 20000mAh 45W Portable Power Bank w/ Built-in 45W USB-C Cable* on sale for *$20.99* when you apply promo code BGHXGHW0 at checkout....",
-    "editorialNote": "Baseus Brand Store via Amazon [amazon.com] has *Baseus Picogo 20000mAh 45W Portable Power Bank w/ Built-in 45W USB-C Cable* on sale for *$20.99* when you apply promo code BGHXGHW0 at checkout....",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-carhartt-insulated-lunch-cooler-brown-or-gravel-1",
-    "title": "Carhartt Insulated Lunch Cooler (Brown or Gravel) $18.25",
+    "id": "amazon-15w-ugreen-qi-2-in-1-magsafe-compatible-wireless-",
+    "title": "15W UGREEN Qi 2-in-1 MagSafe-Compatible Wireless Charging Stand $19",
     "store": "Amazon",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -140,7 +19,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 18.25,
+    "priceNow": 19,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -148,20 +27,20 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20608362-carhartt-insulated-lunch-cooler-brown-or-gravel-18-26-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Amazon has *Carhartt Insulated Lunch Cooler* (Carhartt Brown or Gravel) on sale for *$18.26*. *Shipping is free* w/ Prime or on orders $35+. Thanks to Deal Hunter *Eragorn* for finding this deal ...",
-    "editorialNote": "Amazon has *Carhartt Insulated Lunch Cooler* (Carhartt Brown or Gravel) on sale for *$18.26*. *Shipping is free* w/ Prime or on orders $35+. Thanks to Deal Hunter *Eragorn* for finding this deal ...",
+    "affiliateUrl": "https://slickdeals.net/f/20566839-15w-ugreen-qi-2-in-1-magsafe-compatible-wireless-charging-stand-19?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Amazon [amazon.com] has *15W UGREEN Qi 2-in-1 MagSafe-Compatible Wireless Charging Stand* for *$18.99*. Shipping is free w/ Prime or on $35+.",
+    "editorialNote": "Amazon [amazon.com] has *15W UGREEN Qi 2-in-1 MagSafe-Compatible Wireless Charging Stand* for *$18.99*. Shipping is free w/ Prime or on $35+.",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-select-accts-nutricost-micronized-creatine-monohy",
-    "title": "Select Accts: Nutricost Micronized Creatine Monohydrate Powder: 500g $12.10, 1kg $23.60 w/ S&S",
+    "id": "amazon-2-pk-xclifes-furniture-lifter-tool-jack-21-60-fre",
+    "title": "2-Pk XClifes Furniture Lifter Tool Jack $21.60 + Free S&H",
     "store": "Amazon",
     "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
+    "category": "Home & Kitchen",
     "regions": [
       "US"
     ],
@@ -170,55 +49,25 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 12.1,
+    "priceNow": 21.6,
     "priceOld": 0,
-    "discountPct": 15,
-    "badge": "Daily Drop",
+    "discountPct": 40,
+    "badge": "40% Off",
     "isSpotlight": false,
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20602860-1-kg-nutricost-creatine-monohydrate-powder-various-sizes-23-59-w-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "eSupplements via Amazon [amazon.com] has *1-KG Nutricost Creatine Monohydrate Powder (Unflavored)* on sale for $31.46 - $4.72 when you 'clip' the 15% off Subscribe & Save coupon [amazon.com] on the...",
-    "editorialNote": "eSupplements via Amazon [amazon.com] has *1-KG Nutricost Creatine Monohydrate Powder (Unflavored)* on sale for $31.46 - $4.72 when you 'clip' the 15% off Subscribe & Save coupon [amazon.com] on the...",
+    "affiliateUrl": "https://slickdeals.net/f/20604387-labor-saving-arm-jack-2-pack-furniture-lifter-tool-w-promo-code-21-62-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "*Labor Saving Arm Jack, 2 Pack Furniture Lifter Tool* [amazon.com] *Price:* $21.62 (reg. $49.99) with promo code and limited time deal Promo code: T3G8OEPG (40% off promo code + 28% limited time...",
+    "editorialNote": "*Labor Saving Arm Jack, 2 Pack Furniture Lifter Tool* [amazon.com] *Price:* $21.62 (reg. $49.99) with promo code and limited time deal Promo code: T3G8OEPG (40% off promo code + 28% limited time...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-mixxidea-double-chamber-cedar-wood-outdoor-bat-ho",
-    "title": "MIXXIDEA Double Chamber Cedar Wood Outdoor Bat House (11\" x 3.5\" x 15\", Black) $13.50",
-    "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 13.5,
-    "priceOld": 0,
-    "discountPct": 50,
-    "badge": "50% Off",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20605725-bat-house-bat-box-double-chamber-outdoor-nursery-w-promo-code-13-49-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "*Bat House Bat Box Double Chamber Outdoor Nursery* [amazon.com] *Price:* $13.49 (reg. $26.99) with promo code Promo code: 61VOO5ES (50% off, ends Jan 13, 2027) *Features:* * Double-chamber...",
-    "editorialNote": "*Bat House Bat Box Double Chamber Outdoor Nursery* [amazon.com] *Price:* $13.49 (reg. $26.99) with promo code Promo code: 61VOO5ES (50% off, ends Jan 13, 2027) *Features:* * Double-chamber...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "walmart-10-ainfox-offset-cantilever-patio-umbrella-w-cro",
-    "title": "10' Ainfox Offset Cantilever Patio Umbrella w/ Cross Base & w/ 360° Rotation $75 + Free S&H",
+    "id": "walmart-1kg-flashforge-asa-1-75mm-uv-resistant-satin-fin",
+    "title": "1kg Flashforge ASA 1.75mm UV-Resistant Satin Finish 3D Printer Filament 3 for $38 + Free S&H",
     "store": "Walmart",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -230,7 +79,7 @@ window.DEALSNEST_DEALS = [
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 75,
+    "priceNow": 38,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -238,20 +87,20 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20608758-ainfox-10-offset-cantilever-patio-umbrella-w-360-rotation-5-level-tilt-upf-50-canopy-khaki-75-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Ainfox LLC via Walmart [walmart.com] has *Ainfox 10' Offset Cantilever Patio Umbrella w/ 360° Rotation, 5-Level Tilt, UPF 50+ Canopy (Khaki)* on sale for *$75*. *Shipping is free*. ...",
-    "editorialNote": "Ainfox LLC via Walmart [walmart.com] has *Ainfox 10' Offset Cantilever Patio Umbrella w/ 360° Rotation, 5-Level Tilt, UPF 50+ Canopy (Khaki)* on sale for *$75*. *Shipping is free*. ...",
+    "affiliateUrl": "https://slickdeals.net/f/20609688-3x-1kg-flashforge-asa-1-75mm-filament-satin-black-white-iron-gray-37-98-12-66-kg-free-shipping-at-walmart?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "My first post so be gentle lol. I've been picking up way too much filament on all the Christmas and end of year sales. Walmart (sold and shipped by Flashforge 3D Printer, Pro Seller) has an automatic...",
+    "editorialNote": "My first post so be gentle lol. I've been picking up way too much filament on all the Christmas and end of year sales. Walmart (sold and shipped by Flashforge 3D Printer, Pro Seller) has an automatic...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-sandisk-512gb-microsd-express-card-for-100-free-s",
-    "title": "SanDisk 512GB microSD Express Card for $100 + free shipping",
-    "store": "Amazon",
+    "id": "slickdeals-5x-1kg-spools-elegoo-petg-gf-glass-fiber-3d-p",
+    "title": "5x 1KG Spools Elegoo PETG-GF (Glass Fiber) 3D Printer Filament (3 Colors) $62 + Free S&H",
+    "store": "Slickdeals",
     "network": "Daily Deal Feed",
-    "category": "Gaming",
+    "category": "Tech & Electronics",
     "regions": [
       "US"
     ],
@@ -259,8 +108,8 @@ window.DEALSNEST_DEALS = [
       "holiday"
     ],
     "currency": "$",
-    "image": "https://d.dlnws.com/64599/1798670538-715_geitlol.jpg?h=250&amp;w=250",
-    "priceNow": 100,
+    "image": "",
+    "priceNow": 62,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -268,20 +117,80 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/San-Disk-512-GB-micro-SD-Express-Card-for-100-free-shipping/22551670.html?iref=rss",
-    "summary": "At Amazon, this SanDisk 512GB microSD Express card is $24 below its 90-day average Amazon price. It works with the Nintendo Switch 2, and it also fits older microSD devices, though it runs at slower speeds in them. Shipp",
-    "editorialNote": "At Amazon, this SanDisk 512GB microSD Express card is $24 below its 90-day average Amazon price. It works with the Nintendo Switch 2, and it also fits older microSD devices, though it runs at slower speeds in them. Shipping is free. Buy Now at Amazon Features 512GB storage capacity Works with Nintendo Switch 2 Also works in older microSD devices at slower speeds Waterproof, drop-proof, shock-proof, and X-ray proof He",
+    "affiliateUrl": "https://slickdeals.net/f/20608206-5x-1kg-elegoo-petg-gf-glass-fiber-3d-printer-filament-62-00-free-s-h-black-white-or-grey?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Elegoo USA has *5x 1KG Spools Elegoo PETG-GF (Glass Fiber) 3D Printer Filament* (3 Colors) for $79.99 - $17.99 w/ discount code IMEGF1 = *$62*. *Shipping is free*. Note: You may uncheck Worry-Free...",
+    "editorialNote": "Elegoo USA has *5x 1KG Spools Elegoo PETG-GF (Glass Fiber) 3D Printer Filament* (3 Colors) for $79.99 - $17.99 w/ discount code IMEGF1 = *$62*. *Shipping is free*. Note: You may uncheck Worry-Free...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-calvin-klein-men-s-haffen-sneakers-for-from-45-fr",
-    "title": "Calvin Klein Men's Haffen Sneakers for From $45 + free shipping w/ Prime",
+    "id": "amazon-10-25-lamtto-wireless-apple-carplay-android-auto-",
+    "title": "10.25\" LAMTTO Wireless Apple CarPlay & Android Auto In-Cell Touchscreen Display $70 + Free S&H",
     "store": "Amazon",
     "network": "Daily Deal Feed",
-    "category": "Fashion & Beauty",
+    "category": "Software & SaaS",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 70,
+    "priceOld": 0,
+    "discountPct": 30,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20608866-10-25-lamtto-portable-wireless-apple-carplay-android-auto-in-cell-touchscreen-display-69-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "LAMTTO ONLINE STORE via Amazon has *10.25\" LAMTTO Portable Wireless Apple CarPlay & Android Auto In-Cell Touchscreen Display* on sale for $99.99 - 30% off when you apply promo code DSV8LFSU at...",
+    "editorialNote": "LAMTTO ONLINE STORE via Amazon has *10.25\" LAMTTO Portable Wireless Apple CarPlay & Android Auto In-Cell Touchscreen Display* on sale for $99.99 - 30% off when you apply promo code DSV8LFSU at...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "slickdeals-microcenter-apple-macbook-pro-m5-max-64gb-ram",
+    "title": "MicroCenter: Apple MacBook Pro: M5 Max, 64GB RAM, 2TB SSD $5000 + Store Pick Up",
+    "store": "Slickdeals",
+    "network": "Daily Deal Feed",
+    "category": "Software & SaaS",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 5000,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20608518-micro-center-in-store-apple-macbook-pro-m5-max-16-inch-proled-xdr-touch-64gb-ram-2tb-ssd-late-2026-model-space-black-4999?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Micro Center (in stores) has on sale for $800 off : $5799 - $800 = $4999. M5 Max Chip 18-Core CPU 40-Core GPU 614GB/s memory bandwidth 16.3\" PROLED XDR Touchscreen Display 64GB Unified Memory...",
+    "editorialNote": "Micro Center (in stores) has on sale for $800 off : $5799 - $800 = $4999. M5 Max Chip 18-Core CPU 40-Core GPU 614GB/s memory bandwidth 16.3\" PROLED XDR Touchscreen Display 64GB Unified Memory...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-scratch-dent-shark-uv580-performance-ultralight-d",
+    "title": "Scratch & Dent: Shark UV580 Performance UltraLight DuoClean Corded Stick Vacuum $55 & More + Free S&H w/ Amazon Prime",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Home & Kitchen",
     "regions": [
       "US"
     ],
@@ -290,8 +199,8 @@ window.DEALSNEST_DEALS = [
       "summer"
     ],
     "currency": "$",
-    "image": "https://d.dlnws.com/64599/1798670217-product-trimmed.jpg?h=176&amp;w=250",
-    "priceNow": 45,
+    "image": "",
+    "priceNow": 55,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -299,9 +208,102 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/Calvin-Klein-Mens-Haffen-Sneakers-for-From-45-free-shipping-w-Prime/22551669.html?iref=rss",
-    "summary": "At Amazon, these Calvin Klein Haffen men's sneakers drop to as low as $45 via the clippable coupon on the Amazon product page, down from $109. That undercuts the previous all-time low for Amazon's own price by $6. Shippi",
-    "editorialNote": "At Amazon, these Calvin Klein Haffen men's sneakers drop to as low as $45 via the clippable coupon on the Amazon product page, down from $109. That undercuts the previous all-time low for Amazon's own price by $6. Shipping is free for Prime members. Buy Now at Amazon Features Lace-up closure Flat heel Men's sizes 6 to 13, with half sizes up to 11.5 European size equivalents of 39 to 46 Black color",
+    "affiliateUrl": "https://slickdeals.net/f/20605266-woot-shark-and-ninja-scratch-and-dent-sale-on-home-and-kitchen-items-54-99-189-99-free-shipping-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Woot [woot.com] is having a *Scratch and Dent Sale on Shark and Ninja Scratch and Dent Sale on Home and Kitchen Items*. *Log in with your Prime account to receive free shipping, otherwise it is a $6...",
+    "editorialNote": "Woot [woot.com] is having a *Scratch and Dent Sale on Shark and Ninja Scratch and Dent Sale on Home and Kitchen Items*. *Log in with your Prime account to receive free shipping, otherwise it is a $6...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "slickdeals-vtoman-jump-600x-600w-portable-power-station-",
+    "title": "VTOMAN Jump 600X 600W Portable Power Station w/ 268.8Wh LiFePO4 Battery $200 + Free S&H",
+    "store": "Slickdeals",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 200,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20608086-vtoman-jump-600x-portable-power-station-600w-268-8wh-lfp-solar-generator-199-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Use promocode VRAXC7PF at checkout for discount. Should work for all options. *About this item*[list][*]9.92 LB LIGHTWEIGHT, 27% SMALLER: At only 9.92 lbs and 9.4 × 8.1 × 7.2 in, the upgraded...",
+    "editorialNote": "Use promocode VRAXC7PF at checkout for discount. Should work for all options. *About this item*[list][*]9.92 LB LIGHTWEIGHT, 27% SMALLER: At only 9.92 lbs and 9.4 × 8.1 × 7.2 in, the upgraded...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-prunepro-8-2-bypass-pruning-shears-for-9-free-shi",
+    "title": "PrunePro 8.2\" Bypass Pruning Shears for $9 + free shipping w/ Prime",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Software & SaaS",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday",
+      "summer",
+      "spring"
+    ],
+    "currency": "$",
+    "image": "https://d.dlnws.com/64599/1788063074-draftworks_img_suc7brpdvofr2nhehlb.jpeg?h=250&amp;w=250",
+    "priceNow": 9,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://www.dealnews.com/Prune-Pro-8-2-Bypass-Pruning-Shears-for-9-free-shipping-w-Prime/22458883.html?iref=rss",
+    "summary": "These bypass shears make clean cuts on live stems and small branches without crushing the plant tissue, so they're a solid pick for anyone maintaining a garden or houseplants. At $9, that's $11 (55%) off the $20 list pri",
+    "editorialNote": "These bypass shears make clean cuts on live stems and small branches without crushing the plant tissue, so they're a solid pick for anyone maintaining a garden or houseplants. At $9, that's $11 (55%) off the $20 list price. Apply coupon code \"Y4JE3WJG\" for a savings of $11. Buy Now at Amazon Features German stainless steel bypass blades for clean, precise cuts Non-stick Teflon coating prevents sap buildup and frictio",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-ecoflow-45w-retractable-3-in-1-charger-w-usb-c-ca",
+    "title": "EcoFlow 45W Retractable 3-in-1 Charger w/ USB-C Cable for $11 w/ Prime + free shipping w/ Prime",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "holiday",
+      "summer"
+    ],
+    "currency": "$",
+    "image": "https://d.dlnws.com/64599/1798740678-71o3mvycdul.jpg?h=250&amp;w=250",
+    "priceNow": 11,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://www.dealnews.com/Eco-Flow-45-W-Retractable-3-in-1-Charger-w-USB-C-Cable-for-11-w-Prime-free-shipping-w-Prime/22554168.html?iref=rss",
+    "summary": "This EcoFlow 45W charger w/ a built-in retractable USB-C cable is $11 for Prime members. That's a new all-time low at Amazon, $3 below the previous one. It also has one USB-C and one USB-A port, so you can charge up to t",
+    "editorialNote": "This EcoFlow 45W charger w/ a built-in retractable USB-C cable is $11 for Prime members. That's a new all-time low at Amazon, $3 below the previous one. It also has one USB-C and one USB-A port, so you can charge up to three devices at once. Shipping is free for Prime members. Buy Now at Amazon Features 45W fast charging Built-in 26.4\" retractable USB-C cable One USB-C port and one USB-A port Charges up to 3 devices ",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
