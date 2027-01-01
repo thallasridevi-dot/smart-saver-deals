@@ -1,25 +1,24 @@
 /**
- * DealsNest Curated Deals Catalog (Auto-synced 2026-12-31)
+ * DealsNest Curated Deals Catalog (Auto-synced 2027-01-01)
  * ---------------------------------------------------------------------------
  * Managed via scripts/update-deals.mjs and .github/workflows/update-deals.yml
  */
 window.DEALSNEST_DEALS = [
   {
-    "id": "amazon-15w-ugreen-qi-2-in-1-magsafe-compatible-wireless-",
-    "title": "15W UGREEN Qi 2-in-1 MagSafe-Compatible Wireless Charging Stand $19",
-    "store": "Amazon",
+    "id": "slickdeals-costco-apple-watch-series-12-gps-cellular-46m",
+    "title": "Costco: Apple Watch Series 12 (GPS + Cellular) 46mm Case w/ Sport Band (Size M/L) $450 + $4.99 S&H",
+    "store": "Slickdeals",
     "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
+    "category": "Software & SaaS",
     "regions": [
       "US"
     ],
     "seasons": [
-      "holiday",
-      "summer"
+      "winter"
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 19,
+    "priceNow": 450,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -27,47 +26,170 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20566839-15w-ugreen-qi-2-in-1-magsafe-compatible-wireless-charging-stand-19?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Amazon [amazon.com] has *15W UGREEN Qi 2-in-1 MagSafe-Compatible Wireless Charging Stand* for *$18.99*. Shipping is free w/ Prime or on $35+.",
-    "editorialNote": "Amazon [amazon.com] has *15W UGREEN Qi 2-in-1 MagSafe-Compatible Wireless Charging Stand* for *$18.99*. Shipping is free w/ Prime or on $35+.",
+    "affiliateUrl": "https://slickdeals.net/f/20615196-costco-members-apple-watch-series-12-gps-cellular-46mm-case-with-sport-band-size-m-l-4-colors-449-99-4-99-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Costco offers Apple Watch Series 12 (GPS + Cellular) 46mm Case with Sport Band (Size M/L), 4 colors [costco.com] on sale for $449.99. Shipping is $4.99",
+    "editorialNote": "Costco offers Apple Watch Series 12 (GPS + Cellular) 46mm Case with Sport Band (Size M/L), 4 colors [costco.com] on sale for $449.99. Shipping is $4.99",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-2-pk-xclifes-furniture-lifter-tool-jack-21-60-fre",
-    "title": "2-Pk XClifes Furniture Lifter Tool Jack $21.60 + Free S&H",
+    "id": "amazon-45mm-bulova-men-s-marine-star-series-chrono-watch",
+    "title": "45mm Bulova Men's Marine Star Series Chrono Watch (Two Tone Rose Gold/Blue Dial) $280 + Free S&H",
     "store": "Amazon",
     "network": "Daily Deal Feed",
-    "category": "Home & Kitchen",
+    "category": "Fashion & Beauty",
     "regions": [
       "US"
     ],
     "seasons": [
-      "holiday"
+      "winter",
+      "summer"
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 21.6,
+    "priceNow": 280,
     "priceOld": 0,
-    "discountPct": 40,
-    "badge": "40% Off",
+    "discountPct": 0,
+    "badge": "Daily Drop",
     "isSpotlight": false,
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20604387-labor-saving-arm-jack-2-pack-furniture-lifter-tool-w-promo-code-21-62-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "*Labor Saving Arm Jack, 2 Pack Furniture Lifter Tool* [amazon.com] *Price:* $21.62 (reg. $49.99) with promo code and limited time deal Promo code: T3G8OEPG (40% off promo code + 28% limited time...",
-    "editorialNote": "*Labor Saving Arm Jack, 2 Pack Furniture Lifter Tool* [amazon.com] *Price:* $21.62 (reg. $49.99) with promo code and limited time deal Promo code: T3G8OEPG (40% off promo code + 28% limited time...",
+    "affiliateUrl": "https://slickdeals.net/f/20606142-bulova-men-s-marine-star-series-c-chronograph-watch-one-size-two-tone-rose-gold-blue-dial-279-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Woot [woot.com] has *Bulova Men's Marine Star Series C Chronograph Watch* (new condition) for *$279.99*. *Shipping is free* w/ Prime (log in to Woot with your Amazon account). That's a better...",
+    "editorialNote": "Woot [woot.com] has *Bulova Men's Marine Star Series C Chronograph Watch* (new condition) for *$279.99*. *Shipping is free* w/ Prime (log in to Woot with your Amazon account). That's a better...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "walmart-1kg-flashforge-asa-1-75mm-uv-resistant-satin-fin",
-    "title": "1kg Flashforge ASA 1.75mm UV-Resistant Satin Finish 3D Printer Filament 3 for $38 + Free S&H",
+    "id": "slickdeals-21-oz-estwing-fiberglass-sure-strike-framing-",
+    "title": "21-oz Estwing Fiberglass Sure Strike Framing Hammer + $10 Menards Rebate $14 (in-store purchase)",
+    "store": "Slickdeals",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "winter"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 10,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20611755-13-99-10-menards-rebate-estwing-21-oz-fiberglass-sure-strike-framing-hammer?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Menards has for Estwing® 21 oz. Fiberglass Sure Strike® Framing Hammer for $13.99. You may also earn a $10 rebate paid in the form of Menards in store credit. Shop in store to avoid pickup processing...",
+    "editorialNote": "Menards has for Estwing® 21 oz. Fiberglass Sure Strike® Framing Hammer for $13.99. You may also earn a $10 rebate paid in the form of Menards in store credit. Shop in store to avoid pickup processing...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-tozo-ha1-70h-over-ear-wireless-headphones-15-free",
+    "title": "TOZO HA1 70H Over Ear Wireless Headphones $15 + Free S&H w/ Prime",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "winter",
+      "summer"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 15,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20612346-tozo-ha1-70h-over-ear-bluetooth-5-4-wireless-headphones-black-14-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Woot [woot.com] has *TOZO HA1 70H Over-Ear Wireless Headphones* (new condition) for *$14.99*. *Shipping is free* w/ Prime (log in to Woot with your Amazon account). Over-ear wireless headphones...",
+    "editorialNote": "Woot [woot.com] has *TOZO HA1 70H Over-Ear Wireless Headphones* (new condition) for *$14.99*. *Shipping is free* w/ Prime (log in to Woot with your Amazon account). Over-ear wireless headphones...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "amazon-22-worcest-stainless-steel-freestanding-single-bo",
+    "title": "22\" Worcest Stainless Steel Freestanding Single Bowl Garage Sink $160 + Free S&H",
+    "store": "Amazon",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "winter"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 160,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20570757-22-worcest-freestanding-stainless-steel-utility-sink-159-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Worcest-US via Amazon [amazon.com] has *22\" Worcest* *Freestanding Single Bowl Stainless Steel Utility Sink *on sale for $199.99 - $40 off when you enter the coupon code 3SNZP8K3* =$159.99.*...",
+    "editorialNote": "Worcest-US via Amazon [amazon.com] has *22\" Worcest* *Freestanding Single Bowl Stainless Steel Utility Sink *on sale for $199.99 - $40 off when you enter the coupon code 3SNZP8K3* =$159.99.*...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "slickdeals-christmas-decor-clearance-various-faux-tablet",
+    "title": "Christmas Decor Clearance (Various): Faux Tabletop Christmas Tree w/ Ornaments $4.80 & More + Free S/H Orders $49+",
+    "store": "Slickdeals",
+    "network": "Daily Deal Feed",
+    "category": "Tech & Electronics",
+    "regions": [
+      "US"
+    ],
+    "seasons": [
+      "winter",
+      "holiday"
+    ],
+    "currency": "$",
+    "image": "",
+    "priceNow": 4.8,
+    "priceOld": 0,
+    "discountPct": 0,
+    "badge": "Daily Drop",
+    "isSpotlight": false,
+    "verifiedDate": "Today",
+    "expiresText": "Today's deal",
+    "promoCode": "",
+    "affiliateUrl": "https://slickdeals.net/f/20607963-christmas-decor-clearance-various-faux-tabletop-christmas-tree-w-ornaments-4-80-more-free-store-p-u-at-kohl-s-or-f-s-on-orders-49?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Kohl's [kohls.com] has *Christmas Decor Clearance (Various): Faux Tabletop Christmas Tree w/ Ornaments* for *$4.80*. Choose Free Store pickup where available, otherwise Shipping is free on orders...",
+    "editorialNote": "Kohl's [kohls.com] has *Christmas Decor Clearance (Various): Faux Tabletop Christmas Tree w/ Ornaments* for *$4.80*. Choose Free Store pickup where available, otherwise Shipping is free on orders...",
+    "highlights": [
+      "Synced via daily deal feed",
+      "Verify live stock and final price on merchant checkout"
+    ]
+  },
+  {
+    "id": "walmart-329-pc-lego-speed-champions-ferrari-499p-toy-car",
+    "title": "329-pc LEGO Speed Champions Ferrari 499P Toy Car (77261) $24",
     "store": "Walmart",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
@@ -75,11 +197,11 @@ window.DEALSNEST_DEALS = [
       "US"
     ],
     "seasons": [
-      "holiday"
+      "winter"
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 38,
+    "priceNow": 24,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -87,120 +209,29 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20609688-3x-1kg-flashforge-asa-1-75mm-filament-satin-black-white-iron-gray-37-98-12-66-kg-free-shipping-at-walmart?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "My first post so be gentle lol. I've been picking up way too much filament on all the Christmas and end of year sales. Walmart (sold and shipped by Flashforge 3D Printer, Pro Seller) has an automatic...",
-    "editorialNote": "My first post so be gentle lol. I've been picking up way too much filament on all the Christmas and end of year sales. Walmart (sold and shipped by Flashforge 3D Printer, Pro Seller) has an automatic...",
+    "affiliateUrl": "https://slickdeals.net/f/20611596-lego-speed-champions-ferrari-499p-77261-24?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "LEGO Speed Champions Ferrari 499P Race Car Building Toy Set 77261, Ages 9+, 329 Pieces $24 https://www.walmart.com/ip/LEGO-S...8682050438 and Amazon https://www.amazon.com/dp/B0G2T43599 ...",
+    "editorialNote": "LEGO Speed Champions Ferrari 499P Race Car Building Toy Set 77261, Ages 9+, 329 Pieces $24 https://www.walmart.com/ip/LEGO-S...8682050438 and Amazon https://www.amazon.com/dp/B0G2T43599 ...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "slickdeals-5x-1kg-spools-elegoo-petg-gf-glass-fiber-3d-p",
-    "title": "5x 1KG Spools Elegoo PETG-GF (Glass Fiber) 3D Printer Filament (3 Colors) $62 + Free S&H",
-    "store": "Slickdeals",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 62,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20608206-5x-1kg-elegoo-petg-gf-glass-fiber-3d-printer-filament-62-00-free-s-h-black-white-or-grey?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Elegoo USA has *5x 1KG Spools Elegoo PETG-GF (Glass Fiber) 3D Printer Filament* (3 Colors) for $79.99 - $17.99 w/ discount code IMEGF1 = *$62*. *Shipping is free*. Note: You may uncheck Worry-Free...",
-    "editorialNote": "Elegoo USA has *5x 1KG Spools Elegoo PETG-GF (Glass Fiber) 3D Printer Filament* (3 Colors) for $79.99 - $17.99 w/ discount code IMEGF1 = *$62*. *Shipping is free*. Note: You may uncheck Worry-Free...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-10-25-lamtto-wireless-apple-carplay-android-auto-",
-    "title": "10.25\" LAMTTO Wireless Apple CarPlay & Android Auto In-Cell Touchscreen Display $70 + Free S&H",
-    "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Software & SaaS",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 70,
-    "priceOld": 0,
-    "discountPct": 30,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20608866-10-25-lamtto-portable-wireless-apple-carplay-android-auto-in-cell-touchscreen-display-69-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "LAMTTO ONLINE STORE via Amazon has *10.25\" LAMTTO Portable Wireless Apple CarPlay & Android Auto In-Cell Touchscreen Display* on sale for $99.99 - 30% off when you apply promo code DSV8LFSU at...",
-    "editorialNote": "LAMTTO ONLINE STORE via Amazon has *10.25\" LAMTTO Portable Wireless Apple CarPlay & Android Auto In-Cell Touchscreen Display* on sale for $99.99 - 30% off when you apply promo code DSV8LFSU at...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "slickdeals-microcenter-apple-macbook-pro-m5-max-64gb-ram",
-    "title": "MicroCenter: Apple MacBook Pro: M5 Max, 64GB RAM, 2TB SSD $5000 + Store Pick Up",
-    "store": "Slickdeals",
-    "network": "Daily Deal Feed",
-    "category": "Software & SaaS",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday"
-    ],
-    "currency": "$",
-    "image": "",
-    "priceNow": 5000,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20608518-micro-center-in-store-apple-macbook-pro-m5-max-16-inch-proled-xdr-touch-64gb-ram-2tb-ssd-late-2026-model-space-black-4999?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Micro Center (in stores) has on sale for $800 off : $5799 - $800 = $4999. M5 Max Chip 18-Core CPU 40-Core GPU 614GB/s memory bandwidth 16.3\" PROLED XDR Touchscreen Display 64GB Unified Memory...",
-    "editorialNote": "Micro Center (in stores) has on sale for $800 off : $5799 - $800 = $4999. M5 Max Chip 18-Core CPU 40-Core GPU 614GB/s memory bandwidth 16.3\" PROLED XDR Touchscreen Display 64GB Unified Memory...",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-scratch-dent-shark-uv580-performance-ultralight-d",
-    "title": "Scratch & Dent: Shark UV580 Performance UltraLight DuoClean Corded Stick Vacuum $55 & More + Free S&H w/ Amazon Prime",
-    "store": "Amazon",
+    "id": "home-depot-ryobi-one-18v-4-0-ah-2-0-ah-battery-charger-w",
+    "title": "RYOBI ONE+ 18V 4.0 Ah + 2.0 Ah Battery & Charger w/ ONE+ Workshop Blower $89 + Free S&H",
+    "store": "Home Depot",
     "network": "Daily Deal Feed",
     "category": "Home & Kitchen",
     "regions": [
       "US"
     ],
     "seasons": [
-      "holiday",
-      "summer"
+      "winter"
     ],
     "currency": "$",
     "image": "",
-    "priceNow": 55,
+    "priceNow": 89,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -208,29 +239,29 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20605266-woot-shark-and-ninja-scratch-and-dent-sale-on-home-and-kitchen-items-54-99-189-99-free-shipping-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Woot [woot.com] is having a *Scratch and Dent Sale on Shark and Ninja Scratch and Dent Sale on Home and Kitchen Items*. *Log in with your Prime account to receive free shipping, otherwise it is a $6...",
-    "editorialNote": "Woot [woot.com] is having a *Scratch and Dent Sale on Shark and Ninja Scratch and Dent Sale on Home and Kitchen Items*. *Log in with your Prime account to receive free shipping, otherwise it is a $6...",
+    "affiliateUrl": "https://slickdeals.net/f/20614428-ryobi-one-18v-4-0-ah-2-0-ah-battery-charger-w-one-workshop-blower-89-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+    "summary": "Home Depot [homedepot.com] has *Ryobi ONE+ 18V Starter Kit w/ 4.0Ah Battery, 2.0Ah Battery & Charger* + *FREE ONE+ Cordless Compact Workshop Blower* on sale for *$89*. *Shipping is free.* ...",
+    "editorialNote": "Home Depot [homedepot.com] has *Ryobi ONE+ 18V Starter Kit w/ 4.0Ah Battery, 2.0Ah Battery & Charger* + *FREE ONE+ Cordless Compact Workshop Blower* on sale for *$89*. *Shipping is free.* ...",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "slickdeals-vtoman-jump-600x-600w-portable-power-station-",
-    "title": "VTOMAN Jump 600X 600W Portable Power Station w/ 268.8Wh LiFePO4 Battery $200 + Free S&H",
-    "store": "Slickdeals",
+    "id": "dealnews-mitchell-launch-d100-dreadnought-acoustic-guita",
+    "title": "Mitchell Launch D100 Dreadnought Acoustic Guitar for $130 + free shipping",
+    "store": "Dealnews",
     "network": "Daily Deal Feed",
     "category": "Tech & Electronics",
     "regions": [
       "US"
     ],
     "seasons": [
-      "holiday"
+      "winter"
     ],
     "currency": "$",
-    "image": "",
-    "priceNow": 200,
+    "image": "https://d.dlnws.com/64599/1798828970-product-trimmed.jpg?h=250&amp;w=149",
+    "priceNow": 130,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -238,31 +269,32 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://slickdeals.net/f/20608086-vtoman-jump-600x-portable-power-station-600w-268-8wh-lfp-solar-generator-199-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-    "summary": "Use promocode VRAXC7PF at checkout for discount. Should work for all options. *About this item*[list][*]9.92 LB LIGHTWEIGHT, 27% SMALLER: At only 9.92 lbs and 9.4 × 8.1 × 7.2 in, the upgraded...",
-    "editorialNote": "Use promocode VRAXC7PF at checkout for discount. Should work for all options. *About this item*[list][*]9.92 LB LIGHTWEIGHT, 27% SMALLER: At only 9.92 lbs and 9.4 × 8.1 × 7.2 in, the upgraded...",
+    "affiliateUrl": "https://www.dealnews.com/products/Mitchell-Guitars/Mitchell-Launch-D100-Dreadnought-Acoustic-Guitar/578568.html?iref=rss",
+    "summary": "At Guitar Center, this Mitchell Launch D100 acoustic guitar is $30 off. Open-box units are also available, starting at $114. Shipping is free.&nbsp; Buy Now at Guitar Center Features scalloped X-bracing 18:1 sealed-gear ",
+    "editorialNote": "At Guitar Center, this Mitchell Launch D100 acoustic guitar is $30 off. Open-box units are also available, starting at $114. Shipping is free.&nbsp; Buy Now at Guitar Center Features scalloped X-bracing 18:1 sealed-gear tuners Purpleheart bridge supports",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
     ]
   },
   {
-    "id": "amazon-prunepro-8-2-bypass-pruning-shears-for-9-free-shi",
-    "title": "PrunePro 8.2\" Bypass Pruning Shears for $9 + free shipping w/ Prime",
-    "store": "Amazon",
+    "id": "nike-nike-men-s-air-trainer-huarache-shoes-for-69-free-s",
+    "title": "Nike Men's Air Trainer Huarache Shoes for $69 + free shipping",
+    "store": "Nike",
     "network": "Daily Deal Feed",
-    "category": "Software & SaaS",
+    "category": "Fashion & Beauty",
     "regions": [
-      "US"
+      "US",
+      "UK",
+      "EU",
+      "CA"
     ],
     "seasons": [
-      "holiday",
-      "summer",
-      "spring"
+      "winter"
     ],
     "currency": "$",
-    "image": "https://d.dlnws.com/64599/1788063074-draftworks_img_suc7brpdvofr2nhehlb.jpeg?h=250&amp;w=250",
-    "priceNow": 9,
+    "image": "https://d.dlnws.com/64599/1798828932-32963924.png?h=133&amp;w=250",
+    "priceNow": 69,
     "priceOld": 0,
     "discountPct": 0,
     "badge": "Daily Drop",
@@ -270,40 +302,9 @@ window.DEALSNEST_DEALS = [
     "verifiedDate": "Today",
     "expiresText": "Today's deal",
     "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/Prune-Pro-8-2-Bypass-Pruning-Shears-for-9-free-shipping-w-Prime/22458883.html?iref=rss",
-    "summary": "These bypass shears make clean cuts on live stems and small branches without crushing the plant tissue, so they're a solid pick for anyone maintaining a garden or houseplants. At $9, that's $11 (55%) off the $20 list pri",
-    "editorialNote": "These bypass shears make clean cuts on live stems and small branches without crushing the plant tissue, so they're a solid pick for anyone maintaining a garden or houseplants. At $9, that's $11 (55%) off the $20 list price. Apply coupon code \"Y4JE3WJG\" for a savings of $11. Buy Now at Amazon Features German stainless steel bypass blades for clean, precise cuts Non-stick Teflon coating prevents sap buildup and frictio",
-    "highlights": [
-      "Synced via daily deal feed",
-      "Verify live stock and final price on merchant checkout"
-    ]
-  },
-  {
-    "id": "amazon-ecoflow-45w-retractable-3-in-1-charger-w-usb-c-ca",
-    "title": "EcoFlow 45W Retractable 3-in-1 Charger w/ USB-C Cable for $11 w/ Prime + free shipping w/ Prime",
-    "store": "Amazon",
-    "network": "Daily Deal Feed",
-    "category": "Tech & Electronics",
-    "regions": [
-      "US"
-    ],
-    "seasons": [
-      "holiday",
-      "summer"
-    ],
-    "currency": "$",
-    "image": "https://d.dlnws.com/64599/1798740678-71o3mvycdul.jpg?h=250&amp;w=250",
-    "priceNow": 11,
-    "priceOld": 0,
-    "discountPct": 0,
-    "badge": "Daily Drop",
-    "isSpotlight": false,
-    "verifiedDate": "Today",
-    "expiresText": "Today's deal",
-    "promoCode": "",
-    "affiliateUrl": "https://www.dealnews.com/Eco-Flow-45-W-Retractable-3-in-1-Charger-w-USB-C-Cable-for-11-w-Prime-free-shipping-w-Prime/22554168.html?iref=rss",
-    "summary": "This EcoFlow 45W charger w/ a built-in retractable USB-C cable is $11 for Prime members. That's a new all-time low at Amazon, $3 below the previous one. It also has one USB-C and one USB-A port, so you can charge up to t",
-    "editorialNote": "This EcoFlow 45W charger w/ a built-in retractable USB-C cable is $11 for Prime members. That's a new all-time low at Amazon, $3 below the previous one. It also has one USB-C and one USB-A port, so you can charge up to three devices at once. Shipping is free for Prime members. Buy Now at Amazon Features 45W fast charging Built-in 26.4\" retractable USB-C cable One USB-C port and one USB-A port Charges up to 3 devices ",
+    "affiliateUrl": "https://www.dealnews.com/Nike-Mens-Air-Trainer-Huarache-Shoes-for-69-free-shipping/22557224.html?iref=rss",
+    "summary": "The Nike Men's Air Trainer Huarache Shoes are down to $69 at Nike. That's $61 less than you'd pay anywhere else that has stock. They've got a cushioned inner sleeve, a strap across the midfoot, and an upper that mixes re",
+    "editorialNote": "The Nike Men's Air Trainer Huarache Shoes are down to $69 at Nike. That's $61 less than you'd pay anywhere else that has stock. They've got a cushioned inner sleeve, a strap across the midfoot, and an upper that mixes real and synthetic leather with rugged fabrics. Shipping is free for Nike members (it's free to join). Buy Now at Nike Features Cushioned inner sleeve for a snug, foot-hugging fit Midfoot strap for adde",
     "highlights": [
       "Synced via daily deal feed",
       "Verify live stock and final price on merchant checkout"
